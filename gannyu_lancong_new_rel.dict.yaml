@@ -3,7 +3,7 @@
 
 ---
 name: gannyu_lancong_new_rel
-version: "1.3.7"
+version: "1.3.8"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -16943,6 +16943,7 @@ use_preset_vocabulary: false
 一次性	yi ci Gxin	50429
 一次性	yi ci xing	50429
 一次方程	Gyit Gcï Gfong Gcen	15
+一次方程	Gyit Gcï Gfong Wcang	15
 一次方程	Gyit Gcï Gfong cheng	15
 一次方程	Gyit Gcï fang Gcen	15
 一次方程	Gyit Gcï fang cheng	15
@@ -19174,11 +19175,13 @@ use_preset_vocabulary: false
 一秒钟	yi miao Gzung	8
 一秒钟	yi miao zhong	8
 一程	Gyit Gcen	156
+一程	Gyit Wcang	156
 一程	Gyit cheng	156
 一程	yi Gcen	156
 一程	yi cheng	156
 一程子	Gyit Gcen Gzï	9
 一程子	Gyit Gcen zi	9
+一程子	Gyit Wcang Gzï	9
 一程子	Gyit cheng Gzï	9
 一程子	Gyit cheng zi	9
 一程子	yi Gcen Gzï	9
@@ -27264,6 +27267,7 @@ use_preset_vocabulary: false
 三峡大坝	Gsan xia da Gba	272
 三峡大坝	san xia da ba	272
 三峡工程	Gsan Ghat Ggung Gcen	27
+三峡工程	Gsan Ghat Ggung Wcang	27
 三峡工程	Gsan Ghat Ggung cheng	27
 三峡工程	Gsan Ghat gong Gcen	27
 三峡工程	Gsan Ghat gong cheng	27
@@ -27278,6 +27282,7 @@ use_preset_vocabulary: false
 三峡库区	Gsan xia Gku qu	13
 三峡库区	san xia ku qu	13
 三峡水利枢纽工程	Gsan Ghat Gsui Gli Gqyu Gniu Ggung Gcen	9
+三峡水利枢纽工程	Gsan Ghat Gsui Gli Gqyu Gniu Ggung Wcang	9
 三峡水利枢纽工程	Gsan Ghat Gsui Gli Gqyu Gniu Ggung cheng	9
 三峡水利枢纽工程	Gsan Ghat Gsui Gli Gqyu Gniu gong Gcen	9
 三峡水利枢纽工程	Gsan Ghat Gsui Gli Gqyu Gniu gong cheng	9
@@ -39695,6 +39700,7 @@ use_preset_vocabulary: false
 专科生	zhuan ke Gsên	58
 专科生	zhuan ke sheng	58
 专程	Gzon Gcen	280
+专程	Gzon Wcang	280
 专程	Gzon cheng	280
 专程	zhuan Gcen	280
 专程	zhuan cheng	280
@@ -50346,6 +50352,7 @@ use_preset_vocabulary: false
 中国工商银行	zhong guo gong shang yin hang	34
 中国工程院	Gzung Gguêt Ggung Gcen Gyuon	94
 中国工程院	Gzung Gguêt Ggung Gcen yuan	94
+中国工程院	Gzung Gguêt Ggung Wcang Gyuon	94
 中国工程院	Gzung Gguêt Ggung cheng Gyuon	94
 中国工程院	Gzung Gguêt Ggung cheng yuan	94
 中国工程院	Gzung Gguêt gong Gcen Gyuon	94
@@ -54861,6 +54868,7 @@ use_preset_vocabulary: false
 中短	zhong Gdon	7
 中短	zhong duan	7
 中短程	Gzung Gdon Gcen	18
+中短程	Gzung Gdon Wcang	18
 中短程	Gzung Gdon cheng	18
 中短程	Gzung duan Gcen	18
 中短程	Gzung duan cheng	18
@@ -54949,6 +54957,7 @@ use_preset_vocabulary: false
 中科院	zhong ke Gyuon	246
 中科院	zhong ke yuan	246
 中程	Gzung Gcen	259
+中程	Gzung Wcang	259
 中程	Gzung cheng	259
 中程	zhong Gcen	259
 中程	zhong cheng	259
@@ -55490,6 +55499,7 @@ use_preset_vocabulary: false
 中运河	zhong Gyun he	29
 中运河	zhong yun he	29
 中近程	Gzung Gqin Gcen	7
+中近程	Gzung Gqin Wcang	7
 中近程	Gzung Gqin cheng	7
 中近程	Gzung jin Gcen	7
 中近程	Gzung jin cheng	7
@@ -59984,6 +59994,7 @@ use_preset_vocabulary: false
 乌盟	Gwu meng	7
 乌盟	wu meng	7
 乌程	Gwu Gcen	8
+乌程	Gwu Wcang	8
 乌程	Gwu cheng	8
 乌程	wu cheng	8
 乌第河	Gwu Gti Gho	14
@@ -67882,6 +67893,7 @@ use_preset_vocabulary: false
 二次方	er ci Gfong	13
 二次方	er ci fang	13
 二次方程	Geo Gcï Gfong Gcen	26
+二次方程	Geo Gcï Gfong Wcang	26
 二次方程	Geo Gcï Gfong cheng	26
 二次方程	Geo Gcï fang Gcen	26
 二次方程	Geo Gcï fang cheng	26
@@ -68501,6 +68513,7 @@ use_preset_vocabulary: false
 二种	er Gzung	43
 二种	er zhong	43
 二程	Geo Gcen	36
+二程	Geo Wcang	36
 二程	Geo cheng	36
 二程	er Gcen	36
 二程	er cheng	36
@@ -70362,6 +70375,7 @@ use_preset_vocabulary: false
 五个	wu Ggo	1860
 五个	wu ge	1860
 五个一工程	Gng Ggo Gyit Ggung Gcen	103
+五个一工程	Gng Ggo Gyit Ggung Wcang	103
 五个一工程	Gng Ggo Gyit Ggung cheng	103
 五个一工程	Gng Ggo Gyit gong Gcen	103
 五个一工程	Gng Ggo Gyit gong cheng	103
@@ -82893,6 +82907,7 @@ use_preset_vocabulary: false
 代数式	dai shu Gsïk	31
 代数式	dai shu shi	31
 代数方程	Gtai Gsu Gfong Gcen	90
+代数方程	Gtai Gsu Gfong Wcang	90
 代数方程	Gtai Gsu Gfong cheng	90
 代数方程	Gtai Gsu fang Gcen	90
 代数方程	Gtai Gsu fang cheng	90
@@ -92374,6 +92389,7 @@ use_preset_vocabulary: false
 余种	Gyu zhong	1187
 余种	yu zhong	1187
 余程	Gyu Gcen	36
+余程	Gyu Wcang	36
 余程	Gyu cheng	36
 余程	yu cheng	36
 余篇	Gyu Gpiên	119
@@ -98612,6 +98628,7 @@ use_preset_vocabulary: false
 信息安全	Gxin xi an quan	161
 信息安全	xin xi an quan	161
 信息工程	Gxin Gxit Ggung Gcen	61
+信息工程	Gxin Gxit Ggung Wcang	61
 信息工程	Gxin Gxit Ggung cheng	61
 信息工程	Gxin Gxit gong Gcen	61
 信息工程	Gxin Gxit gong cheng	61
@@ -105597,6 +105614,7 @@ use_preset_vocabulary: false
 光秃秃	guang tu Gtuk	123
 光秃秃	guang tu tu	123
 光程	Gguong Gcen	49
+光程	Gguong Wcang	49
 光程	Gguong cheng	49
 光程	guang Gcen	49
 光程	guang cheng	49
@@ -109469,6 +109487,7 @@ use_preset_vocabulary: false
 全称	quan Gcen	25612
 全称	quan cheng	25612
 全程	Gqyuon Gcen	361
+全程	Gqyuon Wcang	361
 全程	Gqyuon cheng	361
 全程	quan Gcen	361
 全程	quan cheng	361
@@ -109703,6 +109722,7 @@ use_preset_vocabulary: false
 全身性	quan shen Gxin	81
 全身性	quan shen xing	81
 全过程	Gqyuon Gguo Gcen	254
+全过程	Gqyuon Gguo Wcang	254
 全过程	Gqyuon Gguo cheng	254
 全过程	quan Gguo Gcen	254
 全过程	quan Gguo cheng	254
@@ -117959,6 +117979,7 @@ use_preset_vocabulary: false
 兼用型	jian yong Gxin	8
 兼用型	jian yong xing	8
 兼程	Ggan Gcen	42
+兼程	Ggan Wcang	42
 兼程	Ggan cheng	42
 兼程	jian Gcen	42
 兼程	jian cheng	42
@@ -123722,6 +123743,7 @@ use_preset_vocabulary: false
 冲积扇	chong ji Gsên	112
 冲积扇	chong ji shan	112
 冲程	Gcung Gcen	60
+冲程	Gcung Wcang	60
 冲程	Gcung cheng	60
 冲程	chong Gcen	60
 冲程	chong cheng	60
@@ -136797,11 +136819,13 @@ use_preset_vocabulary: false
 前移	qian Gyi	189
 前移	qian yi	189
 前程	Gqiên Gcen	295
+前程	Gqiên Wcang	295
 前程	Gqiên cheng	295
 前程	qian Gcen	295
 前程	qian cheng	295
 前程似锦	Gqiên Gcen Gsï Gjin	11
 前程似锦	Gqiên Gcen shi Gjin	11
+前程似锦	Gqiên Wcang Gsï Gjin	11
 前程似锦	Gqiên cheng Gsï Gjin	11
 前程似锦	Gqiên cheng shi Gjin	11
 前程似锦	qian Gcen Gsï Gjin	11
@@ -136811,6 +136835,7 @@ use_preset_vocabulary: false
 前程似锦	qian cheng shi jin	11
 前程无忧	Gqiên Gcen Gwu Gyiu	23
 前程无忧	Gqiên Gcen Gwu you	23
+前程无忧	Gqiên Wcang Gwu Gyiu	23
 前程无忧	Gqiên cheng Gwu Gyiu	23
 前程无忧	Gqiên cheng Gwu you	23
 前程无忧	qian Gcen Gwu Gyiu	23
@@ -155378,6 +155403,7 @@ use_preset_vocabulary: false
 半票	ban Gpiêu	7
 半票	ban piao	7
 半程	Gbon Gcen	19
+半程	Gbon Wcang	19
 半程	Gbon cheng	19
 半程	ban Gcen	19
 半程	ban cheng	19
@@ -158140,10 +158166,12 @@ use_preset_vocabulary: false
 单科	Gdan ke	131
 单科	dan ke	131
 单程	Gdan Gcen	40
+单程	Gdan Wcang	40
 单程	Gdan cheng	40
 单程	dan cheng	40
 单程票	Gdan Gcen Gpiêu	7
 单程票	Gdan Gcen piao	7
+单程票	Gdan Wcang Gpiêu	7
 单程票	Gdan cheng Gpiêu	7
 单程票	Gdan cheng piao	7
 单程票	dan cheng piao	7
@@ -165183,6 +165211,7 @@ use_preset_vocabulary: false
 历法	li Gfat	309
 历法	li fa	309
 历程	Glit Gcen	762
+历程	Glit Wcang	762
 历程	Glit cheng	762
 历程	li Gcen	762
 历程	li cheng	762
@@ -175601,6 +175630,7 @@ use_preset_vocabulary: false
 可维护性	ke wei hu Gxin	10
 可维护性	ke wei hu xing	10
 可编程	Gko Gbiên Gcen	21
+可编程	Gko Gbiên Wcang	21
 可编程	Gko Gbiên cheng	21
 可编程	Gko bian Gcen	21
 可编程	Gko bian cheng	21
@@ -179109,6 +179139,7 @@ use_preset_vocabulary: false
 各奔东西	ge ben dong Gxi	18
 各奔东西	ge ben dong xi	18
 各奔前程	Ggok Gbên Gqiên Gcen	11
+各奔前程	Ggok Gbên Gqiên Wcang	11
 各奔前程	Ggok Gbên Gqiên cheng	11
 各奔前程	Ggok Gbên qian Gcen	11
 各奔前程	Ggok Gbên qian cheng	11
@@ -186958,6 +186989,7 @@ use_preset_vocabulary: false
 启示录	Gqi shi lu	32
 启示录	qi shi lu	32
 启程	Gqi Gcen	279
+启程	Gqi Wcang	279
 启程	Gqi cheng	279
 启程	qi cheng	279
 启航	Gqi Ghong	68
@@ -192986,6 +193018,7 @@ use_preset_vocabulary: false
 哈尔滨工程大学	Gha Geo Gbin Ggung Gcen Gtai xue	10
 哈尔滨工程大学	Gha Geo Gbin Ggung Gcen da Ghok	10
 哈尔滨工程大学	Gha Geo Gbin Ggung Gcen da xue	10
+哈尔滨工程大学	Gha Geo Gbin Ggung Wcang Gtai Ghok	10
 哈尔滨工程大学	Gha Geo Gbin Ggung cheng Gtai Ghok	10
 哈尔滨工程大学	Gha Geo Gbin Ggung cheng Gtai xue	10
 哈尔滨工程大学	Gha Geo Gbin Ggung cheng da Ghok	10
@@ -203738,6 +203771,7 @@ use_preset_vocabulary: false
 回禀	hui Gbin	119
 回禀	hui bing	119
 回程	Gfui Gcen	55
+回程	Gfui Wcang	55
 回程	Gfui cheng	55
 回程	hui Gcen	55
 回程	hui cheng	55
@@ -209954,6 +209988,7 @@ use_preset_vocabulary: false
 土建	Gtu jian	41
 土建	tu jian	41
 土建工程	Gtu Gjiên Ggung Gcen	12
+土建工程	Gtu Gjiên Ggung Wcang	12
 土建工程	Gtu Gjiên Ggung cheng	12
 土建工程	Gtu Gjiên gong Gcen	12
 土建工程	Gtu Gjiên gong cheng	12
@@ -209997,6 +210032,7 @@ use_preset_vocabulary: false
 土木	Gtu mu	237
 土木	tu mu	237
 土木工程	Gtu Gmuk Ggung Gcen	145
+土木工程	Gtu Gmuk Ggung Wcang	145
 土木工程	Gtu Gmuk Ggung cheng	145
 土木工程	Gtu Gmuk gong Gcen	145
 土木工程	Gtu Gmuk gong cheng	145
@@ -216236,6 +216272,7 @@ use_preset_vocabulary: false
 基合金	ji he jin	7
 基因	Gji Gyin	1985
 基因工程	Gji Gyin Ggung Gcen	8
+基因工程	Gji Gyin Ggung Wcang	8
 基因工程	Gji Gyin Ggung cheng	8
 基因工程	Gji Gyin gong Gcen	8
 基因工程	Gji Gyin gong cheng	8
@@ -220780,6 +220817,7 @@ use_preset_vocabulary: false
 处理率	chu li lv	9
 处理程序	Gcu Gli Gcen Gxyu	31
 处理程序	Gcu Gli Gcen xu	31
+处理程序	Gcu Gli Wcang Gxyu	31
 处理程序	Gcu Gli cheng Gxyu	31
 处理程序	Gcu Gli cheng xu	31
 处理程序	chu Gli Gcen Gxyu	31
@@ -220793,6 +220831,7 @@ use_preset_vocabulary: false
 处理费	chu Gli fei	17
 处理费	chu li fei	17
 处理过程	Gcu Gli Gguo Gcen	16
+处理过程	Gcu Gli Gguo Wcang	16
 处理过程	Gcu Gli Gguo cheng	16
 处理过程	chu Gli Gguo Gcen	16
 处理过程	chu Gli Gguo cheng	16
@@ -225113,6 +225152,7 @@ use_preset_vocabulary: false
 多线	duo Gxiên	19
 多线	duo xian	19
 多线程	Gdo Gxiên Gcen	10
+多线程	Gdo Gxiên Wcang	10
 多线程	Gdo Gxiên cheng	10
 多线程	Gdo xian Gcen	10
 多线程	Gdo xian cheng	10
@@ -231220,6 +231260,7 @@ use_preset_vocabulary: false
 大秧歌	da yang ge	11
 大程度	Gtai Gcen Gtu	45
 大程度	Gtai Gcen du	45
+大程度	Gtai Wcang Gtu	45
 大程度	Gtai cheng Gtu	45
 大程度	Gtai cheng du	45
 大程度	da Gcen Gtu	45
@@ -245462,6 +245503,7 @@ use_preset_vocabulary: false
 姪	zhi	4661
 姬	Gji	73601
 姬云程	Gji Gyun Gcen	8
+姬云程	Gji Gyun Wcang	8
 姬云程	Gji Gyun cheng	8
 姬云程	ji yun cheng	8
 姬归汉	Gji Ggui Ghon	8
@@ -247879,6 +247921,7 @@ use_preset_vocabulary: false
 子相肖	zi xiang xiao	16
 子程序	Gzï Gcen Gxyu	12
 子程序	Gzï Gcen xu	12
+子程序	Gzï Wcang Gxyu	12
 子程序	Gzï cheng Gxyu	12
 子程序	Gzï cheng xu	12
 子程序	zi Gcen Gxyu	12
@@ -252884,6 +252927,7 @@ use_preset_vocabulary: false
 安居乐业	an ju le Gyêt	112
 安居乐业	an ju le ye	112
 安居工程	Gngon Gjyu Ggung Gcen	8
+安居工程	Gngon Gjyu Ggung Wcang	8
 安居工程	Gngon Gjyu Ggung cheng	8
 安居工程	Gngon Gjyu gong Gcen	8
 安居工程	Gngon Gjyu gong cheng	8
@@ -258480,6 +258524,7 @@ use_preset_vocabulary: false
 实用性	shi yong xing	107
 实用程序	Gsïk Gyung Gcen Gxyu	8
 实用程序	Gsïk Gyung Gcen xu	8
+实用程序	Gsïk Gyung Wcang Gxyu	8
 实用程序	Gsïk Gyung cheng Gxyu	8
 实用程序	Gsïk Gyung cheng xu	8
 实用程序	Gsïk yong Gcen Gxyu	8
@@ -259190,6 +259235,7 @@ use_preset_vocabulary: false
 客户端	ke hu duan	10042
 客户端程序	Gkak Gfu Gdon Gcen Gxyu	9
 客户端程序	Gkak Gfu Gdon Gcen xu	9
+客户端程序	Gkak Gfu Gdon Wcang Gxyu	9
 客户端程序	Gkak Gfu Gdon cheng Gxyu	9
 客户端程序	Gkak Gfu Gdon cheng xu	9
 客户端程序	Gkak Gfu duan Gcen Gxyu	9
@@ -259205,6 +259251,7 @@ use_preset_vocabulary: false
 客户端程序	Gkak hu duan cheng Gxyu	9
 客户端程序	Gkak hu duan cheng xu	9
 客户端程序	Wkiêt Gfu Gdon Gcen Gxyu	9
+客户端程序	Wkiêt Gfu Gdon Wcang Gxyu	9
 客户端程序	ke Gfu Gdon Gcen Gxyu	9
 客户端程序	ke Gfu Gdon Gcen xu	9
 客户端程序	ke Gfu Gdon cheng Gxyu	9
@@ -265116,6 +265163,7 @@ use_preset_vocabulary: false
 射界	she Ggai	42
 射界	she jie	42
 射程	Gsa Gcen	1119
+射程	Gsa Wcang	1119
 射程	Gsa cheng	1119
 射程	she Gcen	1119
 射程	she cheng	1119
@@ -277759,12 +277807,15 @@ use_preset_vocabulary: false
 工科	gong Gkuo	168
 工科	gong ke	168
 工程	Ggung Gcen	156869
+工程	Ggung Wcang	156869
 工程	Ggung cheng	156869
 工程	gong Gcen	156869
 工程	gong cheng	156869
 工程兵	Ggung Gcen Gbin	76
 工程兵	Ggung Gcen Wbiang	76
 工程兵	Ggung Gcen bing	76
+工程兵	Ggung Wcang Gbin	76
+工程兵	Ggung Wcang Wbiang	76
 工程兵	Ggung cheng Gbin	76
 工程兵	Ggung cheng bing	76
 工程兵	gong Gcen Gbin	76
@@ -277773,6 +277824,7 @@ use_preset_vocabulary: false
 工程兵	gong cheng bing	76
 工程处	Ggung Gcen Gcu	150
 工程处	Ggung Gcen chu	150
+工程处	Ggung Wcang Gcu	150
 工程处	Ggung cheng Gcu	150
 工程处	Ggung cheng chu	150
 工程处	gong Gcen Gcu	150
@@ -277781,6 +277833,7 @@ use_preset_vocabulary: false
 工程处	gong cheng chu	150
 工程学	Ggung Gcen Ghok	100
 工程学	Ggung Gcen xue	100
+工程学	Ggung Wcang Ghok	100
 工程学	Ggung cheng Ghok	100
 工程学	Ggung cheng xue	100
 工程学	gong Gcen Ghok	100
@@ -277791,6 +277844,7 @@ use_preset_vocabulary: false
 工程学院	Ggung Gcen Ghok yuan	1162
 工程学院	Ggung Gcen xue Gyuon	1162
 工程学院	Ggung Gcen xue yuan	1162
+工程学院	Ggung Wcang Ghok Gyuon	1162
 工程学院	Ggung cheng Ghok Gyuon	1162
 工程学院	Ggung cheng Ghok yuan	1162
 工程学院	Ggung cheng xue Gyuon	1162
@@ -277805,6 +277859,7 @@ use_preset_vocabulary: false
 工程学院	gong cheng xue yuan	1162
 工程局	Ggung Gcen Gjyut	287
 工程局	Ggung Gcen ju	287
+工程局	Ggung Wcang Gjyut	287
 工程局	Ggung cheng Gjyut	287
 工程局	Ggung cheng ju	287
 工程局	gong Gcen Gjyut	287
@@ -277813,6 +277868,7 @@ use_preset_vocabulary: false
 工程局	gong cheng ju	287
 工程师	Ggung Gcen Gsï	1569
 工程师	Ggung Gcen shi	1569
+工程师	Ggung Wcang Gsï	1569
 工程师	Ggung cheng Gsï	1569
 工程师	Ggung cheng shi	1569
 工程师	gong Gcen Gsï	1569
@@ -277823,6 +277879,7 @@ use_preset_vocabulary: false
 工程建设	Ggung Gcen Gjiên she	23
 工程建设	Ggung Gcen jian Gsêt	23
 工程建设	Ggung Gcen jian she	23
+工程建设	Ggung Wcang Gjiên Gsêt	23
 工程建设	Ggung cheng Gjiên Gsêt	23
 工程建设	Ggung cheng Gjiên she	23
 工程建设	Ggung cheng jian Gsêt	23
@@ -277839,6 +277896,7 @@ use_preset_vocabulary: false
 工程技术	Ggung Gcen Gqi shu	18
 工程技术	Ggung Gcen ji Gsuk	18
 工程技术	Ggung Gcen ji shu	18
+工程技术	Ggung Wcang Gqi Gsuk	18
 工程技术	Ggung cheng Gqi Gsuk	18
 工程技术	Ggung cheng Gqi shu	18
 工程技术	Ggung cheng ji Gsuk	18
@@ -277853,6 +277911,7 @@ use_preset_vocabulary: false
 工程技术	gong cheng ji shu	18
 工程款	Ggung Gcen Gkuon	26
 工程款	Ggung Gcen kuan	26
+工程款	Ggung Wcang Gkuon	26
 工程款	Ggung cheng Gkuon	26
 工程款	Ggung cheng kuan	26
 工程款	gong Gcen Gkuon	26
@@ -277863,6 +277922,7 @@ use_preset_vocabulary: false
 工程浩大	Ggung Gcen Ghau da	145
 工程浩大	Ggung Gcen hao Gtai	145
 工程浩大	Ggung Gcen hao da	145
+工程浩大	Ggung Wcang Ghau Gtai	145
 工程浩大	Ggung cheng Ghau Gtai	145
 工程浩大	Ggung cheng Ghau da	145
 工程浩大	Ggung cheng hao Gtai	145
@@ -277876,12 +277936,14 @@ use_preset_vocabulary: false
 工程浩大	gong cheng hao Gtai	145
 工程浩大	gong cheng hao da	145
 工程系	Ggung Gcen Gxi	48
+工程系	Ggung Wcang Gxi	48
 工程系	Ggung cheng Gxi	48
 工程系	gong Gcen Gxi	48
 工程系	gong cheng Gxi	48
 工程系	gong cheng xi	48
 工程设计	Ggung Gcen Gsêt Gji	7
 工程设计	Ggung Gcen she Gji	7
+工程设计	Ggung Wcang Gsêt Gji	7
 工程设计	Ggung cheng Gsêt Gji	7
 工程设计	Ggung cheng she Gji	7
 工程设计	gong Gcen Gsêt Gji	7
@@ -277891,6 +277953,7 @@ use_preset_vocabulary: false
 工程设计	gong cheng she ji	7
 工程车	Ggung Gcen Gca	34
 工程车	Ggung Gcen che	34
+工程车	Ggung Wcang Gca	34
 工程车	Ggung cheng Gca	34
 工程车	Ggung cheng che	34
 工程车	gong Gcen Gca	34
@@ -277899,6 +277962,7 @@ use_preset_vocabulary: false
 工程车	gong cheng che	34
 工程部	Ggung Gcen Gpu	17
 工程部	Ggung Gcen bu	17
+工程部	Ggung Wcang Gpu	17
 工程部	Ggung cheng Gpu	17
 工程部	Ggung cheng bu	17
 工程部	gong Gcen Gpu	17
@@ -277907,6 +277971,7 @@ use_preset_vocabulary: false
 工程部	gong cheng bu	17
 工程量	Ggung Gcen Gliong	50043
 工程量	Ggung Gcen liang	50043
+工程量	Ggung Wcang Gliong	50043
 工程量	Ggung cheng Gliong	50043
 工程量	Ggung cheng liang	50043
 工程量	gong Gcen Gliong	50043
@@ -277914,12 +277979,14 @@ use_preset_vocabulary: false
 工程量	gong cheng Gliong	50043
 工程量	gong cheng liang	50043
 工程队	Ggung Gcen Gdui	28
+工程队	Ggung Wcang Gdui	28
 工程队	Ggung cheng Gdui	28
 工程队	gong Gcen Gdui	28
 工程队	gong cheng Gdui	28
 工程队	gong cheng dui	28
 工程院	Ggung Gcen Gyuon	87
 工程院	Ggung Gcen yuan	87
+工程院	Ggung Wcang Gyuon	87
 工程院	Ggung cheng Gyuon	87
 工程院	Ggung cheng yuan	87
 工程院	gong Gcen Gyuon	87
@@ -277930,6 +277997,7 @@ use_preset_vocabulary: false
 工程项目	Ggung Gcen Ghong mu	31
 工程项目	Ggung Gcen xiang Gmuk	31
 工程项目	Ggung Gcen xiang mu	31
+工程项目	Ggung Wcang Ghong Gmuk	31
 工程项目	Ggung cheng Ghong Gmuk	31
 工程项目	Ggung cheng Ghong mu	31
 工程项目	Ggung cheng xiang Gmuk	31
@@ -277996,6 +278064,7 @@ use_preset_vocabulary: false
 工艺性	gong Gyi xing	10
 工艺性	gong yi xing	10
 工艺流程	Ggung Gyi Gliu Gcen	28
+工艺流程	Ggung Gyi Gliu Wcang	28
 工艺流程	Ggung Gyi Gliu cheng	28
 工艺流程	gong Gyi Gliu Gcen	28
 工艺流程	gong Gyi Gliu cheng	28
@@ -282578,10 +282647,12 @@ use_preset_vocabulary: false
 希望	Gxi wang	200000
 希望	xi wang	200000
 希望工程	Gxi Gwong Ggung Gcen	57
+希望工程	Gxi Gwong Ggung Wcang	57
 希望工程	Gxi Gwong Ggung cheng	57
 希望工程	Gxi Gwong gong Gcen	57
 希望工程	Gxi Gwong gong cheng	57
 希望工程	Gxi Wmong Ggung Gcen	57
+希望工程	Gxi Wmong Ggung Wcang	57
 希望工程	Gxi wang Ggung Gcen	57
 希望工程	Gxi wang Ggung cheng	57
 希望工程	Gxi wang gong Gcen	57
@@ -287668,10 +287739,12 @@ use_preset_vocabulary: false
 并行处理	bing xing chu Gli	26
 并行处理	bing xing chu li	26
 并行工程	Gbin Gxin Ggung Gcen	7
+并行工程	Gbin Gxin Ggung Wcang	7
 并行工程	Gbin Gxin Ggung cheng	7
 并行工程	Gbin Gxin gong Gcen	7
 并行工程	Gbin Gxin gong cheng	7
 并行工程	Gbin Whên Ggung Gcen	7
+并行工程	Gbin Whên Ggung Wcang	7
 并行工程	Gbin xing Ggung Gcen	7
 并行工程	Gbin xing Ggung cheng	7
 并行工程	Gbin xing gong Gcen	7
@@ -293631,6 +293704,7 @@ use_preset_vocabulary: false
 建筑家	jian zhu Gga	12
 建筑家	jian zhu jia	12
 建筑工程	Gjiên Gzuk Ggung Gcen	17
+建筑工程	Gjiên Gzuk Ggung Wcang	17
 建筑工程	Gjiên Gzuk Ggung cheng	17
 建筑工程	Gjiên Gzuk gong Gcen	17
 建筑工程	Gjiên Gzuk gong cheng	17
@@ -293808,6 +293882,7 @@ use_preset_vocabulary: false
 建设史	jian she Gsï	14
 建设史	jian she shi	14
 建设工程	Gjiên Gsêt Ggung Gcen	21
+建设工程	Gjiên Gsêt Ggung Wcang	21
 建设工程	Gjiên Gsêt Ggung cheng	21
 建设工程	Gjiên Gsêt gong Gcen	21
 建设工程	Gjiên Gsêt gong cheng	21
@@ -300530,6 +300605,7 @@ use_preset_vocabulary: false
 归真	Ggui zhen	21
 归真	gui zhen	21
 归程	Ggui Gcen	17
+归程	Ggui Wcang	17
 归程	Ggui cheng	17
 归程	gui cheng	17
 归类	Ggui Glui	30077
@@ -302917,6 +302993,7 @@ use_preset_vocabulary: false
 征用	zheng Gyung	104
 征用	zheng yong	104
 征程	Gzen Gcen	108
+征程	Gzen Wcang	108
 征程	Gzen cheng	108
 征程	zheng Gcen	108
 征程	zheng cheng	108
@@ -305067,10 +305144,12 @@ use_preset_vocabulary: false
 微分学	wei Gfen xue	31
 微分学	wei fen xue	31
 微分方程	Gwi Gfen Gfong Gcen	356
+微分方程	Gwi Gfen Gfong Wcang	356
 微分方程	Gwi Gfen Gfong cheng	356
 微分方程	Gwi Gfen fang Gcen	356
 微分方程	Gwi Gfen fang cheng	356
 微分方程	Wmi Gfen Gfong Gcen	356
+微分方程	Wmi Gfen Gfong Wcang	356
 微分方程	wei Gfen Gfong Gcen	356
 微分方程	wei Gfen Gfong cheng	356
 微分方程	wei Gfen fang Gcen	356
@@ -312387,6 +312466,7 @@ use_preset_vocabulary: false
 总工会	zong gong hui	247
 总工程师	Gzung Ggung Gcen Gsï	383
 总工程师	Gzung Ggung Gcen shi	383
+总工程师	Gzung Ggung Wcang Gsï	383
 总工程师	Gzung Ggung cheng Gsï	383
 总工程师	Gzung Ggung cheng shi	383
 总工程师	Gzung gong Gcen Gsï	383
@@ -327498,9 +327578,11 @@ use_preset_vocabulary: false
 执行机构	zhi xing ji gou	61
 执行程序	Gzïk Gxin Gcen Gxyu	19
 执行程序	Gzïk Gxin Gcen xu	19
+执行程序	Gzïk Gxin Wcang Gxyu	19
 执行程序	Gzïk Gxin cheng Gxyu	19
 执行程序	Gzïk Gxin cheng xu	19
 执行程序	Gzïk Whên Gcen Gxyu	19
+执行程序	Gzïk Whên Wcang Gxyu	19
 执行程序	Gzïk xing Gcen Gxyu	19
 执行程序	Gzïk xing Gcen xu	19
 执行程序	Gzïk xing cheng Gxyu	19
@@ -328030,6 +328112,7 @@ use_preset_vocabulary: false
 扬科维	yang ke Gwi	25
 扬科维	yang ke wei	25
 扬程	Gyong Gcen	29
+扬程	Gyong Wcang	29
 扬程	Gyong cheng	29
 扬程	yang Gcen	29
 扬程	yang cheng	29
@@ -342312,6 +342395,7 @@ use_preset_vocabulary: false
 控制室	kong zhi Gsïk	27
 控制室	kong zhi shi	27
 控制工程	Gkung Gzï Ggung Gcen	21
+控制工程	Gkung Gzï Ggung Wcang	21
 控制工程	Gkung Gzï Ggung cheng	21
 控制工程	Gkung Gzï gong Gcen	21
 控制工程	Gkung Gzï gong cheng	21
@@ -342393,6 +342477,7 @@ use_preset_vocabulary: false
 控制点	kong zhi dian	31
 控制程序	Gkung Gzï Gcen Gxyu	8
 控制程序	Gkung Gzï Gcen xu	8
+控制程序	Gkung Gzï Wcang Gxyu	8
 控制程序	Gkung Gzï cheng Gxyu	8
 控制程序	Gkung Gzï cheng xu	8
 控制程序	Gkung zhi Gcen Gxyu	8
@@ -344422,8 +344507,13 @@ use_preset_vocabulary: false
 搦得	Glak de	86865
 搦得	nuo Gdêt	86865
 搦得	nuo de	86865
-搧	Gsên	4720
-搧	shan	4720
+搧	Gsên	164372
+搧	shan	164372
+搧巴掌	Gsên Gba Gzong	100000
+搧巴掌	Gsên Gba zhang	100000
+搧巴掌	shan Gba Gzong	100000
+搧巴掌	shan Gba zhang	100000
+搧巴掌	shan ba zhang	100000
 搨	Gdat	121000
 搨	ta	121000
 搩	Gqiêt	4998
@@ -344688,6 +344778,7 @@ use_preset_vocabulary: false
 携手并肩	xie shou bing Gjiên	11
 携手并肩	xie shou bing jian	11
 携程	Gfui Gcen	59
+携程	Gfui Wcang	59
 携程	Gfui cheng	59
 携程	xie Gcen	59
 携程	xie cheng	59
@@ -346818,8 +346909,16 @@ use_preset_vocabulary: false
 擢升	Gcok sheng	60
 擢升	zhuo Gsen	60
 擢升	zhuo sheng	60
-擤	Gsên	4395
-擤	xing	4395
+擤	Gsên	100000
+擤	xing	100000
+擤鼻涕	Gsên Gpit Gdi	100000
+擤鼻涕	Gsên Gpit ti	100000
+擤鼻涕	Gsên bi Gdi	100000
+擤鼻涕	Gsên bi ti	100000
+擤鼻涕	xing Gpit Gdi	100000
+擤鼻涕	xing Gpit ti	100000
+擤鼻涕	xing bi Gdi	100000
+擤鼻涕	xing bi ti	100000
 擥	Glan	5198
 擦	Gcat	145000
 擦	ca	145000
@@ -351481,6 +351580,7 @@ use_preset_vocabulary: false
 教科文卫委员会	Ggau Gkuo Gwun Gwi Gwi Gyuon Gfui	10
 教科文卫委员会	jiao ke wen wei wei yuan hui	10
 教程	Ggau Gcen	30117
+教程	Ggau Wcang	30117
 教程	Ggau cheng	30117
 教程	jiao Gcen	30117
 教程	jiao cheng	30117
@@ -362271,11 +362371,13 @@ use_preset_vocabulary: false
 方砖	fang Gzon	191
 方砖	fang zhuan	191
 方程	Gfong Gcen	1150
+方程	Gfong Wcang	1150
 方程	Gfong cheng	1150
 方程	fang Gcen	1150
 方程	fang cheng	1150
 方程式	Gfong Gcen Gsïk	160
 方程式	Gfong Gcen shi	160
+方程式	Gfong Wcang Gsïk	160
 方程式	Gfong cheng Gsïk	160
 方程式	Gfong cheng shi	160
 方程式	fang Gcen Gsïk	160
@@ -362283,6 +362385,7 @@ use_preset_vocabulary: false
 方程式	fang cheng Gsïk	160
 方程式	fang cheng shi	160
 方程组	Gfong Gcen Gzu	146
+方程组	Gfong Wcang Gzu	146
 方程组	Gfong cheng Gzu	146
 方程组	fang Gcen Gzu	146
 方程组	fang cheng Gzu	146
@@ -363347,6 +363450,7 @@ use_preset_vocabulary: false
 旅社	lv Gsa	80
 旅社	lv she	80
 旅程	Glyu Gcen	130
+旅程	Glyu Wcang	130
 旅程	Glyu cheng	130
 旅程	lv Gcen	130
 旅程	lv cheng	130
@@ -366233,6 +366337,7 @@ use_preset_vocabulary: false
 日夜	ri Gya	871
 日夜	ri ye	871
 日夜兼程	Glet Gya Ggan Gcen	46
+日夜兼程	Glet Gya Ggan Wcang	46
 日夜兼程	Glet Gya Ggan cheng	46
 日夜兼程	Glet Gya jian Gcen	46
 日夜兼程	Glet Gya jian cheng	46
@@ -366241,6 +366346,7 @@ use_preset_vocabulary: false
 日夜兼程	Glet ye jian Gcen	46
 日夜兼程	Glet ye jian cheng	46
 日夜兼程	Wnit Gya Ggan Gcen	46
+日夜兼程	Wnit Gya Ggan Wcang	46
 日夜兼程	ri Gya Ggan Gcen	46
 日夜兼程	ri Gya Ggan cheng	46
 日夜兼程	ri Gya jian Gcen	46
@@ -367102,15 +367208,19 @@ use_preset_vocabulary: false
 日积月累	ri ji yue Glui	58
 日积月累	ri ji yue lei	58
 日程	Glet Gcen	322
+日程	Glet Wcang	322
 日程	Glet cheng	322
 日程	Wnit Gcen	322
+日程	Wnit Wcang	322
 日程	ri Gcen	322
 日程	ri cheng	322
 日程表	Glet Gcen Gbiêu	29
 日程表	Glet Gcen biao	29
+日程表	Glet Wcang Gbiêu	29
 日程表	Glet cheng Gbiêu	29
 日程表	Glet cheng biao	29
 日程表	Wnit Gcen Gbiêu	29
+日程表	Wnit Wcang Gbiêu	29
 日程表	ri Gcen Gbiêu	29
 日程表	ri Gcen biao	29
 日程表	ri cheng Gbiêu	29
@@ -372611,6 +372721,7 @@ use_preset_vocabulary: false
 昼夜	zhou Gya	25887
 昼夜	zhou ye	25887
 昼夜兼程	Gzeu Gya Ggan Gcen	8
+昼夜兼程	Gzeu Gya Ggan Wcang	8
 昼夜兼程	Gzeu Gya Ggan cheng	8
 昼夜兼程	Gzeu Gya jian Gcen	8
 昼夜兼程	Gzeu Gya jian cheng	8
@@ -378982,6 +379093,7 @@ use_preset_vocabulary: false
 有效值	you xiao Gzïk	20
 有效值	you xiao zhi	20
 有效射程	Gyiu Ghau Gsa Gcen	114
+有效射程	Gyiu Ghau Gsa Wcang	114
 有效射程	Gyiu Ghau Gsa cheng	114
 有效射程	Gyiu Ghau she Gcen	114
 有效射程	Gyiu Ghau she cheng	114
@@ -380518,6 +380630,7 @@ use_preset_vocabulary: false
 服务社	fu wu she	36
 服务程序	Gfuk Gwu Gcen Gxyu	8
 服务程序	Gfuk Gwu Gcen xu	8
+服务程序	Gfuk Gwu Wcang Gxyu	8
 服务程序	Gfuk Gwu cheng Gxyu	8
 服务程序	Gfuk Gwu cheng xu	8
 服务程序	fu Gwu Gcen Gxyu	8
@@ -415744,6 +415857,7 @@ use_preset_vocabulary: false
 水利局	shui Gli ju	13
 水利局	shui li ju	13
 水利工程	Gsui Gli Ggung Gcen	264
+水利工程	Gsui Gli Ggung Wcang	264
 水利工程	Gsui Gli Ggung cheng	264
 水利工程	Gsui Gli gong Gcen	264
 水利工程	Gsui Gli gong cheng	264
@@ -417009,6 +417123,7 @@ use_preset_vocabulary: false
 水禽	shui Gqin	43
 水禽	shui qin	43
 水程	Gsui Gcen	7
+水程	Gsui Wcang	7
 水程	Gsui cheng	7
 水程	shui Gcen	7
 水程	shui cheng	7
@@ -431621,9 +431736,11 @@ use_preset_vocabulary: false
 流离失所	Gliu Gli shi suo	67
 流离失所	liu li shi suo	67
 流程	Gliu Gcen	200000
+流程	Gliu Wcang	200000
 流程	Gliu cheng	200000
 流程	liu cheng	200000
 流程图	Gliu Gcen Gtu	18
+流程图	Gliu Wcang Gtu	18
 流程图	Gliu cheng Gtu	18
 流程图	liu cheng tu	18
 流窜	Gliu Gcon	56
@@ -432741,6 +432858,7 @@ use_preset_vocabulary: false
 浒	Gxyu	90000
 浒	hu	90000
 浓	Glung	126878
+浓	Gniung	126878
 浓	nong	126878
 浓厚	Glung Ghêu	1369
 浓厚	Glung hou	1369
@@ -433953,6 +434071,7 @@ use_preset_vocabulary: false
 海军工程大学	Ghai Gjyun Ggung Gcen Gtai xue	261
 海军工程大学	Ghai Gjyun Ggung Gcen da Ghok	261
 海军工程大学	Ghai Gjyun Ggung Gcen da xue	261
+海军工程大学	Ghai Gjyun Ggung Wcang Gtai Ghok	261
 海军工程大学	Ghai Gjyun Ggung cheng Gtai Ghok	261
 海军工程大学	Ghai Gjyun Ggung cheng Gtai xue	261
 海军工程大学	Ghai Gjyun Ggung cheng da Ghok	261
@@ -441883,6 +442002,7 @@ use_preset_vocabulary: false
 游移不定	you Gyi bu ding	13
 游移不定	you yi bu ding	13
 游程	Gyiu Gcen	20
+游程	Gyiu Wcang	20
 游程	Gyiu cheng	20
 游程	you Gcen	20
 游程	you cheng	20
@@ -443224,6 +443344,7 @@ use_preset_vocabulary: false
 源码	yuan ma	10
 源程序	Gnyuon Gcen Gxyu	33
 源程序	Gnyuon Gcen xu	33
+源程序	Gnyuon Wcang Gxyu	33
 源程序	Gnyuon cheng Gxyu	33
 源程序	Gnyuon cheng xu	33
 源程序	yuan Gcen Gxyu	33
@@ -458598,6 +458719,7 @@ use_preset_vocabulary: false
 特征性	te zheng Gxin	45
 特征性	te zheng xing	45
 特征方程	Gtêt Gzen Gfong Gcen	10
+特征方程	Gtêt Gzen Gfong Wcang	10
 特征方程	Gtêt Gzen Gfong cheng	10
 特征方程	Gtêt Gzen fang Gcen	10
 特征方程	Gtêt Gzen fang cheng	10
@@ -459725,6 +459847,7 @@ use_preset_vocabulary: false
 状态	zhuang Gtai	177715
 状态	zhuang tai	177715
 状态方程	Gcong Gtai Gfong Gcen	47
+状态方程	Gcong Gtai Gfong Wcang	47
 状态方程	Gcong Gtai Gfong cheng	47
 状态方程	Gcong Gtai fang Gcen	47
 状态方程	Gcong Gtai fang cheng	47
@@ -468321,6 +468444,7 @@ use_preset_vocabulary: false
 环境变	huan jing Gbiên	7
 环境变	huan jing bian	7
 环境工程	Gfan Gjin Ggung Gcen	8
+环境工程	Gfan Gjin Ggung Wcang	8
 环境工程	Gfan Gjin Ggung cheng	8
 环境工程	Gfan Gjin gong Gcen	8
 环境工程	Gfan Gjin gong cheng	8
@@ -468329,6 +468453,7 @@ use_preset_vocabulary: false
 环境工程	Gfan jing gong Gcen	8
 环境工程	Gfan jing gong cheng	8
 环境工程	Gwan Gjin Ggung Gcen	8
+环境工程	Gwan Gjin Ggung Wcang	8
 环境工程	huan Gjin Ggung Gcen	8
 环境工程	huan Gjin Ggung cheng	8
 环境工程	huan Gjin gong Gcen	8
@@ -475003,6 +475128,7 @@ use_preset_vocabulary: false
 用户界面	yong hu jie mian	28
 用户程序	Gyung Gfu Gcen Gxyu	13
 用户程序	Gyung Gfu Gcen xu	13
+用户程序	Gyung Gfu Wcang Gxyu	13
 用户程序	Gyung Gfu cheng Gxyu	13
 用户程序	Gyung Gfu cheng xu	13
 用户程序	Gyung hu Gcen Gxyu	13
@@ -477796,6 +477922,7 @@ use_preset_vocabulary: false
 电气化	dian qi hua	443
 电气工程师	Gtiên Gqi Ggung Gcen Gsï	18
 电气工程师	Gtiên Gqi Ggung Gcen shi	18
+电气工程师	Gtiên Gqi Ggung Wcang Gsï	18
 电气工程师	Gtiên Gqi Ggung cheng Gsï	18
 电气工程师	Gtiên Gqi Ggung cheng shi	18
 电气工程师	Gtiên Gqi gong Gcen Gsï	18
@@ -480686,6 +480813,7 @@ use_preset_vocabulary: false
 疗法	liao Gfat	702
 疗法	liao fa	702
 疗程	Gliêu Gcen	148
+疗程	Gliêu Wcang	148
 疗程	Gliêu cheng	148
 疗程	liao Gcen	148
 疗程	liao cheng	148
@@ -481561,6 +481689,7 @@ use_preset_vocabulary: false
 病毒感染者	bing du gan ran zhe	38
 病毒程序	Gpiang Gtuk Gcen Gxyu	7
 病毒程序	Gpiang Gtuk Gcen xu	7
+病毒程序	Gpiang Gtuk Wcang Gxyu	7
 病毒程序	Gpiang Gtuk cheng Gxyu	7
 病毒程序	Gpiang Gtuk cheng xu	7
 病毒程序	Gpiang du Gcen Gxyu	7
@@ -481568,6 +481697,7 @@ use_preset_vocabulary: false
 病毒程序	Gpiang du cheng Gxyu	7
 病毒程序	Gpiang du cheng xu	7
 病毒程序	Wpin Gtuk Gcen Gxyu	7
+病毒程序	Wpin Gtuk Wcang Gxyu	7
 病毒程序	bing Gtuk Gcen Gxyu	7
 病毒程序	bing Gtuk Gcen xu	7
 病毒程序	bing Gtuk cheng Gxyu	7
@@ -481633,8 +481763,10 @@ use_preset_vocabulary: false
 病种	bing Gzung	55
 病种	bing zhong	55
 病程	Gpiang Gcen	169
+病程	Gpiang Wcang	169
 病程	Gpiang cheng	169
 病程	Wpin Gcen	169
+病程	Wpin Wcang	169
 病程	bing Gcen	169
 病程	bing cheng	169
 病者	Gpiang Gza	39
@@ -482880,6 +483012,7 @@ use_preset_vocabulary: false
 登科	deng Gkuo	16
 登科	deng ke	16
 登程	Gdên Gcen	24
+登程	Gdên Wcang	24
 登程	Gdên cheng	24
 登程	deng Gcen	24
 登程	deng cheng	24
@@ -490988,6 +491121,7 @@ use_preset_vocabulary: false
 目标区	mu biao qu	31
 目标程序	Gmuk Gbiêu Gcen Gxyu	21
 目标程序	Gmuk Gbiêu Gcen xu	21
+目标程序	Gmuk Gbiêu Wcang Gxyu	21
 目标程序	Gmuk Gbiêu cheng Gxyu	21
 目标程序	Gmuk Gbiêu cheng xu	21
 目标程序	Gmuk biao Gcen Gxyu	21
@@ -497588,6 +497722,7 @@ use_preset_vocabulary: false
 短短的	duan duan Gdit	436
 短短的	duan duan de	436
 短程	Gdon Gcen	154
+短程	Gdon Wcang	154
 短程	Gdon cheng	154
 短程	duan Gcen	154
 短程	duan cheng	154
@@ -511235,15 +511370,18 @@ use_preset_vocabulary: false
 稉	Ggiên	4309
 稉	jing	4309
 稊	Gti	4175
+程	Gcang	125000
 程	Gcen	125000
 程	cheng	125000
 程仪	Gcen Gyi	12
+程仪	Wcang Gyi	12
 程仪	cheng Gyi	12
 程仪	cheng yi	12
 程俊俊	Gcen Gjyun Gjyun	10
 程俊俊	Gcen Gjyun jun	10
 程俊俊	Gcen jun Gjyun	10
 程俊俊	Gcen jun jun	10
+程俊俊	Wcang Gjyun Gjyun	10
 程俊俊	cheng Gjyun Gjyun	10
 程俊俊	cheng Gjyun jun	10
 程俊俊	cheng jun Gjyun	10
@@ -511253,12 +511391,15 @@ use_preset_vocabulary: false
 程先生	Gcen Gxiên sheng	190
 程先生	Gcen xian Gsên	190
 程先生	Gcen xian sheng	190
+程先生	Wcang Gxiên Gsên	190
+程先生	Wcang Gxiên Wsang	190
 程先生	cheng Gxiên Gsên	190
 程先生	cheng Gxiên sheng	190
 程先生	cheng xian Gsên	190
 程先生	cheng xian sheng	190
 程咬金	Gcen Gngau Gjin	16
 程咬金	Gcen yao Gjin	16
+程咬金	Wcang Gngau Gjin	16
 程咬金	cheng Gngau Gjin	16
 程咬金	cheng yao Gjin	16
 程咬金	cheng yao jin	16
@@ -511267,6 +511408,8 @@ use_preset_vocabulary: false
 程国平	Gcen Gguêt ping	8
 程国平	Gcen guo Gpin	8
 程国平	Gcen guo ping	8
+程国平	Wcang Gguêt Gpin	8
+程国平	Wcang Gguêt Wpiang	8
 程国平	cheng Gguêt Gpin	8
 程国平	cheng Gguêt ping	8
 程国平	cheng guo Gpin	8
@@ -511275,12 +511418,14 @@ use_preset_vocabulary: false
 程国祥	Gcen Gguêt xiang	13
 程国祥	Gcen guo Gxiong	13
 程国祥	Gcen guo xiang	13
+程国祥	Wcang Gguêt Gxiong	13
 程国祥	cheng Gguêt Gxiong	13
 程国祥	cheng Gguêt xiang	13
 程国祥	cheng guo Gxiong	13
 程国祥	cheng guo xiang	13
 程坛主	Gcen Gtan Gzu	8
 程坛主	Gcen Gtan zhu	8
+程坛主	Wcang Gtan Gzu	8
 程坛主	cheng Gtan Gzu	8
 程坛主	cheng Gtan zhu	8
 程坛主	cheng tan zhu	8
@@ -511288,6 +511433,7 @@ use_preset_vocabulary: false
 程大位	Gcen Gtai wei	12
 程大位	Gcen da Gwi	12
 程大位	Gcen da wei	12
+程大位	Wcang Gtai Gwi	12
 程大位	cheng Gtai Gwi	12
 程大位	cheng Gtai wei	12
 程大位	cheng da Gwi	12
@@ -511295,11 +511441,14 @@ use_preset_vocabulary: false
 程太守	Gcen Gtai Gseu	7
 程太守	Gcen Gtai Gxiu	7
 程太守	Gcen Gtai shou	7
+程太守	Wcang Gtai Gseu	7
+程太守	Wcang Gtai Gxiu	7
 程太守	cheng Gtai Gseu	7
 程太守	cheng Gtai shou	7
 程太守	cheng tai shou	7
 程姑娘	Gcen Ggu Gniong	8
 程姑娘	Gcen Ggu niang	8
+程姑娘	Wcang Ggu Gniong	8
 程姑娘	cheng Ggu Gniong	8
 程姑娘	cheng Ggu niang	8
 程姑娘	cheng gu niang	8
@@ -511307,6 +511456,7 @@ use_preset_vocabulary: false
 程子华	Gcen Gzï hua	19
 程子华	Gcen zi Gfa	19
 程子华	Gcen zi hua	19
+程子华	Wcang Gzï Gfa	19
 程子华	cheng Gzï Gfa	19
 程子华	cheng Gzï hua	19
 程子华	cheng zi Gfa	19
@@ -511315,18 +511465,21 @@ use_preset_vocabulary: false
 程帮主	Gcen Gbong zhu	7
 程帮主	Gcen bang Gzu	7
 程帮主	Gcen bang zhu	7
+程帮主	Wcang Gbong Gzu	7
 程帮主	cheng Gbong Gzu	7
 程帮主	cheng Gbong zhu	7
 程帮主	cheng bang Gzu	7
 程帮主	cheng bang zhu	7
 程序	Gcen Gxyu	200000
 程序	Gcen xu	200000
+程序	Wcang Gxyu	200000
 程序	cheng Gxyu	200000
 程序	cheng xu	200000
 程序代码	Gcen Gxyu Gtai Gma	10
 程序代码	Gcen Gxyu dai Gma	10
 程序代码	Gcen xu Gtai Gma	10
 程序代码	Gcen xu dai Gma	10
+程序代码	Wcang Gxyu Gtai Gma	10
 程序代码	cheng Gxyu Gtai Gma	10
 程序代码	cheng Gxyu dai Gma	10
 程序代码	cheng xu Gtai Gma	10
@@ -511336,6 +511489,7 @@ use_preset_vocabulary: false
 程序包	Gcen Gxyu bao	8
 程序包	Gcen xu Gbau	8
 程序包	Gcen xu bao	8
+程序包	Wcang Gxyu Gbau	8
 程序包	cheng Gxyu Gbau	8
 程序包	cheng Gxyu bao	8
 程序包	cheng xu Gbau	8
@@ -511344,6 +511498,7 @@ use_preset_vocabulary: false
 程序化	Gcen Gxyu hua	47
 程序化	Gcen xu Gfa	47
 程序化	Gcen xu hua	47
+程序化	Wcang Gxyu Gfa	47
 程序化	cheng Gxyu Gfa	47
 程序化	cheng Gxyu hua	47
 程序化	cheng xu Gfa	47
@@ -511352,6 +511507,7 @@ use_preset_vocabulary: false
 程序员	Gcen Gxyu yuan	170
 程序员	Gcen xu Gyuon	170
 程序员	Gcen xu yuan	170
+程序员	Wcang Gxyu Gyuon	170
 程序员	cheng Gxyu Gyuon	170
 程序员	cheng Gxyu yuan	170
 程序员	cheng xu Gyuon	170
@@ -511360,6 +511516,7 @@ use_preset_vocabulary: false
 程序开发	Gcen Gxyu Gkai fa	17
 程序开发	Gcen xu Gkai Gfat	17
 程序开发	Gcen xu Gkai fa	17
+程序开发	Wcang Gxyu Gkai Gfat	17
 程序开发	cheng Gxyu Gkai Gfat	17
 程序开发	cheng Gxyu Gkai fa	17
 程序开发	cheng xu Gkai Gfat	17
@@ -511370,6 +511527,8 @@ use_preset_vocabulary: false
 程序性	Gcen Gxyu xing	44
 程序性	Gcen xu Gxin	44
 程序性	Gcen xu xing	44
+程序性	Wcang Gxyu Gxin	44
+程序性	Wcang Gxyu Wxiang	44
 程序性	cheng Gxyu Gxin	44
 程序性	cheng Gxyu xing	44
 程序性	cheng xu Gxin	44
@@ -511382,6 +511541,7 @@ use_preset_vocabulary: false
 程序控制	Gcen xu Gkung zhi	36
 程序控制	Gcen xu kong Gzï	36
 程序控制	Gcen xu kong zhi	36
+程序控制	Wcang Gxyu Gkung Gzï	36
 程序控制	cheng Gxyu Gkung Gzï	36
 程序控制	cheng Gxyu Gkung zhi	36
 程序控制	cheng Gxyu kong Gzï	36
@@ -511394,6 +511554,7 @@ use_preset_vocabulary: false
 程序段	Gcen Gxyu duan	8
 程序段	Gcen xu Gton	8
 程序段	Gcen xu duan	8
+程序段	Wcang Gxyu Gton	8
 程序段	cheng Gxyu Gton	8
 程序段	cheng Gxyu duan	8
 程序段	cheng xu Gton	8
@@ -511402,6 +511563,7 @@ use_preset_vocabulary: false
 程序法	Gcen Gxyu fa	24
 程序法	Gcen xu Gfat	24
 程序法	Gcen xu fa	24
+程序法	Wcang Gxyu Gfat	24
 程序法	cheng Gxyu Gfat	24
 程序法	cheng Gxyu fa	24
 程序法	cheng xu Gfat	24
@@ -511410,6 +511572,7 @@ use_preset_vocabulary: false
 程序设计	Gcen Gxyu she Gji	28
 程序设计	Gcen xu Gsêt Gji	28
 程序设计	Gcen xu she Gji	28
+程序设计	Wcang Gxyu Gsêt Gji	28
 程序设计	cheng Gxyu Gsêt Gji	28
 程序设计	cheng Gxyu she Gji	28
 程序设计	cheng xu Gsêt Gji	28
@@ -511420,6 +511583,8 @@ use_preset_vocabulary: false
 程序运行	Gcen Gxyu Gyun xing	8
 程序运行	Gcen xu Gyun Gxin	8
 程序运行	Gcen xu Gyun xing	8
+程序运行	Wcang Gxyu Gyun Gxin	8
+程序运行	Wcang Gxyu Gyun Whên	8
 程序运行	cheng Gxyu Gyun Gxin	8
 程序运行	cheng Gxyu Gyun xing	8
 程序运行	cheng xu Gyun Gxin	8
@@ -511427,38 +511592,45 @@ use_preset_vocabulary: false
 程序运行	cheng xu yun xing	8
 程度	Gcen Gtu	200000
 程度	Gcen du	200000
+程度	Wcang Gtu	200000
 程度	cheng Gtu	200000
 程度	cheng du	200000
 程式	Gcen Gsïk	25197
 程式	Gcen shi	25197
+程式	Wcang Gsïk	25197
 程式	cheng Gsïk	25197
 程式	cheng shi	25197
 程式化	Gcen Gsïk Gfa	36
 程式化	Gcen Gsïk hua	36
 程式化	Gcen shi Gfa	36
 程式化	Gcen shi hua	36
+程式化	Wcang Gsïk Gfa	36
 程式化	cheng Gsïk Gfa	36
 程式化	cheng Gsïk hua	36
 程式化	cheng shi Gfa	36
 程式化	cheng shi hua	36
 程弹	Gcen Gtan	14
 程弹	Gcen dan	14
+程弹	Wcang Gtan	14
 程弹	cheng Gtan	14
 程弹	cheng dan	14
 程志	Gcen Gzï	261
 程志	Gcen zhi	261
+程志	Wcang Gzï	261
 程志	cheng Gzï	261
 程志	cheng zhi	261
 程思远	Gcen Gsï Gyuon	18
 程思远	Gcen Gsï yuan	18
 程思远	Gcen si Gyuon	18
 程思远	Gcen si yuan	18
+程思远	Wcang Gsï Gyuon	18
 程思远	cheng Gsï Gyuon	18
 程思远	cheng Gsï yuan	18
 程思远	cheng si Gyuon	18
 程思远	cheng si yuan	18
 程控	Gcen Gkung	60
 程控	Gcen kong	60
+程控	Wcang Gkung	60
 程控	cheng Gkung	60
 程控	cheng kong	60
 程控电话	Gcen Gkung Gtiên Gfa	18
@@ -511470,6 +511642,8 @@ use_preset_vocabulary: false
 程控电话	Gcen kong Gtiên hua	18
 程控电话	Gcen kong dian Gfa	18
 程控电话	Gcen kong dian hua	18
+程控电话	Wcang Gkung Gtiên Gfa	18
+程控电话	Wcang Gkung Gtiên Wwa	18
 程控电话	cheng Gkung Gtiên Gfa	18
 程控电话	cheng Gkung Gtiên hua	18
 程控电话	cheng Gkung dian Gfa	18
@@ -511480,28 +511654,34 @@ use_preset_vocabulary: false
 程控电话	cheng kong dian hua	18
 程敏政	Gcen Gmin Gzen	17
 程敏政	Gcen Gmin zheng	17
+程敏政	Wcang Gmin Gzen	17
 程敏政	cheng Gmin Gzen	17
 程敏政	cheng Gmin zheng	17
 程敏政	cheng min zheng	17
 程文	Gcen Gwun	38
 程文	Gcen wen	38
+程文	Wcang Gwun	38
 程文	cheng Gwun	38
 程文	cheng wen	38
 程昱	Gcen Gyut	34
 程昱	Gcen yu	34
+程昱	Wcang Gyut	34
 程昱	cheng Gyut	34
 程昱	cheng yu	34
 程本直	Gcen Gben Gzïk	12
 程本直	Gcen Gben zhi	12
+程本直	Wcang Gben Gzïk	12
 程本直	cheng Gben Gzïk	12
 程本直	cheng Gben zhi	12
 程本直	cheng ben zhi	12
 程潜	Gcen Gqiên	23
 程潜	Gcen qian	23
+程潜	Wcang Gqiên	23
 程潜	cheng Gqiên	23
 程潜	cheng qian	23
 程灵素	Gcen Glin Gsu	753
 程灵素	Gcen ling Gsu	753
+程灵素	Wcang Glin Gsu	753
 程灵素	cheng Glin Gsu	753
 程灵素	cheng ling Gsu	753
 程灵素	cheng ling su	753
@@ -511510,6 +511690,8 @@ use_preset_vocabulary: false
 程灵胡	Gcen Glin hu	8
 程灵胡	Gcen ling Gfu	8
 程灵胡	Gcen ling hu	8
+程灵胡	Wcang Glin Gfu	8
+程灵胡	Wcang Glin Gwu	8
 程灵胡	cheng Glin Gfu	8
 程灵胡	cheng Glin hu	8
 程灵胡	cheng ling Gfu	8
@@ -511518,26 +511700,33 @@ use_preset_vocabulary: false
 程瑶迦	Gcen Gyêu jia	146
 程瑶迦	Gcen yao Gga	146
 程瑶迦	Gcen yao jia	146
+程瑶迦	Wcang Gyêu Gga	146
 程瑶迦	cheng Gyêu Gga	146
 程瑶迦	cheng Gyêu jia	146
 程瑶迦	cheng yao Gga	146
 程瑶迦	cheng yao jia	146
 程砚秋	Gcen Gniên Gqiu	28
 程砚秋	Gcen yan Gqiu	28
+程砚秋	Wcang Gniên Gqiu	28
 程砚秋	cheng Gniên Gqiu	28
 程砚秋	cheng yan Gqiu	28
 程砚秋	cheng yan qiu	28
 程程	Gcen Gcen	7
+程程	Gcen Wcang	7
 程程	Gcen cheng	7
+程程	Wcang Gcen	7
+程程	Wcang Wcang	7
 程程	cheng Gcen	7
 程程	cheng cheng	7
 程继先	Gcen Gji Gxiên	7
 程继先	Gcen Gji xian	7
+程继先	Wcang Gji Gxiên	7
 程继先	cheng Gji Gxiên	7
 程继先	cheng Gji xian	7
 程继先	cheng ji xian	7
 程维藩	Gcen Gwi Gfan	8
 程维藩	Gcen wei Gfan	8
+程维藩	Wcang Gwi Gfan	8
 程维藩	cheng Gwi Gfan	8
 程维藩	cheng wei Gfan	8
 程维藩	cheng wei fan	8
@@ -511545,28 +511734,33 @@ use_preset_vocabulary: false
 程英见	Gcen Gyin jian	17
 程英见	Gcen ying Gjiên	17
 程英见	Gcen ying jian	17
+程英见	Wcang Gyin Gjiên	17
 程英见	cheng Gyin Gjiên	17
 程英见	cheng Gyin jian	17
 程英见	cheng ying Gjiên	17
 程英见	cheng ying jian	17
 程贻举	Gcen Gyi Gjyu	259
 程贻举	Gcen Gyi ju	259
+程贻举	Wcang Gyi Gjyu	259
 程贻举	cheng Gyi Gjyu	259
 程贻举	cheng Gyi ju	259
 程贻举	cheng yi ju	259
 程途	Gcen Gtu	14
+程途	Wcang Gtu	14
 程途	cheng Gtu	14
 程途	cheng tu	14
 程长庚	Gcen Gcong Ggiên	14
 程长庚	Gcen Gcong geng	14
 程长庚	Gcen chang Ggiên	14
 程长庚	Gcen chang geng	14
+程长庚	Wcang Gcong Ggiên	14
 程长庚	cheng Gcong Ggiên	14
 程长庚	cheng Gcong geng	14
 程长庚	cheng chang Ggiên	14
 程长庚	cheng chang geng	14
 程陆	Gcen Gluk	32
 程陆	Gcen lu	32
+程陆	Wcang Gluk	32
 程陆	cheng Gluk	32
 程陆	cheng lu	32
 程青竹	Gcen Gqin Gzuk	142
@@ -511574,12 +511768,15 @@ use_preset_vocabulary: false
 程青竹	Gcen Wqiang Gzuk	142
 程青竹	Gcen qing Gzuk	142
 程青竹	Gcen qing zhu	142
+程青竹	Wcang Gqin Gzuk	142
+程青竹	Wcang Wqiang Gzuk	142
 程青竹	cheng Gqin Gzuk	142
 程青竹	cheng Gqin zhu	142
 程青竹	cheng qing Gzuk	142
 程青竹	cheng qing zhu	142
 程颢	Gcen Ghau	47
 程颢	Gcen hao	47
+程颢	Wcang Ghau	47
 程颢	cheng Ghau	47
 程颢	cheng hao	47
 稌	Gqyu	5790
@@ -516222,6 +516419,7 @@ use_preset_vocabulary: false
 章炳麟	zhang bing Glin	44
 章炳麟	zhang bing lin	44
 章程	Gzong Gcen	1318
+章程	Gzong Wcang	1318
 章程	Gzong cheng	1318
 章程	zhang Gcen	1318
 章程	zhang cheng	1318
@@ -529081,6 +529279,7 @@ use_preset_vocabulary: false
 管理科学	guan li ke xue	92
 管理程序	Gguon Gli Gcen Gxyu	16
 管理程序	Gguon Gli Gcen xu	16
+管理程序	Gguon Gli Wcang Gxyu	16
 管理程序	Gguon Gli cheng Gxyu	16
 管理程序	Gguon Gli cheng xu	16
 管理程序	guan Gli Gcen Gxyu	16
@@ -532689,6 +532888,7 @@ use_preset_vocabulary: false
 系统对	Gxi tong Gdui	77
 系统对	xi tong dui	77
 系统工程	Gxi Gtung Ggung Gcen	224
+系统工程	Gxi Gtung Ggung Wcang	224
 系统工程	Gxi Gtung Ggung cheng	224
 系统工程	Gxi Gtung gong Gcen	224
 系统工程	Gxi Gtung gong cheng	224
@@ -536696,6 +536896,7 @@ use_preset_vocabulary: false
 纪略	Gji lve	8
 纪略	ji lve	8
 纪程	Gji Gcen	12
+纪程	Gji Wcang	12
 纪程	Gji cheng	12
 纪程	ji cheng	12
 纪纲	Gji Ggong	38
@@ -538312,10 +538513,12 @@ use_preset_vocabulary: false
 线性化	xian xing Gfa	11
 线性化	xian xing hua	11
 线性方程	Gxiên Gxin Gfong Gcen	19
+线性方程	Gxiên Gxin Gfong Wcang	19
 线性方程	Gxiên Gxin Gfong cheng	19
 线性方程	Gxiên Gxin fang Gcen	19
 线性方程	Gxiên Gxin fang cheng	19
 线性方程	Gxiên Wxiang Gfong Gcen	19
+线性方程	Gxiên Wxiang Gfong Wcang	19
 线性方程	Gxiên xing Gfong Gcen	19
 线性方程	Gxiên xing Gfong cheng	19
 线性方程	Gxiên xing fang Gcen	19
@@ -538329,10 +538532,12 @@ use_preset_vocabulary: false
 线性方程	xian xing fang Gcen	19
 线性方程	xian xing fang cheng	19
 线性方程组	Gxiên Gxin Gfong Gcen Gzu	40
+线性方程组	Gxiên Gxin Gfong Wcang Gzu	40
 线性方程组	Gxiên Gxin Gfong cheng Gzu	40
 线性方程组	Gxiên Gxin fang Gcen Gzu	40
 线性方程组	Gxiên Gxin fang cheng Gzu	40
 线性方程组	Gxiên Wxiang Gfong Gcen Gzu	40
+线性方程组	Gxiên Wxiang Gfong Wcang Gzu	40
 线性方程组	Gxiên xing Gfong Gcen Gzu	40
 线性方程组	Gxiên xing Gfong cheng Gzu	40
 线性方程组	Gxiên xing fang Gcen Gzu	40
@@ -541182,6 +541387,7 @@ use_preset_vocabulary: false
 结构化	jie gou hua	5055
 结构化程序	Gjiêt Ggiêu Gfa Gcen Gxyu	23
 结构化程序	Gjiêt Ggiêu Gfa Gcen xu	23
+结构化程序	Gjiêt Ggiêu Gfa Wcang Gxyu	23
 结构化程序	Gjiêt Ggiêu Gfa cheng Gxyu	23
 结构化程序	Gjiêt Ggiêu Gfa cheng xu	23
 结构化程序	Gjiêt Ggiêu hua Gcen Gxyu	23
@@ -542152,6 +542358,7 @@ use_preset_vocabulary: false
 绝热	jue Glêt	72
 绝热	jue re	72
 绝热过程	Gqyuot Glêt Gguo Gcen	26
+绝热过程	Gqyuot Glêt Gguo Wcang	26
 绝热过程	Gqyuot Glêt Gguo cheng	26
 绝热过程	Gqyuot re Gguo Gcen	26
 绝热过程	Gqyuot re Gguo cheng	26
@@ -544991,6 +545198,7 @@ use_preset_vocabulary: false
 编码器	bian Gma Gqi	16
 编码器	bian ma qi	16
 编程	Gbiên Gcen	75303
+编程	Gbiên Wcang	75303
 编程	Gbiên cheng	75303
 编程	bian Gcen	75303
 编程	bian cheng	75303
@@ -545088,6 +545296,7 @@ use_preset_vocabulary: false
 编译局	bian yi ju	8
 编译程序	Gbiên Gyit Gcen Gxyu	37
 编译程序	Gbiên Gyit Gcen xu	37
+编译程序	Gbiên Gyit Wcang Gxyu	37
 编译程序	Gbiên Gyit cheng Gxyu	37
 编译程序	Gbiên Gyit cheng xu	37
 编译程序	Gbiên yi Gcen Gxyu	37
@@ -545329,6 +545538,23 @@ use_preset_vocabulary: false
 缠夹	Gcên jia	34
 缠夹	chan Ggat	34
 缠夹	chan jia	34
+缠手缠脚	Gcên Gseu Gcên Gjiok	100000
+缠手缠脚	Gcên Gseu Gcên jiao	100000
+缠手缠脚	Gcên Gseu chan Gjiok	100000
+缠手缠脚	Gcên Gseu chan jiao	100000
+缠手缠脚	Gcên Gxiu Gcên Gjiok	100000
+缠手缠脚	Gcên shou Gcên Gjiok	100000
+缠手缠脚	Gcên shou Gcên jiao	100000
+缠手缠脚	Gcên shou chan Gjiok	100000
+缠手缠脚	Gcên shou chan jiao	100000
+缠手缠脚	chan Gseu Gcên Gjiok	100000
+缠手缠脚	chan Gseu Gcên jiao	100000
+缠手缠脚	chan Gseu chan Gjiok	100000
+缠手缠脚	chan Gseu chan jiao	100000
+缠手缠脚	chan shou Gcên Gjiok	100000
+缠手缠脚	chan shou Gcên jiao	100000
+缠手缠脚	chan shou chan Gjiok	100000
+缠手缠脚	chan shou chan jiao	100000
 缠斗	Gcên Gdêu	79
 缠斗	Gcên dou	79
 缠斗	chan Gdêu	79
@@ -557859,6 +558085,7 @@ use_preset_vocabulary: false
 联票	lian Gpiêu	8
 联票	lian piao	8
 联程	Gliên Gcen	7
+联程	Gliên Wcang	7
 联程	Gliên cheng	7
 联程	lian Gcen	7
 联程	lian cheng	7
@@ -562553,8 +562780,10 @@ use_preset_vocabulary: false
 胡秉宸	hu bing Gsen	2643
 胡秉宸	hu bing chen	2643
 胡程	Gfu Gcen	17
+胡程	Gfu Wcang	17
 胡程	Gfu cheng	17
 胡程	Gwu Gcen	17
+胡程	Gwu Wcang	17
 胡程	hu Gcen	17
 胡程	hu cheng	17
 胡笳	Gfu Gga	16
@@ -571325,6 +571554,7 @@ use_preset_vocabulary: false
 航电	hang Gtiên	134
 航电	hang dian	134
 航程	Ghong Gcen	462
+航程	Ghong Wcang	462
 航程	Ghong cheng	462
 航程	hang Gcen	462
 航程	hang cheng	462
@@ -578889,6 +579119,7 @@ use_preset_vocabulary: false
 范文澜	Gfan wen Glan	35
 范文澜	fan wen lan	35
 范文程	Gfan Gwun Gcen	294
+范文程	Gfan Gwun Wcang	294
 范文程	Gfan Gwun cheng	294
 范文程	Gfan wen Gcen	294
 范文程	Gfan wen cheng	294
@@ -594179,15 +594410,19 @@ use_preset_vocabulary: false
 行礼	xing Gli	701
 行礼	xing li	701
 行程	Gxin Gcen	766
+行程	Gxin Wcang	766
 行程	Gxin cheng	766
 行程	Whên Gcen	766
+行程	Whên Wcang	766
 行程	xing Gcen	766
 行程	xing cheng	766
 行程表	Gxin Gcen Gbiêu	35
 行程表	Gxin Gcen biao	35
+行程表	Gxin Wcang Gbiêu	35
 行程表	Gxin cheng Gbiêu	35
 行程表	Gxin cheng biao	35
 行程表	Whên Gcen Gbiêu	35
+行程表	Whên Wcang Gbiêu	35
 行程表	xing Gcen Gbiêu	35
 行程表	xing Gcen biao	35
 行程表	xing cheng Gbiêu	35
@@ -601602,6 +601837,7 @@ use_preset_vocabulary: false
 规矩	Ggui ju	1594
 规矩	gui ju	1594
 规程	Ggui Gcen	282
+规程	Ggui Wcang	282
 规程	Ggui cheng	282
 规程	gui cheng	282
 规章	Ggui Gzong	602
@@ -604906,6 +605142,7 @@ use_preset_vocabulary: false
 计票	ji piao	47
 计程车	Gji Gcen Gca	17
 计程车	Gji Gcen che	17
+计程车	Gji Wcang Gca	17
 计程车	Gji cheng Gca	17
 计程车	Gji cheng che	17
 计程车	ji cheng che	17
@@ -605820,8 +606057,10 @@ use_preset_vocabulary: false
 议事堂	Gyi shi tang	8
 议事堂	yi shi tang	8
 议事日程	Gyi Gsï Glet Gcen	109
+议事日程	Gyi Gsï Glet Wcang	109
 议事日程	Gyi Gsï Glet cheng	109
 议事日程	Gyi Gsï Wnit Gcen	109
+议事日程	Gyi Gsï Wnit Wcang	109
 议事日程	Gyi Gsï ri Gcen	109
 议事日程	Gyi Gsï ri cheng	109
 议事日程	Gyi shi Glet Gcen	109
@@ -605900,6 +606139,7 @@ use_preset_vocabulary: false
 议案	Gyi an	2909
 议案	yi an	2909
 议程	Gyi Gcen	681
+议程	Gyi Wcang	681
 议程	Gyi cheng	681
 议程	yi cheng	681
 议论	Gyi Glun	1678
@@ -612526,6 +612766,7 @@ use_preset_vocabulary: false
 课目	ke Gmuk	487
 课目	ke mu	487
 课程	Gkuo Gcen	2765
+课程	Gkuo Wcang	2765
 课程	Gkuo cheng	2765
 课程	ke Gcen	2765
 课程	ke cheng	2765
@@ -614995,6 +615236,11 @@ use_preset_vocabulary: false
 豅	long	5092
 豆	Gtêu	120000
 豆	dou	120000
+豆乳	Gtêu Geo	100000
+豆乳	Gtêu Glu	100000
+豆乳	Gtêu ru	100000
+豆乳	dou Geo	100000
+豆乳	dou ru	100000
 豆制品	Gtêu Gzï Gpin	76
 豆制品	Gtêu zhi Gpin	76
 豆制品	dou Gzï Gpin	76
@@ -615088,6 +615334,7 @@ use_preset_vocabulary: false
 豆腐渣	dou Gfu zha	31
 豆腐渣	dou fu zha	31
 豆腐渣工程	Gtêu Gfu Gza Ggung Gcen	13
+豆腐渣工程	Gtêu Gfu Gza Ggung Wcang	13
 豆腐渣工程	Gtêu Gfu Gza Ggung cheng	13
 豆腐渣工程	Gtêu Gfu Gza gong Gcen	13
 豆腐渣工程	Gtêu Gfu Gza gong cheng	13
@@ -621293,6 +621540,7 @@ use_preset_vocabulary: false
 赛福鼎	Gsai fu ding	8
 赛福鼎	sai fu ding	8
 赛程	Gsai Gcen	96
+赛程	Gsai Wcang	96
 赛程	Gsai cheng	96
 赛程	sai cheng	96
 赛米尔	Gsai Gmi Geo	9
@@ -623627,6 +623875,7 @@ use_preset_vocabulary: false
 起眼	qi yan	92
 起码	Gqi Gma	607
 起程	Gqi Gcen	152
+起程	Gqi Wcang	152
 起程	Gqi cheng	152
 起程	qi cheng	152
 起稿	Gqi Ggau	8
@@ -626058,6 +626307,7 @@ use_preset_vocabulary: false
 路神	Glu shen	8
 路神	lu shen	8
 路程	Glu Gcen	297
+路程	Glu Wcang	297
 路程	Glu cheng	297
 路程	lu cheng	297
 路线	Glu Gxiên	29463
@@ -628230,6 +628480,7 @@ use_preset_vocabulary: false
 车祸	che Gfo	138
 车祸	che huo	138
 车程	Gca Gcen	2119
+车程	Gca Wcang	2119
 车程	Gca cheng	2119
 车程	che Gcen	2119
 车程	che cheng	2119
@@ -629490,9 +629741,13 @@ use_preset_vocabulary: false
 软件工具	ruan jian gong Gjyu	20
 软件工具	ruan jian gong ju	20
 软件工程	Glun Gjiên Ggung Gcen	377
+软件工程	Glun Gjiên Ggung Wcang	377
 软件工程	Glun Gqiên Ggung Gcen	377
+软件工程	Glun Gqiên Ggung Wcang	377
 软件工程	Gnyuon Gjiên Ggung Gcen	377
+软件工程	Gnyuon Gjiên Ggung Wcang	377
 软件工程	Gnyuon Gqiên Ggung Gcen	377
+软件工程	Gnyuon Gqiên Ggung Wcang	377
 软件工程	Gnyuon Gqiên Ggung cheng	377
 软件工程	Gnyuon Gqiên gong Gcen	377
 软件工程	Gnyuon Gqiên gong cheng	377
@@ -633936,10 +634191,12 @@ use_preset_vocabulary: false
 过秤	Gguo cheng	9
 过秤	guo cheng	9
 过程	Gguo Gcen	103051
+过程	Gguo Wcang	103051
 过程	Gguo cheng	103051
 过程	guo cheng	103051
 过程中	Gguo Gcen Gzung	20000
 过程中	Gguo Gcen zhong	20000
+过程中	Gguo Wcang Gzung	20000
 过程中	Gguo cheng Gzung	20000
 过程中	Gguo cheng zhong	20000
 过程中	guo cheng zhong	20000
@@ -635029,6 +635286,7 @@ use_preset_vocabulary: false
 近畿	jin Gqi	23
 近畿	jin ji	23
 近程	Gqin Gcen	199
+近程	Gqin Wcang	199
 近程	Gqin cheng	199
 近程	jin Gcen	199
 近程	jin cheng	199
@@ -635137,6 +635395,7 @@ use_preset_vocabulary: false
 返祖现象	Gfan Gzu xian xiang	11
 返祖现象	fan zu xian xiang	11
 返程	Gfan Gcen	87
+返程	Gfan Wcang	87
 返程	Gfan cheng	87
 返程	fan cheng	87
 返老还童	Gfan Glau Gfan Gtung	31
@@ -636106,6 +636365,7 @@ use_preset_vocabulary: false
 进益	Gjin yi	43
 进益	jin yi	43
 进程	Gjin Gcen	82589
+进程	Gjin Wcang	82589
 进程	Gjin cheng	82589
 进程	jin cheng	82589
 进站	Gjin Gzan	35
@@ -636503,6 +636763,7 @@ use_preset_vocabulary: false
 远离	yuan Gli	824
 远离	yuan li	824
 远程	Gyuon Gcen	989
+远程	Gyuon Wcang	989
 远程	Gyuon cheng	989
 远程	yuan Gcen	989
 远程	yuan cheng	989
@@ -640173,6 +640434,7 @@ use_preset_vocabulary: false
 途径	Gtu jing	2801
 途径	tu jing	2801
 途程	Gtu Gcen	20
+途程	Gtu Wcang	20
 途程	Gtu cheng	20
 途程	tu cheng	20
 途经	Gtu Gjin	187
@@ -642675,6 +642937,7 @@ use_preset_vocabulary: false
 遗传学家	Gyi chuan xue jia	45
 遗传学家	yi chuan xue jia	45
 遗传工程	Gyi Gcon Ggung Gcen	30
+遗传工程	Gyi Gcon Ggung Wcang	30
 遗传工程	Gyi Gcon Ggung cheng	30
 遗传工程	Gyi Gcon gong Gcen	30
 遗传工程	Gyi Gcon gong cheng	30
@@ -650724,10 +650987,12 @@ use_preset_vocabulary: false
 里甲	Gli jia	45
 里甲	li jia	45
 里程	Gli Gcen	1371
+里程	Gli Wcang	1371
 里程	Gli cheng	1371
 里程	li cheng	1371
 里程碑	Gli Gcen Gbi	265
 里程碑	Gli Gcen bei	265
+里程碑	Gli Wcang Gbi	265
 里程碑	Gli cheng Gbi	265
 里程碑	Gli cheng bei	265
 里程碑	li cheng bei	265
@@ -650735,6 +651000,7 @@ use_preset_vocabulary: false
 里程碑式	Gli Gcen Gbi shi	28
 里程碑式	Gli Gcen bei Gsïk	28
 里程碑式	Gli Gcen bei shi	28
+里程碑式	Gli Wcang Gbi Gsïk	28
 里程碑式	Gli cheng Gbi Gsïk	28
 里程碑式	Gli cheng Gbi shi	28
 里程碑式	Gli cheng bei Gsïk	28
@@ -650742,6 +651008,7 @@ use_preset_vocabulary: false
 里程碑式	li cheng bei shi	28
 里程表	Gli Gcen Gbiêu	9
 里程表	Gli Gcen biao	9
+里程表	Gli Wcang Gbiêu	9
 里程表	Gli cheng Gbiêu	9
 里程表	Gli cheng biao	9
 里程表	li cheng biao	9
@@ -652214,6 +652481,7 @@ use_preset_vocabulary: false
 量度	liang Gtu	94
 量度	liang du	94
 量程	Gliong Gcen	28
+量程	Gliong Wcang	28
 量程	Gliong cheng	28
 量程	liang Gcen	28
 量程	liang cheng	28
@@ -659320,6 +659588,7 @@ use_preset_vocabulary: false
 锦纶	jin lun	33
 锦绣	Gjin Gxiu	173
 锦绣前程	Gjin Gxiu Gqiên Gcen	16
+锦绣前程	Gjin Gxiu Gqiên Wcang	16
 锦绣前程	Gjin Gxiu Gqiên cheng	16
 锦绣前程	Gjin Gxiu qian Gcen	16
 锦绣前程	Gjin Gxiu qian cheng	16
@@ -660891,6 +661160,7 @@ use_preset_vocabulary: false
 长江三峡	chang jiang Gsan xia	583
 长江三峡	chang jiang san xia	583
 长江三峡工程	Gcong Ggong Gsan Ghat Ggung Gcen	7
+长江三峡工程	Gcong Ggong Gsan Ghat Ggung Wcang	7
 长江三峡工程	Gcong Ggong Gsan Ghat Ggung cheng	7
 长江三峡工程	Gcong Ggong Gsan Ghat gong Gcen	7
 长江三峡工程	Gcong Ggong Gsan Ghat gong cheng	7
@@ -665222,6 +665492,7 @@ use_preset_vocabulary: false
 防洪	fang Gfung	256
 防洪	fang hong	256
 防洪工程	Gfong Gfung Ggung Gcen	11
+防洪工程	Gfong Gfung Ggung Wcang	11
 防洪工程	Gfong Gfung Ggung cheng	11
 防洪工程	Gfong Gfung gong Gcen	11
 防洪工程	Gfong Gfung gong cheng	11
@@ -682295,6 +682566,7 @@ use_preset_vocabulary: false
 非对称	fei Gdui chen	37
 非对称	fei dui chen	37
 非工程	Gfui Ggung Gcen	13
+非工程	Gfui Ggung Wcang	13
 非工程	Gfui Ggung cheng	13
 非工程	Gfui gong Gcen	13
 非工程	Gfui gong cheng	13
@@ -685410,6 +685682,7 @@ use_preset_vocabulary: false
 音标	yin biao	200000
 音波	Gyin Gbo	9
 音程	Gyin Gcen	71
+音程	Gyin Wcang	71
 音程	Gyin cheng	71
 音程	yin cheng	71
 音符	Gyin Gfu	10107
@@ -692257,6 +692530,7 @@ use_preset_vocabulary: false
 馏分油	Gliu Gfen you	9
 馏分油	liu fen you	9
 馏程	Gliu Gcen	7
+馏程	Gliu Wcang	7
 馏程	Gliu cheng	7
 馏程	liu cheng	7
 馐	Gxiu	4813
@@ -695996,6 +696270,7 @@ use_preset_vocabulary: false
 马达声	Gma da sheng	20
 马达声	ma da sheng	20
 马远程	Gma Gyuon Gcen	18
+马远程	Gma Gyuon Wcang	18
 马远程	Gma Gyuon cheng	18
 马远程	Gma yuan Gcen	18
 马远程	Gma yuan cheng	18
@@ -696400,6 +696675,7 @@ use_preset_vocabulary: false
 驱动器	qu dong qi	65
 驱动程序	Gqyu Gtung Gcen Gxyu	22
 驱动程序	Gqyu Gtung Gcen xu	22
+驱动程序	Gqyu Gtung Wcang Gxyu	22
 驱动程序	Gqyu Gtung cheng Gxyu	22
 驱动程序	Gqyu Gtung cheng xu	22
 驱动程序	Gqyu dong Gcen Gxyu	22
@@ -699535,6 +699811,7 @@ use_preset_vocabulary: false
 高模量	gao mo Gliong	9
 高模量	gao mo liang	9
 高次方程	Ggau Gcï Gfong Gcen	23
+高次方程	Ggau Gcï Gfong Wcang	23
 高次方程	Ggau Gcï Gfong cheng	23
 高次方程	Ggau Gcï fang Gcen	23
 高次方程	Ggau Gcï fang cheng	23
@@ -699876,6 +700153,7 @@ use_preset_vocabulary: false
 高积云	gao ji Gyun	16
 高积云	gao ji yun	16
 高程	Ggau Gcen	480
+高程	Ggau Wcang	480
 高程	Ggau cheng	480
 高程	gao Gcen	480
 高程	gao cheng	480
@@ -704831,8 +705109,10 @@ use_preset_vocabulary: false
 鹏泰	peng Gtai	17
 鹏泰	peng tai	17
 鹏程	Gpung Gcen	40
+鹏程	Gpung Wcang	40
 鹏程	Gpung cheng	40
 鹏程	Wpên Gcen	40
+鹏程	Wpên Wcang	40
 鹏程	peng Gcen	40
 鹏程	peng cheng	40
 鹏笑道	Gpung Gxiêu Gtau	11
