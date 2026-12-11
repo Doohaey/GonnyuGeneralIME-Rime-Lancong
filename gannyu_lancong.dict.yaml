@@ -33754,10 +33754,10 @@ use_preset_vocabulary: false
 下辈子	xia Gbi zi	36
 下辈子	xia bei Gzï	36
 下辈子	xia bei zi	36
-下辖	Gha Gkai	1097
+下辖	Gha Ghat	1097
 下辖	Gha xia	1097
-下辖	Wga Gkai	1097
-下辖	xia Gkai	1097
+下辖	Wga Ghat	1097
+下辖	xia Ghat	1097
 下辖	xia xia	1097
 下边	Gha Gbiên	516
 下边	Gha bian	516
@@ -295699,12 +295699,12 @@ use_preset_vocabulary: false
 市话	Gsï hua	55
 市话	shi Gwa	55
 市话	shi hua	55
-市辖区	Gsï Gkai Gqyu	1061
-市辖区	Gsï Gkai qu	1061
+市辖区	Gsï Ghat Gqyu	1061
+市辖区	Gsï Ghat qu	1061
 市辖区	Gsï xia Gqyu	1061
 市辖区	Gsï xia qu	1061
-市辖区	shi Gkai Gqyu	1061
-市辖区	shi Gkai qu	1061
+市辖区	shi Ghat Gqyu	1061
+市辖区	shi Ghat qu	1061
 市辖区	shi xia Gqyu	1061
 市辖区	shi xia qu	1061
 市道	Gsï Gtau	12
@@ -360938,7 +360938,7 @@ use_preset_vocabulary: false
 提货	Gti huo	23
 提货	ti huo	23
 提起	Gti Gqi	1647
-提辖	Gti Gkai	113
+提辖	Gti Ghat	113
 提辖	Gti xia	113
 提辖	ti xia	113
 提速	Gti Gsuk	68
@@ -516816,18 +516816,18 @@ use_preset_vocabulary: false
 直路	Gzïk Glu	8
 直路	zhi Glu	8
 直路	zhi lu	8
-直辖	Gcet Gkai	707
-直辖	Gzïk Gkai	707
+直辖	Gcet Ghat	707
+直辖	Gzïk Ghat	707
 直辖	Gzïk xia	707
-直辖	zhi Gkai	707
+直辖	zhi Ghat	707
 直辖	zhi xia	707
-直辖市	Gcet Gkai Gsï	8933
-直辖市	Gzïk Gkai Gsï	8933
-直辖市	Gzïk Gkai shi	8933
+直辖市	Gcet Ghat Gsï	8933
+直辖市	Gzïk Ghat Gsï	8933
+直辖市	Gzïk Ghat shi	8933
 直辖市	Gzïk xia Gsï	8933
 直辖市	Gzïk xia shi	8933
-直辖市	zhi Gkai Gsï	8933
-直辖市	zhi Gkai shi	8933
+直辖市	zhi Ghat Gsï	8933
+直辖市	zhi Ghat shi	8933
 直辖市	zhi xia Gsï	8933
 直辖市	zhi xia shi	8933
 直达	Gcet Gdak	973
@@ -518320,13 +518320,13 @@ use_preset_vocabulary: false
 省视	Wsang Gsï	14
 省视	xing Gsï	14
 省视	xing shi	14
-省辖市	Gsên Gkai Gsï	1049
-省辖市	Gsên Gkai shi	1049
+省辖市	Gsên Ghat Gsï	1049
+省辖市	Gsên Ghat shi	1049
 省辖市	Gsên xia Gsï	1049
 省辖市	Gsên xia shi	1049
-省辖市	Wsang Gkai Gsï	1049
-省辖市	sheng Gkai Gsï	1049
-省辖市	sheng Gkai shi	1049
+省辖市	Wsang Ghat Gsï	1049
+省辖市	sheng Ghat Gsï	1049
+省辖市	sheng Ghat shi	1049
 省辖市	sheng xia Gsï	1049
 省辖市	sheng xia shi	1049
 省运会	Gsên Gyun Gfui	8
@@ -555884,24 +555884,24 @@ use_preset_vocabulary: false
 管路	Gguon Glu	32
 管路	guan Glu	32
 管路	guan lu	32
-管辖	Gguon Gkai	1846
+管辖	Gguon Ghat	1846
 管辖	Gguon xia	1846
-管辖	guan Gkai	1846
+管辖	guan Ghat	1846
 管辖	guan xia	1846
-管辖区	Gguon Gkai Gqyu	13
-管辖区	Gguon Gkai qu	13
+管辖区	Gguon Ghat Gqyu	13
+管辖区	Gguon Ghat qu	13
 管辖区	Gguon xia Gqyu	13
 管辖区	Gguon xia qu	13
-管辖区	guan Gkai Gqyu	13
-管辖区	guan Gkai qu	13
+管辖区	guan Ghat Gqyu	13
+管辖区	guan Ghat qu	13
 管辖区	guan xia Gqyu	13
 管辖区	guan xia qu	13
-管辖权	Gguon Gkai Gqyuon	169
-管辖权	Gguon Gkai quan	169
+管辖权	Gguon Ghat Gqyuon	169
+管辖权	Gguon Ghat quan	169
 管辖权	Gguon xia Gqyuon	169
 管辖权	Gguon xia quan	169
-管辖权	guan Gkai Gqyuon	169
-管辖权	guan Gkai quan	169
+管辖权	guan Ghat Gqyuon	169
+管辖权	guan Ghat quan	169
 管辖权	guan xia Gqyuon	169
 管辖权	guan xia quan	169
 管道	Gguon Gtau	101005
@@ -569954,9 +569954,9 @@ use_preset_vocabulary: false
 统购统销	tong gou Gtung xiao	92
 统购统销	tong gou tong Gxiêu	92
 统购统销	tong gou tong xiao	92
-统辖	Gtung Gkai	480
+统辖	Gtung Ghat	480
 统辖	Gtung xia	480
-统辖	tong Gkai	480
+统辖	tong Ghat	480
 统辖	tong xia	480
 统配	Gtung Gpi	21
 统配	Gtung pei	21
@@ -664014,19 +664014,19 @@ use_preset_vocabulary: false
 辕门	Gyuon Gmen	169
 辕门	yuan Gmen	169
 辕门	yuan men	169
-辖	Gkai	101515
+辖	Ghat	101515
 辖	xia	101515
-辖下	Gkai Gha	22
-辖下	Gkai Wga	22
-辖下	Gkai xia	22
+辖下	Ghat Gha	22
+辖下	Ghat Wga	22
+辖下	Ghat xia	22
 辖下	xia Gha	22
 辖下	xia xia	22
-辖制	Gkai Gzï	18
-辖制	Gkai zhi	18
+辖制	Ghat Gzï	18
+辖制	Ghat zhi	18
 辖制	xia Gzï	18
 辖制	xia zhi	18
-辖区	Gkai Gqyu	26733
-辖区	Gkai qu	26733
+辖区	Ghat Gqyu	26733
+辖区	Ghat qu	26733
 辖区	xia Gqyu	26733
 辖区	xia qu	26733
 辗	Gzen	101550
