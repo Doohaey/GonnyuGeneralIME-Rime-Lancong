@@ -3,7 +3,7 @@
 
 ---
 name: gannyu_lancong_old_rel
-version: "1.3.9"
+version: "1.3.10"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -16779,10 +16779,13 @@ use_preset_vocabulary: false
 一条龙	yi Gtiêu long	25093
 一条龙	yi tiao Glung	25093
 一条龙	yi tiao long	25093
+一来	Gyit Glai	854
 一来	Gyit Glêi	854
 一来	Gyit lai	854
 一来	yi Glêi	854
 一来	yi lai	854
+一来二去	Gyit Glai Geo Gqiê	48
+一来二去	Gyit Glai Geo Wqyu	48
 一来二去	Gyit Glêi Geo Gqiê	48
 一来二去	Gyit Glêi Geo Wqyu	48
 一来二去	Gyit Glêi Geo qu	48
@@ -19811,6 +19814,7 @@ use_preset_vocabulary: false
 一般无二	yi ban Gwu Geo	22
 一般无二	yi ban Gwu er	22
 一般无二	yi ban wu er	22
+一般来讲	Gyit Gbon Glai Ggong	85
 一般来讲	Gyit Gbon Glêi Ggong	85
 一般来讲	Gyit Gbon Glêi jiang	85
 一般来讲	Gyit Gbon lai Ggong	85
@@ -19827,6 +19831,7 @@ use_preset_vocabulary: false
 一般来讲	yi ban Glêi jiang	85
 一般来讲	yi ban lai Ggong	85
 一般来讲	yi ban lai jiang	85
+一般来说	Gyit Gbon Glai Gsot	146
 一般来说	Gyit Gbon Glêi Gsot	146
 一般来说	Gyit Gbon Glêi shuo	146
 一般来说	Gyit Gbon lai Gsot	146
@@ -19891,6 +19896,7 @@ use_preset_vocabulary: false
 一般见识	yi ban Gjiên shi	128
 一般见识	yi ban jian Gset	128
 一般见识	yi ban jian shi	128
+一般说来	Gyit Gbon Gsot Glai	399
 一般说来	Gyit Gbon Gsot Glêi	399
 一般说来	Gyit Gbon Gsot lai	399
 一般说来	Gyit Gbon shuo Glêi	399
@@ -27756,6 +27762,7 @@ use_preset_vocabulary: false
 三条	Gsan Gtiêu	25452
 三条	Gsan tiao	25452
 三条	san tiao	25452
+三来一补	Gsan Glai Gyit Gbu	9
 三来一补	Gsan Glêi Gyit Gbu	9
 三来一补	Gsan Glêi yi Gbu	9
 三来一补	Gsan lai Gyit Gbu	9
@@ -30247,6 +30254,7 @@ use_preset_vocabulary: false
 上村	Gsong Gcun	16
 上村	shang Gcun	16
 上村	shang cun	16
+上来	Gsong Glai	78970
 上来	Gsong Glêi	78970
 上来	Gsong lai	78970
 上来	shang Glêi	78970
@@ -32056,19 +32064,23 @@ use_preset_vocabulary: false
 下不了台	xia bu Gliêu Gtai	42
 下不了台	xia bu liao Gtai	42
 下不了台	xia bu liao tai	42
+下不来	Gha Gbet Glai	42
 下不来	Gha Gbet Glêi	42
 下不来	Gha Gbet lai	42
 下不来	Gha bu Glêi	42
 下不来	Gha bu lai	42
+下不来	Wga Gbet Glai	42
 下不来	Wga Gbet Glêi	42
 下不来	xia Gbet Glêi	42
 下不来	xia Gbet lai	42
 下不来	xia bu Glêi	42
 下不来	xia bu lai	42
+下不来台	Gha Gbet Glai Gtai	25013
 下不来台	Gha Gbet Glêi Gtai	25013
 下不来台	Gha Gbet lai Gtai	25013
 下不来台	Gha bu Glêi Gtai	25013
 下不来台	Gha bu lai Gtai	25013
+下不来台	Wga Gbet Glai Gtai	25013
 下不来台	Wga Gbet Glêi Gtai	25013
 下不来台	xia Gbet Glêi Gtai	25013
 下不来台	xia Gbet lai Gtai	25013
@@ -32708,8 +32720,10 @@ use_preset_vocabulary: false
 下机	Wga Gji	11
 下机	xia Gji	11
 下机	xia ji	11
+下来	Gha Glai	71620
 下来	Gha Glêi	71620
 下来	Gha lai	71620
+下来	Wga Glai	71620
 下来	Wga Glêi	71620
 下来	xia Glêi	71620
 下来	xia lai	71620
@@ -36848,6 +36862,7 @@ use_preset_vocabulary: false
 不朽	Gbet Gxiu	339
 不朽	bu Gxiu	339
 不朽	bu xiu	339
+不来梅	Gbet Glai Gmi	50087
 不来梅	Gbet Glêi Gmi	50087
 不来梅	Gbet Glêi mei	50087
 不来梅	Gbet lai Gmi	50087
@@ -39368,10 +39383,12 @@ use_preset_vocabulary: false
 与民更始	Gyu Gmin geng Gsï	10
 与民更始	Gyu Gmin geng shi	10
 与民更始	yu min geng shi	10
+与生俱来	Gyu Gsên Gjyu Glai	72
 与生俱来	Gyu Gsên Gjyu Glêi	72
 与生俱来	Gyu Gsên Gjyu lai	72
 与生俱来	Gyu Gsên ju Glêi	72
 与生俱来	Gyu Gsên ju lai	72
+与生俱来	Gyu Wsang Gjyu Glai	72
 与生俱来	Gyu Wsang Gjyu Glêi	72
 与生俱来	Gyu sheng Gjyu Glêi	72
 与生俱来	Gyu sheng Gjyu lai	72
@@ -43011,10 +43028,12 @@ use_preset_vocabulary: false
 东条英机	dong tiao Gyin Gji	40
 东条英机	dong tiao ying Gji	40
 东条英机	dong tiao ying ji	40
+东来	Gdung Glai	141
 东来	Gdung Glêi	141
 东来	Gdung lai	141
 东来	dong Glêi	141
 东来	dong lai	141
+东来顺	Gdung Glai Gsun	32
 东来顺	Gdung Glêi Gsun	32
 东来顺	Gdung Glêi shun	32
 东来顺	Gdung lai Gsun	32
@@ -59262,6 +59281,7 @@ use_preset_vocabulary: false
 举例	Gjyu Gli	60275
 举例	ju Gli	60275
 举例	ju li	60275
+举例来说	Gjyu Gli Glai Gsot	39
 举例来说	Gjyu Gli Glêi Gsot	39
 举例来说	Gjyu Gli Glêi shuo	39
 举例来说	Gjyu Gli lai Gsot	39
@@ -61881,7 +61901,9 @@ use_preset_vocabulary: false
 乘兴	Gsen xing	14
 乘兴	cheng Gxin	14
 乘兴	cheng xing	14
+乘兴而来	Gcen Gxin Geo Glai	10
 乘兴而来	Gcen Gxin Geo Glêi	10
+乘兴而来	Gsen Gxin Geo Glai	10
 乘兴而来	Gsen Gxin Geo Glêi	10
 乘兴而来	Gsen Gxin Geo lai	10
 乘兴而来	Gsen Gxin er Glêi	10
@@ -64018,6 +64040,7 @@ use_preset_vocabulary: false
 买方	Gmai Gfong	238
 买方	Gmai fang	238
 买方	mai fang	238
+买来	Gmai Glai	292
 买来	Gmai Glêi	292
 买来	Gmai lai	292
 买来	mai lai	292
@@ -64189,6 +64212,7 @@ use_preset_vocabulary: false
 乱放	Glon fang	26
 乱放	luan Gfong	26
 乱放	luan fang	26
+乱来	Glon Glai	46
 乱来	Glon Glêi	46
 乱来	Glon lai	46
 乱来	luan Glêi	46
@@ -68498,6 +68522,7 @@ use_preset_vocabulary: false
 二条	Geo tiao	32
 二条	er Gtiêu	32
 二条	er tiao	32
+二来	Geo Glai	5610
 二来	Geo Glêi	5610
 二来	Geo lai	5610
 二来	er Glêi	5610
@@ -79933,6 +79958,8 @@ use_preset_vocabulary: false
 人材	Wlen Gcai	50
 人材	ren Gcai	50
 人材	ren cai	50
+人来人往	Gnin Glai Gnin Gwong	83
+人来人往	Gnin Glai Wlen Gwong	83
 人来人往	Gnin Glêi Gnin Gwong	83
 人来人往	Gnin Glêi Gnin wang	83
 人来人往	Gnin Glêi Wlen Gwong	83
@@ -79942,6 +79969,8 @@ use_preset_vocabulary: false
 人来人往	Gnin lai Gnin wang	83
 人来人往	Gnin lai ren Gwong	83
 人来人往	Gnin lai ren wang	83
+人来人往	Wlen Glai Gnin Gwong	83
+人来人往	Wlen Glai Wlen Gwong	83
 人来人往	Wlen Glêi Gnin Gwong	83
 人来人往	Wlen Glêi Wlen Gwong	83
 人来人往	ren Glêi Gnin Gwong	83
@@ -79952,10 +79981,12 @@ use_preset_vocabulary: false
 人来人往	ren lai Gnin wang	83
 人来人往	ren lai ren Gwong	83
 人来人往	ren lai ren wang	83
+人来疯	Gnin Glai Gfung	14
 人来疯	Gnin Glêi Gfung	14
 人来疯	Gnin Glêi feng	14
 人来疯	Gnin lai Gfung	14
 人来疯	Gnin lai feng	14
+人来疯	Wlen Glai Gfung	14
 人来疯	Wlen Glêi Gfung	14
 人来疯	ren Glêi Gfung	14
 人来疯	ren Glêi feng	14
@@ -82926,10 +82957,12 @@ use_preset_vocabulary: false
 从权	Gcung quan	22
 从权	cong Gqyuon	22
 从权	cong quan	22
+从来	Gcung Glai	63548
 从来	Gcung Glêi	63548
 从来	Gcung lai	63548
 从来	cong Glêi	63548
 从来	cong lai	63548
+从来不	Gcung Glai Gbet	952
 从来不	Gcung Glêi Gbet	952
 从来不	Gcung Glêi bu	952
 从来不	Gcung lai Gbet	952
@@ -85191,6 +85224,7 @@ use_preset_vocabulary: false
 以权谋私	Gyi quan mou Gsï	50
 以权谋私	Gyi quan mou si	50
 以权谋私	yi quan mou si	50
+以来	Gyi Glai	35402
 以来	Gyi Glêi	35402
 以来	Gyi lai	35402
 以来	yi lai	35402
@@ -89623,6 +89657,7 @@ use_preset_vocabulary: false
 传教士	chuan Ggau shi	334
 传教士	chuan jiao Gsï	334
 传教士	chuan jiao shi	334
+传来	Gcon Glai	7337
 传来	Gcon Glêi	7337
 传来	Gcon lai	7337
 传来	chuan Glêi	7337
@@ -92833,6 +92868,7 @@ use_preset_vocabulary: false
 何月华	he Gnyuot hua	140
 何月华	he yue Gfa	140
 何月华	he yue hua	140
+何来	Gho Glai	162
 何来	Gho Glêi	162
 何来	Gho lai	162
 何来	he Glêi	162
@@ -94714,6 +94750,7 @@ use_preset_vocabulary: false
 你报	Gnên bao	24
 你报	ni Gbau	24
 你报	ni bao	24
+你来我往	Gnên Glai Gngo Gwong	75079
 你来我往	Gnên Glêi Gngo Gwong	75079
 你来我往	Gnên Glêi Gngo wang	75079
 你来我往	Gnên Glêi wo Gwong	75079
@@ -96573,6 +96610,11 @@ use_preset_vocabulary: false
 侪辈	chai bei	26
 侬	Glung	129298
 侬	nong	129298
+侭	Gjin	120000
+侭是	Gjin Gsï	125000
+侭是	Gjin Gxi	125000
+侭是	Gjin shi	125000
+侭是	jin shi	125000
 侮	Gwu	107043
 侮慢	Gwu Gman	19
 侮辱	Gwu Gluk	428
@@ -99888,10 +99930,12 @@ use_preset_vocabulary: false
 信手	Gxin Gxiu	35
 信手	Gxin shou	35
 信手	xin shou	35
+信手拈来	Gxin Gseu Gniên Glai	23
 信手拈来	Gxin Gseu Gniên Glêi	23
 信手拈来	Gxin Gseu Gniên lai	23
 信手拈来	Gxin Gseu nian Glêi	23
 信手拈来	Gxin Gseu nian lai	23
+信手拈来	Gxin Gxiu Gniên Glai	23
 信手拈来	Gxin Gxiu Gniên Glêi	23
 信手拈来	Gxin shou Gniên Glêi	23
 信手拈来	Gxin shou Gniên lai	23
@@ -101467,8 +101511,10 @@ use_preset_vocabulary: false
 借条	Wqia Gtiêu	17
 借条	jie Gtiêu	17
 借条	jie tiao	17
+借来	Gjia Glai	103
 借来	Gjia Glêi	103
 借来	Gjia lai	103
+借来	Wqia Glai	103
 借来	Wqia Glêi	103
 借来	jie Glêi	103
 借来	jie lai	103
@@ -102948,6 +102994,7 @@ use_preset_vocabulary: false
 做出	Gzu chu	8306
 做出	zuo Gcet	8306
 做出	zuo chu	8306
+做出来	Gzu Gcet Glai	20000
 做出来	Gzu Gcet Glêi	20000
 做出来	Gzu Gcet lai	20000
 做出来	Gzu chu Glêi	20000
@@ -118113,6 +118160,7 @@ use_preset_vocabulary: false
 兵权	Wbiang Gqyuon	293
 兵权	bing Gqyuon	293
 兵权	bing quan	293
+兵来将挡	Gbin Glai Gjiong Gdong	26
 兵来将挡	Gbin Glêi Gjiong Gdong	26
 兵来将挡	Gbin Glêi Gjiong dang	26
 兵来将挡	Gbin Glêi jiang Gdong	26
@@ -118121,6 +118169,7 @@ use_preset_vocabulary: false
 兵来将挡	Gbin lai Gjiong dang	26
 兵来将挡	Gbin lai jiang Gdong	26
 兵来将挡	Gbin lai jiang dang	26
+兵来将挡	Wbiang Glai Gjiong Gdong	26
 兵来将挡	Wbiang Glêi Gjiong Gdong	26
 兵来将挡	bing Glêi Gjiong Gdong	26
 兵来将挡	bing Glêi Gjiong dang	26
@@ -118498,6 +118547,7 @@ use_preset_vocabulary: false
 具体情况	ju Gti qing Gkuong	22
 具体情况	ju Gti qing kuang	22
 具体情况	ju ti qing kuang	22
+具体来讲	Gqyu Gti Glai Ggong	7
 具体来讲	Gqyu Gti Glêi Ggong	7
 具体来讲	Gqyu Gti Glêi jiang	7
 具体来讲	Gqyu Gti lai Ggong	7
@@ -118507,6 +118557,7 @@ use_preset_vocabulary: false
 具体来讲	ju Gti lai Ggong	7
 具体来讲	ju Gti lai jiang	7
 具体来讲	ju ti lai jiang	7
+具体来说	Gqyu Gti Glai Gsot	39
 具体来说	Gqyu Gti Glêi Gsot	39
 具体来说	Gqyu Gti Glêi shuo	39
 具体来说	Gqyu Gti lai Gsot	39
@@ -118516,6 +118567,7 @@ use_preset_vocabulary: false
 具体来说	ju Gti lai Gsot	39
 具体来说	ju Gti lai shuo	39
 具体来说	ju ti lai shuo	39
+具体说来	Gqyu Gti Gsot Glai	77
 具体说来	Gqyu Gti Gsot Glêi	77
 具体说来	Gqyu Gti Gsot lai	77
 具体说来	Gqyu Gti shuo Glêi	77
@@ -121203,6 +121255,7 @@ use_preset_vocabulary: false
 写出	Gxia chu	125725
 写出	xie Gcet	125725
 写出	xie chu	125725
+写出来	Gxia Gcet Glai	25000
 写出来	Gxia Gcet Glêi	25000
 写出来	Gxia Gcet lai	25000
 写出来	Gxia chu Glêi	25000
@@ -123693,10 +123746,12 @@ use_preset_vocabulary: false
 冬候鸟	dong Ghêu niao	9
 冬候鸟	dong hou Gniêu	9
 冬候鸟	dong hou niao	9
+冬去春来	Gdung Gqiê Gcun Glai	16
 冬去春来	Gdung Gqiê Gcun Glêi	16
 冬去春来	Gdung Gqiê Gcun lai	16
 冬去春来	Gdung Gqiê chun Glêi	16
 冬去春来	Gdung Gqiê chun lai	16
+冬去春来	Gdung Wqyu Gcun Glai	16
 冬去春来	Gdung Wqyu Gcun Glêi	16
 冬去春来	Gdung qu Gcun Glêi	16
 冬去春来	Gdung qu Gcun lai	16
@@ -129095,6 +129150,7 @@ use_preset_vocabulary: false
 凤山县	feng Gsan xian	8
 凤山县	feng shan Gxiên	8
 凤山县	feng shan xian	8
+凤来仪	Gfung Glai Gni	42
 凤来仪	Gfung Glêi Gni	42
 凤来仪	Gfung Glêi yi	42
 凤来仪	Gfung lai Gni	42
@@ -129354,8 +129410,10 @@ use_preset_vocabulary: false
 凯旋	Gkai Wxyuon	297
 凯旋	Gkai xuan	297
 凯旋	kai xuan	297
+凯旋归来	Gkai Gqyuon Ggui Glai	531
 凯旋归来	Gkai Gqyuon Ggui Glêi	531
 凯旋归来	Gkai Gqyuon Ggui lai	531
+凯旋归来	Gkai Wxyuon Ggui Glai	531
 凯旋归来	Gkai Wxyuon Ggui Glêi	531
 凯旋归来	Gkai xuan Ggui Glêi	531
 凯旋归来	Gkai xuan Ggui lai	531
@@ -130505,10 +130563,12 @@ use_preset_vocabulary: false
 出新路	Gcet Gxin Glu	100000
 出新路	chu Gxin Glu	100000
 出新路	chu xin lu	100000
+出来	Gcet Glai	200000
 出来	Gcet Glêi	200000
 出来	Gcet lai	200000
 出来	chu Glêi	200000
 出来	chu lai	200000
+出来了	Gcet Glai Gliêu	20001
 出来了	Gcet Glêi Gliêu	20001
 出来了	Gcet Glêi le	20001
 出来了	Gcet lai Gliêu	20001
@@ -133355,6 +133415,7 @@ use_preset_vocabulary: false
 划得	Gfa de	108
 划得	hua Gdêt	108
 划得	hua de	108
+划得来	Gfa Gdêt Glai	8
 划得来	Gfa Gdêt Glêi	8
 划得来	Gfa Gdêt lai	8
 划得来	Gfa de Glêi	8
@@ -135095,6 +135156,7 @@ use_preset_vocabulary: false
 初期	Gcu Gqi	2951
 初期	chu Gqi	2951
 初期	chu qi	2951
+初来乍到	Gcu Glai Gza Gdau	52
 初来乍到	Gcu Glêi Gza Gdau	52
 初来乍到	Gcu Glêi Gza dao	52
 初来乍到	Gcu Glêi zha Gdau	52
@@ -136272,6 +136334,7 @@ use_preset_vocabulary: false
 别有风味	bie you Gfung wei	266
 别有风味	bie you feng Gwi	266
 别有风味	bie you feng wei	266
+别来无恙	Gpiêt Glai Gwu Gyong	46
 别来无恙	Gpiêt Glêi Gwu Gyong	46
 别来无恙	Gpiêt Glêi Gwu yang	46
 别来无恙	Gpiêt lai Gwu Gyong	46
@@ -136378,6 +136441,7 @@ use_preset_vocabulary: false
 刮宫	Gguat gong	30
 刮宫	gua Ggung	30
 刮宫	gua gong	30
+刮来	Gguat Glai	1
 刮来	Gguat Glêi	1
 刮来	Gguat lai	1
 刮来	gua Glêi	1
@@ -136457,6 +136521,7 @@ use_preset_vocabulary: false
 到头	Gdau tou	50198
 到头	dao Gtêu	50198
 到头	dao tou	50198
+到头来	Gdau Gtêu Glai	297
 到头来	Gdau Gtêu Glêi	297
 到头来	Gdau Gtêu lai	297
 到头来	Gdau tou Glêi	297
@@ -136506,10 +136571,12 @@ use_preset_vocabulary: false
 到期日	dao Gqi Glet	12
 到期日	dao Gqi ri	12
 到期日	dao qi ri	12
+到来	Gdau Glai	7665
 到来	Gdau Glêi	7665
 到来	Gdau lai	7665
 到来	dao Glêi	7665
 到来	dao lai	7665
+到来之际	Gdau Glai Gzï Gji	164
 到来之际	Gdau Glêi Gzï Gji	164
 到来之际	Gdau Glêi zhi Gji	164
 到来之际	Gdau lai Gzï Gji	164
@@ -138128,6 +138195,7 @@ use_preset_vocabulary: false
 前机	Gqiên Gji	34
 前机	qian Gji	34
 前机	qian ji	34
+前来	Gqiên Glai	2917
 前来	Gqiên Glêi	2917
 前来	Gqiên lai	2917
 前来	qian Glêi	2917
@@ -141016,6 +141084,7 @@ use_preset_vocabulary: false
 加权	Gga quan	25079
 加权	jia Gqyuon	25079
 加权	jia quan	25079
+加来	Gga Glai	29
 加来	Gga Glêi	29
 加来	Gga lai	29
 加来	jia Glêi	29
@@ -149005,6 +149074,7 @@ use_preset_vocabulary: false
 北南	Gbêt nan	17
 北南	bei Glan	17
 北南	bei nan	17
+北卡罗来纳	Gbêt Gka Glo Glai Glat	20
 北卡罗来纳	Gbêt Gka Glo Glêi Glat	20
 北卡罗来纳	Gbêt Gka Glo Glêi na	20
 北卡罗来纳	Gbêt Gka Glo lai Glat	20
@@ -149022,6 +149092,8 @@ use_preset_vocabulary: false
 北卡罗来纳	bei Gka luo lai Glat	20
 北卡罗来纳	bei Gka luo lai na	20
 北卡罗来纳	bei ka luo lai na	20
+北卡罗来纳州	Gbêt Gka Glo Glai Glat Gjiu	31
+北卡罗来纳州	Gbêt Gka Glo Glai Glat Gzeu	31
 北卡罗来纳州	Gbêt Gka Glo Glêi Glat Gjiu	31
 北卡罗来纳州	Gbêt Gka Glo Glêi Glat Gzeu	31
 北卡罗来纳州	Gbêt Gka Glo Glêi Glat zhou	31
@@ -161147,6 +161219,7 @@ use_preset_vocabulary: false
 南卡	Glan Gka	9
 南卡	nan Gka	9
 南卡	nan ka	9
+南卡罗来纳	Glan Gka Glo Glai Glat	13
 南卡罗来纳	Glan Gka Glo Glêi Glat	13
 南卡罗来纳	Glan Gka Glo Glêi na	13
 南卡罗来纳	Glan Gka Glo lai Glat	13
@@ -161164,6 +161237,8 @@ use_preset_vocabulary: false
 南卡罗来纳	nan Gka luo lai Glat	13
 南卡罗来纳	nan Gka luo lai na	13
 南卡罗来纳	nan ka luo lai na	13
+南卡罗来纳州	Glan Gka Glo Glai Glat Gjiu	7
+南卡罗来纳州	Glan Gka Glo Glai Glat Gzeu	7
 南卡罗来纳州	Glan Gka Glo Glêi Glat Gjiu	7
 南卡罗来纳州	Glan Gka Glo Glêi Glat Gzeu	7
 南卡罗来纳州	Glan Gka Glo Glêi Glat zhou	7
@@ -162077,6 +162152,7 @@ use_preset_vocabulary: false
 南村	Glan Gcun	33
 南村	nan Gcun	33
 南村	nan cun	33
+南来北往	Glan Glai Gbêt Gwong	34
 南来北往	Glan Glêi Gbêt Gwong	34
 南来北往	Glan Glêi Gbêt wang	34
 南来北往	Glan Glêi bei Gwong	34
@@ -166142,6 +166218,7 @@ use_preset_vocabulary: false
 卷发	Gjyuon fa	32
 卷发	juan Gfat	32
 卷发	juan fa	32
+卷土重来	Gjyuon Gtu Gcung Glai	126
 卷土重来	Gjyuon Gtu Gcung Glêi	126
 卷土重来	Gjyuon Gtu Gcung lai	126
 卷土重来	Gjyuon Gtu chong Glêi	126
@@ -166920,6 +166997,7 @@ use_preset_vocabulary: false
 历年	Glit nian	420
 历年	li Gniên	420
 历年	li nian	420
+历年来	Glit Gniên Glai	74
 历年来	Glit Gniên Glêi	74
 历年来	Glit Gniên lai	74
 历年来	Glit nian Glêi	74
@@ -166965,6 +167043,7 @@ use_preset_vocabulary: false
 历朝廷	li Gcêu ting	9
 历朝廷	li chao Gtin	9
 历朝廷	li chao ting	9
+历来	Glit Glai	2078
 历来	Glit Glêi	2078
 历来	Glit lai	2078
 历来	li Glêi	2078
@@ -168265,10 +168344,13 @@ use_preset_vocabulary: false
 原材料	yuan Gcai Gliêu	958
 原材料	yuan Gcai liao	958
 原材料	yuan cai liao	958
+原来	Gnyuon Glai	200000
 原来	Gnyuon Glêi	200000
 原来	Gnyuon lai	200000
 原来	yuan Glêi	200000
 原来	yuan lai	200000
+原来如此	Gnyuon Glai Geo Gcï	276
+原来如此	Gnyuon Glai Glu Gcï	276
 原来如此	Gnyuon Glêi Geo Gcï	276
 原来如此	Gnyuon Glêi Glu Gcï	276
 原来如此	Gnyuon Glêi Glu ci	276
@@ -171175,9 +171257,11 @@ use_preset_vocabulary: false
 反转	Gfan Gzon	84
 反转	Gfan zhuan	84
 反转	fan zhuan	84
+反过来	Gfan Gguo Glai	65405
 反过来	Gfan Gguo Glêi	65405
 反过来	Gfan Gguo lai	65405
 反过来	fan guo lai	65405
+反过来说	Gfan Gguo Glai Gsot	69
 反过来说	Gfan Gguo Glêi Gsot	69
 反过来说	Gfan Gguo Glêi shuo	69
 反过来说	Gfan Gguo lai Gsot	69
@@ -171327,6 +171411,7 @@ use_preset_vocabulary: false
 发出	Gfat chu	5628
 发出	fa Gcet	5628
 发出	fa chu	5628
+发出来	Gfat Gcet Glai	20000
 发出来	Gfat Gcet Glêi	20000
 发出来	Gfat Gcet lai	20000
 发出来	Gfat chu Glêi	20000
@@ -171983,6 +172068,7 @@ use_preset_vocabulary: false
 发条	Gfat tiao	60
 发条	fa Gtiêu	60
 发条	fa tiao	60
+发来	Gfat Glai	199
 发来	Gfat Glêi	199
 发来	Gfat lai	199
 发来	fa Glêi	199
@@ -175323,6 +175409,7 @@ use_preset_vocabulary: false
 古式	Ggu Wxit	8
 古式	Ggu shi	8
 古式	gu shi	8
+古往今来	Ggu Gwong Gjin Glai	136
 古往今来	Ggu Gwong Gjin Glêi	136
 古往今来	Ggu Gwong Gjin lai	136
 古往今来	Ggu wang Gjin Glêi	136
@@ -175434,9 +175521,11 @@ use_preset_vocabulary: false
 古朴	Ggu Gpuk	200
 古朴	Ggu piao	200
 古朴	gu piao	200
+古来	Ggu Glai	88
 古来	Ggu Glêi	88
 古来	Ggu lai	88
 古来	gu lai	88
+古来氏	Ggu Glai Gsï	8
 古来氏	Ggu Glêi Gsï	8
 古来氏	Ggu Glêi shi	8
 古来氏	Ggu lai Gsï	8
@@ -176455,6 +176544,7 @@ use_preset_vocabulary: false
 叫魂	jiao hun	9
 召	Gcêu	120000
 召	zhao	120000
+召之即来	Gcêu Gzï Gjit Glai	10
 召之即来	Gcêu Gzï Gjit Glêi	10
 召之即来	Gcêu Gzï Gjit lai	10
 召之即来	Gcêu Gzï ji Glêi	10
@@ -181981,10 +182071,12 @@ use_preset_vocabulary: false
 合影	Wgot Wyang	337
 合影	he Gyin	337
 合影	he ying	337
+合得来	Ghot Gdêt Glai	20
 合得来	Ghot Gdêt Glêi	20
 合得来	Ghot Gdêt lai	20
 合得来	Ghot de Glêi	20
 合得来	Ghot de lai	20
+合得来	Wgot Gdêt Glai	20
 合得来	Wgot Gdêt Glêi	20
 合得来	he Gdêt Glêi	20
 合得来	he Gdêt lai	20
@@ -186399,6 +186491,7 @@ use_preset_vocabulary: false
 后旗	Ghêu Gqi	29
 后旗	hou Gqi	29
 后旗	hou qi	29
+后无来者	Ghêu Gwu Glai Gza	29
 后无来者	Ghêu Gwu Glêi Gza	29
 后无来者	Ghêu Gwu Glêi zhe	29
 后无来者	Ghêu Gwu lai Gza	29
@@ -186423,10 +186516,12 @@ use_preset_vocabulary: false
 后期	Ghêu Gqi	2557
 后期	hou Gqi	2557
 后期	hou qi	2557
+后来	Ghêu Glai	88932
 后来	Ghêu Glêi	88932
 后来	Ghêu lai	88932
 后来	hou Glêi	88932
 后来	hou lai	88932
+后来居上	Ghêu Glai Gjyu Gsong	61
 后来居上	Ghêu Glêi Gjyu Gsong	61
 后来居上	Ghêu Glêi Gjyu shang	61
 后来居上	Ghêu Glêi ju Gsong	61
@@ -186443,6 +186538,7 @@ use_preset_vocabulary: false
 后来居上	hou lai Gjyu shang	61
 后来居上	hou lai ju Gsong	61
 后来居上	hou lai ju shang	61
+后来者	Ghêu Glai Gza	55
 后来者	Ghêu Glêi Gza	55
 后来者	Ghêu Glêi zhe	55
 后来者	Ghêu lai Gza	55
@@ -187167,6 +187263,7 @@ use_preset_vocabulary: false
 向曼桢	xiang Gmon zhen	11
 向曼桢	xiang man Gzen	11
 向曼桢	xiang man zhen	11
+向来	Gxiong Glai	26360
 向来	Gxiong Glêi	26360
 向来	Gxiong lai	26360
 向来	xiang Glêi	26360
@@ -187347,7 +187444,6 @@ use_preset_vocabulary: false
 吔	Gyê	152230
 吔	ye	152230
 吕	Gli	120000
-吕	Glyu	120000
 吕	lv	120000
 吕七先生	Gli Gqit Gxiên Gsên	9
 吕七先生	Gli Gqit Gxiên Wsang	9
@@ -187645,10 +187741,10 @@ use_preset_vocabulary: false
 吕洞宾	lv Gtung Gbin	41
 吕洞宾	lv dong Gbin	41
 吕洞宾	lv dong bin	41
-吕爱红	Glyu Gngai Gfung	17
-吕爱红	Glyu Gngai hong	17
-吕爱红	Glyu ai Gfung	17
-吕爱红	Glyu ai hong	17
+吕爱红	Gli Gngai Gfung	17
+吕爱红	Gli Gngai hong	17
+吕爱红	Gli ai Gfung	17
+吕爱红	Gli ai hong	17
 吕爱红	lv Gngai Gfung	17
 吕爱红	lv Gngai hong	17
 吕爱红	lv ai Gfung	17
@@ -187666,11 +187762,11 @@ use_preset_vocabulary: false
 吕留良	lv Gliu Gliong	54
 吕留良	lv Gliu liang	54
 吕留良	lv liu liang	54
-吕登明	Glyu Gdên Gmin	7
-吕登明	Glyu Gdên Wmiang	7
-吕登明	Glyu Gdên ming	7
-吕登明	Glyu deng Gmin	7
-吕登明	Glyu deng ming	7
+吕登明	Gli Gdên Gmin	7
+吕登明	Gli Gdên Wmiang	7
+吕登明	Gli Gdên ming	7
+吕登明	Gli deng Gmin	7
+吕登明	Gli deng ming	7
 吕登明	lv Gdên Gmin	7
 吕登明	lv Gdên ming	7
 吕登明	lv deng Gmin	7
@@ -188190,6 +188286,7 @@ use_preset_vocabulary: false
 否定性	fou Gtin xing	14
 否定性	fou ding Gxin	14
 否定性	fou ding xing	14
+否极泰来	Gfêu Gqit Gtai Glai	15
 否极泰来	Gfêu Gqit Gtai Glêi	15
 否极泰来	Gfêu Gqit Gtai lai	15
 否极泰来	Gfêu ji Gtai Glêi	15
@@ -191277,7 +191374,9 @@ use_preset_vocabulary: false
 周总理	zhou Gzung Gli	36
 周总理	zhou zong Gli	36
 周总理	zhou zong li	36
+周恩来	Gjiu Gngiên Glai	28067
 周恩来	Gjiu Gngiên Glêi	28067
+周恩来	Gzeu Gngiên Glai	28067
 周恩来	Gzeu Gngiên Glêi	28067
 周恩来	Gzeu Gngiên lai	28067
 周恩来	Gzeu en Glêi	28067
@@ -199746,6 +199845,7 @@ use_preset_vocabulary: false
 善者	Gsên zhe	16
 善者	shan Gza	16
 善者	shan zhe	16
+善者不来	Gsên Gza Gbet Glai	24
 善者不来	Gsên Gza Gbet Glêi	24
 善者不来	Gsên Gza Gbet lai	24
 善者不来	Gsên Gza bu Glêi	24
@@ -200107,6 +200207,7 @@ use_preset_vocabulary: false
 喜新厌旧	Gxi Gxin yan Gqiu	26
 喜新厌旧	Gxi Gxin yan jiu	26
 喜新厌旧	xi xin yan jiu	26
+喜来登	Gxi Glai Gdên	15
 喜来登	Gxi Glêi Gdên	15
 喜来登	Gxi Glêi deng	15
 喜来登	Gxi lai Gdên	15
@@ -205950,6 +206051,7 @@ use_preset_vocabulary: false
 回望	Gfui wang	59
 回望	hui Gwong	59
 回望	hui wang	59
+回来	Gfui Glai	67128
 回来	Gfui Glêi	67128
 回来	Gfui lai	67128
 回来	hui Glêi	67128
@@ -225244,15 +225346,20 @@ use_preset_vocabulary: false
 外景地	Gwai jing di	16
 外景地	wai jing di	16
 外村	Gwai Gcun	31
+外来	Gwai Glai	925
 外来	Gwai Glêi	925
 外来	Gwai lai	925
 外来	wai lai	925
+外来人	Gwai Glai Gnin	17
+外来人	Gwai Glai Wlen	17
 外来人	Gwai Glêi Gnin	17
 外来人	Gwai Glêi Wlen	17
 外来人	Gwai Glêi ren	17
 外来人	Gwai lai Gnin	17
 外来人	Gwai lai ren	17
 外来人	wai lai ren	17
+外来人口	Gwai Glai Gnin Gkiêu	21
+外来人口	Gwai Glai Wlen Gkiêu	21
 外来人口	Gwai Glêi Gnin Gkiêu	21
 外来人口	Gwai Glêi Gnin kou	21
 外来人口	Gwai Glêi Wlen Gkiêu	21
@@ -225263,21 +225370,25 @@ use_preset_vocabulary: false
 外来人口	Gwai lai ren Gkiêu	21
 外来人口	Gwai lai ren kou	21
 外来人口	wai lai ren kou	21
+外来工	Gwai Glai Ggung	10
 外来工	Gwai Glêi Ggung	10
 外来工	Gwai Glêi gong	10
 外来工	Gwai lai Ggung	10
 外来工	Gwai lai gong	10
 外来工	wai lai gong	10
+外来者	Gwai Glai Gza	19
 外来者	Gwai Glêi Gza	19
 外来者	Gwai Glêi zhe	19
 外来者	Gwai lai Gza	19
 外来者	Gwai lai zhe	19
 外来者	wai lai zhe	19
+外来词	Gwai Glai Gcï	17
 外来词	Gwai Glêi Gcï	17
 外来词	Gwai Glêi ci	17
 外来词	Gwai lai Gcï	17
 外来词	Gwai lai ci	17
 外来词	wai lai ci	17
+外来语	Gwai Glai Gnyu	21
 外来语	Gwai Glêi Gnyu	21
 外来语	Gwai Glêi yu	21
 外来语	Gwai lai Gnyu	21
@@ -227216,6 +227327,7 @@ use_preset_vocabulary: false
 多条	Gdo tiao	578
 多条	duo Gtiêu	578
 多条	duo tiao	578
+多来咪	Gdo Glai Gmi	8
 多来咪	Gdo Glêi Gmi	8
 多来咪	Gdo lai Gmi	8
 多来咪	duo Glêi Gmi	8
@@ -228116,10 +228228,12 @@ use_preset_vocabulary: false
 夜有所梦	ye you Gso meng	25009
 夜有所梦	ye you suo Gmung	25009
 夜有所梦	ye you suo meng	25009
+夜来	Gya Glai	105
 夜来	Gya Glêi	105
 夜来	Gya lai	105
 夜来	ye Glêi	105
 夜来	ye lai	105
+夜来香	Gya Glai Gxiong	12
 夜来香	Gya Glêi Gxiong	12
 夜来香	Gya Glêi xiang	12
 夜来香	Gya lai Gxiong	12
@@ -234201,6 +234315,7 @@ use_preset_vocabulary: false
 大致	Gtai zhi	51992
 大致	da Gzï	51992
 大致	da zhi	51992
+大致说来	Gtai Gzï Gsot Glai	14
 大致说来	Gtai Gzï Gsot Glêi	14
 大致说来	Gtai Gzï Gsot lai	14
 大致说来	Gtai Gzï shuo Glêi	14
@@ -236884,6 +236999,8 @@ use_preset_vocabulary: false
 天外有天	tian Gwai you Gtiên	34
 天外有天	tian Gwai you tian	34
 天外有天	tian wai you tian	34
+天外来客	Gtiên Gwai Glai Gkak	8
+天外来客	Gtiên Gwai Glai Wkiêt	8
 天外来客	Gtiên Gwai Glêi Gkak	8
 天外来客	Gtiên Gwai Glêi Wkiêt	8
 天外来客	Gtiên Gwai Glêi ke	8
@@ -236894,6 +237011,7 @@ use_preset_vocabulary: false
 天外来客	tian Gwai lai Gkak	8
 天外来客	tian Gwai lai ke	8
 天外来客	tian wai lai ke	8
+天外飞来	Gtiên Gwai Gfui Glai	11
 天外飞来	Gtiên Gwai Gfui Glêi	11
 天外飞来	Gtiên Gwai Gfui lai	11
 天外飞来	Gtiên Gwai fei Glêi	11
@@ -245135,6 +245253,7 @@ use_preset_vocabulary: false
 好望角	hao Gwong jiao	120
 好望角	hao wang Gjiok	120
 好望角	hao wang jiao	120
+好来宝	Ghau Glai Gbau	14
 好来宝	Ghau Glêi Gbau	14
 好来宝	Ghau Glêi bao	14
 好来宝	Ghau lai Gbau	14
@@ -245971,12 +246090,16 @@ use_preset_vocabulary: false
 如期而至	ru Gqi er Gzï	7
 如期而至	ru Gqi er zhi	7
 如期而至	ru qi er zhi	7
+如来	Geo Glai	257
 如来	Geo Glêi	257
+如来	Glu Glai	257
 如来	Glu Glêi	257
 如来	Glu lai	257
 如来	ru Glêi	257
 如来	ru lai	257
+如来佛	Geo Glai Gfet	54
 如来佛	Geo Glêi Gfet	54
+如来佛	Glu Glai Gfet	54
 如来佛	Glu Glêi Gfet	54
 如来佛	Glu Glêi fo	54
 如来佛	Glu lai Gfet	54
@@ -246080,7 +246203,9 @@ use_preset_vocabulary: false
 如此	Glu ci	177518
 如此	ru Gcï	177518
 如此	ru ci	177518
+如此一来	Geo Gcï Gyit Glai	116
 如此一来	Geo Gcï Gyit Glêi	116
+如此一来	Glu Gcï Gyit Glai	116
 如此一来	Glu Gcï Gyit Glêi	116
 如此一来	Glu Gcï Gyit lai	116
 如此一来	Glu Gcï yi Glêi	116
@@ -247708,6 +247833,7 @@ use_preset_vocabulary: false
 姕	zi	5761
 姗	Gsan	71980
 姗	shan	71980
+姗姗来迟	Gsan Gsan Glai Gcï	29
 姗姗来迟	Gsan Gsan Glêi Gcï	29
 姗姗来迟	Gsan Gsan Glêi chi	29
 姗姗来迟	Gsan Gsan lai Gcï	29
@@ -247838,6 +247964,7 @@ use_preset_vocabulary: false
 姚期智	yao Gqi Gzï	257
 姚期智	yao Gqi zhi	257
 姚期智	yao qi zhi	257
+姚来泉	Gyêu Glai Gqyuon	256
 姚来泉	Gyêu Glêi Gqyuon	256
 姚来泉	Gyêu Glêi quan	256
 姚来泉	Gyêu lai Gqyuon	256
@@ -249114,6 +249241,7 @@ use_preset_vocabulary: false
 娓娓动听	wei wei Gtung ting	15
 娓娓动听	wei wei dong Gtiang	15
 娓娓动听	wei wei dong ting	15
+娓娓道来	Gwi Gwi Gtau Glai	20
 娓娓道来	Gwi Gwi Gtau Glêi	20
 娓娓道来	Gwi Gwi Gtau lai	20
 娓娓道来	Gwi Gwi dao Glêi	20
@@ -263111,6 +263239,7 @@ use_preset_vocabulary: false
 宫本	Ggung Gben	19
 宫本	gong Gben	19
 宫本	gong ben	19
+宫来	Ggung Glai	23
 宫来	Ggung Glêi	23
 宫来	Ggung lai	23
 宫来	gong Glêi	23
@@ -268306,6 +268435,7 @@ use_preset_vocabulary: false
 将星	Gjiong xing	30
 将星	jiang Gxin	30
 将星	jiang xing	30
+将来	Gjiong Glai	2817
 将来	Gjiong Glêi	2817
 将来	Gjiong lai	2817
 将来	jiang Glêi	2817
@@ -272172,9 +272302,9 @@ use_preset_vocabulary: false
 尒	Geo	4949
 尒	er	4949
 尔	Geo	70000
-尔	Gn	132455
-尔	Gnên	175658
-尔	er	175658
+尔	Gn	200000
+尔	Gnên	200000
+尔	er	200000
 尔们	Gn Gmen	200000
 尔们	er Gmen	200000
 尔们	er men	200000
@@ -277250,6 +277380,7 @@ use_preset_vocabulary: false
 山雨	Gsan Gyu	58
 山雨	shan Gyu	58
 山雨	shan yu	58
+山雨欲来风满楼	Gsan Gyu Gyut Glai Gfung Gmon Glêu	30
 山雨欲来风满楼	Gsan Gyu Gyut Glêi Gfung Gmon Glêu	30
 山雨欲来风满楼	Gsan Gyu Gyut Glêi Gfung Gmon lou	30
 山雨欲来风满楼	Gsan Gyu Gyut Glêi Gfung man Glêu	30
@@ -285746,17 +285877,23 @@ use_preset_vocabulary: false
 希伯伦	Gxi Wbêt Glun	8
 希伯伦	Gxi bo Glun	8
 希伯伦	xi bo lun	8
+希伯来	Gxi Gbak Glai	23
 希伯来	Gxi Gbak Glêi	23
 希伯来	Gxi Gbak lai	23
+希伯来	Gxi Wbêt Glai	23
 希伯来	Gxi Wbêt Glêi	23
 希伯来	Gxi bo Glêi	23
 希伯来	Gxi bo lai	23
 希伯来	xi bo lai	23
+希伯来人	Gxi Gbêt Glai Gnin	24
+希伯来人	Gxi Gbêt Glai Wlen	24
 希伯来人	Gxi Gbêt Glêi Gnin	24
 希伯来人	Gxi Gbêt Glêi Wlen	24
 希伯来人	Gxi Gbêt Glêi ren	24
 希伯来人	Gxi Gbêt lai Gnin	24
 希伯来人	Gxi Gbêt lai ren	24
+希伯来人	Gxi Wbak Glai Gnin	24
+希伯来人	Gxi Wbak Glai Wlen	24
 希伯来人	Gxi Wbak Glêi Gnin	24
 希伯来人	Gxi Wbak Glêi Wlen	24
 希伯来人	Gxi bo Glêi Gnin	24
@@ -285764,20 +285901,24 @@ use_preset_vocabulary: false
 希伯来人	Gxi bo lai Gnin	24
 希伯来人	Gxi bo lai ren	24
 希伯来人	xi bo lai ren	24
+希伯来文	Gxi Gbak Glai Gwun	15
 希伯来文	Gxi Gbak Glêi Gwun	15
 希伯来文	Gxi Gbak Glêi wen	15
 希伯来文	Gxi Gbak lai Gwun	15
 希伯来文	Gxi Gbak lai wen	15
+希伯来文	Gxi Wbêt Glai Gwun	15
 希伯来文	Gxi Wbêt Glêi Gwun	15
 希伯来文	Gxi bo Glêi Gwun	15
 希伯来文	Gxi bo Glêi wen	15
 希伯来文	Gxi bo lai Gwun	15
 希伯来文	Gxi bo lai wen	15
 希伯来文	xi bo lai wen	15
+希伯来语	Gxi Gbak Glai Gnyu	32
 希伯来语	Gxi Gbak Glêi Gnyu	32
 希伯来语	Gxi Gbak Glêi yu	32
 希伯来语	Gxi Gbak lai Gnyu	32
 希伯来语	Gxi Gbak lai yu	32
+希伯来语	Gxi Wbêt Glai Gnyu	32
 希伯来语	Gxi Wbêt Glêi Gnyu	32
 希伯来语	Gxi bo Glêi Gnyu	32
 希伯来语	Gxi bo Glêi yu	32
@@ -286522,6 +286663,7 @@ use_preset_vocabulary: false
 带有	Gdai you	200000
 带有	dai you	200000
 带材	Gdai Gcai	8
+带来	Gdai Glai	6670
 带来	Gdai Glêi	6670
 带来	Gdai lai	6670
 带来	dai lai	6670
@@ -286609,6 +286751,7 @@ use_preset_vocabulary: false
 席卷	Wqiak Gjyuon	271
 席卷	xi Gjyuon	271
 席卷	xi juan	271
+席卷而来	Gxit Gjyuon Geo Glai	16
 席卷而来	Gxit Gjyuon Geo Glêi	16
 席卷而来	Gxit Gjyuon Geo lai	16
 席卷而来	Gxit Gjyuon er Glêi	16
@@ -286617,6 +286760,7 @@ use_preset_vocabulary: false
 席卷而来	Gxit juan Geo lai	16
 席卷而来	Gxit juan er Glêi	16
 席卷而来	Gxit juan er lai	16
+席卷而来	Wqiak Gjyuon Geo Glai	16
 席卷而来	Wqiak Gjyuon Geo Glêi	16
 席卷而来	xi Gjyuon Geo Glêi	16
 席卷而来	xi Gjyuon Geo lai	16
@@ -294528,11 +294672,15 @@ use_preset_vocabulary: false
 应验	ying Gniên	84
 应验	ying yan	84
 底	Gdi	200000
-底下	Gdi Gga	150000
+底	Gdit	200000
+底	di	200000
 底下	Gdi Gha	51138
 底下	Gdi Wga	51138
-底下	Gdi Wha	150000
-底下	Gdi xia	150000
+底下	Gdi xia	51138
+底下	Gdit Gga	150000
+底下	Gdit Wha	150000
+底下	Gdit xia	150000
+底下	di Gga	150000
 底下	di xia	150000
 底下人	Gdi Gha Gnin	11
 底下人	Gdi Gha Wlen	11
@@ -297965,6 +298113,7 @@ use_preset_vocabulary: false
 开朗	kai lang	238
 开本	Gkai Gben	12
 开机	Gkai Gji	104
+开来	Gkai Glai	1178
 开来	Gkai Glêi	1178
 开来	Gkai lai	1178
 开来	kai lai	1178
@@ -299146,6 +299295,7 @@ use_preset_vocabulary: false
 引文	Gyin Gwun	60
 引文	Gyin wen	60
 引文	yin wen	60
+引来	Gyin Glai	318
 引来	Gyin Glêi	318
 引来	Gyin lai	318
 引来	yin lai	318
@@ -301431,6 +301581,7 @@ use_preset_vocabulary: false
 张文明	zhang Gwun ming	72
 张文明	zhang wen Gmin	72
 张文明	zhang wen ming	72
+张文来	Gzong Gwun Glai	8
 张文来	Gzong Gwun Glêi	8
 张文来	Gzong Gwun lai	8
 张文来	Gzong wen Glêi	8
@@ -303885,8 +304036,10 @@ use_preset_vocabulary: false
 归去	Ggui Wqyu	78
 归去	Ggui qu	78
 归去	gui qu	78
+归去来兮	Ggui Gqiê Glai Gxi	7
 归去来兮	Ggui Gqiê Glêi Gxi	7
 归去来兮	Ggui Gqiê lai Gxi	7
+归去来兮	Ggui Wqyu Glai Gxi	7
 归去来兮	Ggui Wqyu Glêi Gxi	7
 归去来兮	Ggui qu Glêi Gxi	7
 归去来兮	Ggui qu lai Gxi	7
@@ -303956,6 +304109,7 @@ use_preset_vocabulary: false
 归本邦	Ggui Gben Gbong	16
 归本邦	Ggui Gben bang	16
 归本邦	gui ben bang	16
+归来	Ggui Glai	728
 归来	Ggui Glêi	728
 归来	Ggui lai	728
 归来	gui lai	728
@@ -306318,6 +306472,7 @@ use_preset_vocabulary: false
 往期	Gwong Gqi	15782
 往期	wang Gqi	15782
 往期	wang qi	15782
+往来	Gwong Glai	1567
 往来	Gwong Glêi	1567
 往来	Gwong lai	1567
 往来	wang Glêi	1567
@@ -306978,6 +307133,7 @@ use_preset_vocabulary: false
 徐以显	xu Gyi Gxiên	231
 徐以显	xu Gyi xian	231
 徐以显	xu yi xian	231
+徐会来	Gqyu Gfui Glai	18
 徐会来	Gqyu Gfui Glêi	18
 徐会来	Gqyu Gfui lai	18
 徐会来	Gqyu hui Glêi	18
@@ -307436,6 +307592,7 @@ use_preset_vocabulary: false
 徐治功	xu Gcï gong	153
 徐治功	xu zhi Ggung	153
 徐治功	xu zhi gong	153
+徐泰来	Gqyu Gtai Glai	60
 徐泰来	Gqyu Gtai Glêi	60
 徐泰来	Gqyu Gtai lai	60
 徐泰来	xu Gtai Glêi	60
@@ -308114,6 +308271,7 @@ use_preset_vocabulary: false
 得数	Gdêt shu	85
 得数	de Gsu	85
 得数	de shu	85
+得来	Gdêt Glai	553
 得来	Gdêt Glêi	553
 得来	Gdêt lai	553
 得来	de Glêi	553
@@ -311572,6 +311730,7 @@ use_preset_vocabulary: false
 心血	Gxin Gxyuot	25524
 心血	Gxin xue	25524
 心血	xin xue	25524
+心血来潮	Gxin Gxyuot Glai Gcêu	67
 心血来潮	Gxin Gxyuot Glêi Gcêu	67
 心血来潮	Gxin Gxyuot Glêi chao	67
 心血来潮	Gxin Gxyuot lai Gcêu	67
@@ -312962,6 +313121,7 @@ use_preset_vocabulary: false
 快攻	Gkuai Ggung	121
 快攻	Gkuai gong	121
 快攻	kuai gong	121
+快来	Gkuai Glai	14082
 快来	Gkuai Glêi	14082
 快来	Gkuai lai	14082
 快来	kuai lai	14082
@@ -313579,15 +313739,19 @@ use_preset_vocabulary: false
 怀杖	Wwai Gcong	8
 怀杖	huai Gcong	8
 怀杖	huai zhang	8
+怀来	Gfai Glai	44
 怀来	Gfai Glêi	44
 怀来	Gfai lai	44
+怀来	Wwai Glai	44
 怀来	Wwai Glêi	44
 怀来	huai Glêi	44
 怀来	huai lai	44
+怀来县	Gfai Glai Gxiên	14
 怀来县	Gfai Glêi Gxiên	14
 怀来县	Gfai Glêi xian	14
 怀来县	Gfai lai Gxiên	14
 怀来县	Gfai lai xian	14
+怀来县	Wwai Glai Gxiên	14
 怀来县	Wwai Glêi Gxiên	14
 怀来县	huai Glêi Gxiên	14
 怀来县	huai Glêi xian	14
@@ -314393,6 +314557,8 @@ use_preset_vocabulary: false
 思明	Gsï ming	8
 思明	si Gmin	8
 思明	si ming	8
+思来想去	Gsï Glai Gxiong Gqiê	60
+思来想去	Gsï Glai Gxiong Wqyu	60
 思来想去	Gsï Glêi Gxiong Gqiê	60
 思来想去	Gsï Glêi Gxiong Wqyu	60
 思来想去	Gsï Glêi Gxiong qu	60
@@ -316250,6 +316416,7 @@ use_preset_vocabulary: false
 总理府	Gzung Gli Gfu	46
 总理府	zong Gli Gfu	46
 总理府	zong li fu	46
+总的来看	Gzung Gdit Glai Gkon	37
 总的来看	Gzung Gdit Glêi Gkon	37
 总的来看	Gzung Gdit Glêi kan	37
 总的来看	Gzung Gdit lai Gkon	37
@@ -316266,6 +316433,7 @@ use_preset_vocabulary: false
 总的来看	zong de Glêi kan	37
 总的来看	zong de lai Gkon	37
 总的来看	zong de lai kan	37
+总的来说	Gzung Gdit Glai Gsot	162
 总的来说	Gzung Gdit Glêi Gsot	162
 总的来说	Gzung Gdit Glêi shuo	162
 总的来说	Gzung Gdit lai Gsot	162
@@ -316290,6 +316458,7 @@ use_preset_vocabulary: false
 总的看	zong Gdit kan	11
 总的看	zong de Gkon	11
 总的看	zong de kan	11
+总的看来	Gzung Gdit Gkon Glai	20
 总的看来	Gzung Gdit Gkon Glêi	20
 总的看来	Gzung Gdit Gkon lai	20
 总的看来	Gzung Gdit kan Glêi	20
@@ -316314,6 +316483,7 @@ use_preset_vocabulary: false
 总的说	zong Gdit shuo	12
 总的说	zong de Gsot	12
 总的说	zong de shuo	12
+总的说来	Gzung Gdit Gsot Glai	34
 总的说来	Gzung Gdit Gsot Glêi	34
 总的说来	Gzung Gdit Gsot lai	34
 总的说来	Gzung Gdit shuo Glêi	34
@@ -316560,6 +316730,7 @@ use_preset_vocabulary: false
 总负责人	zong Gfu ze Gnin	14
 总负责人	zong Gfu ze ren	14
 总负责人	zong fu ze ren	14
+总起来说	Gzung Gqi Glai Gsot	7
 总起来说	Gzung Gqi Glêi Gsot	7
 总起来说	Gzung Gqi Glêi shuo	7
 总起来说	Gzung Gqi lai Gsot	7
@@ -316669,6 +316840,9 @@ use_preset_vocabulary: false
 恁	Gn	200000
 恁	Gnên	139942
 恁	nen	200000
+恁们	Gn Gmen	200000
+恁们	nen Gmen	200000
+恁们	nen men	200000
 恂	Gxyun	71632
 恂	xun	71632
 恃	Gsï	107463
@@ -317433,6 +317607,7 @@ use_preset_vocabulary: false
 恩施市	en Gsï shi	1037
 恩施市	en shi Gsï	1037
 恩施市	en shi shi	1037
+恩来	Gngiên Glai	27
 恩来	Gngiên Glêi	27
 恩来	Gngiên lai	27
 恩来	en Glêi	27
@@ -318770,6 +318945,7 @@ use_preset_vocabulary: false
 患难之交	huan nan zhi jiao	33
 悦	Gyuot	120000
 悦	yue	120000
+悦来	Gyuot Glai	17
 悦来	Gyuot Glêi	17
 悦来	Gyuot lai	17
 悦来	yue Glêi	17
@@ -319049,6 +319225,7 @@ use_preset_vocabulary: false
 悲不自胜	bei bu Gcï sheng	8
 悲不自胜	bei bu zi Gsen	8
 悲不自胜	bei bu zi sheng	8
+悲从中来	Gbi Gcung Gzung Glai	69
 悲从中来	Gbi Gcung Gzung Glêi	69
 悲从中来	Gbi Gcung Gzung lai	69
 悲从中来	Gbi Gcung zhong Glêi	69
@@ -320649,6 +320826,7 @@ use_preset_vocabulary: false
 惠更斯	hui Ggiên si	103
 惠更斯	hui geng Gsï	103
 惠更斯	hui geng si	103
+惠来	Gfui Glai	8
 惠来	Gfui Glêi	8
 惠来	Gfui lai	8
 惠来	hui Glêi	8
@@ -321114,6 +321292,7 @@ use_preset_vocabulary: false
 想望	Gxiong wang	31
 想望	xiang Gwong	31
 想望	xiang wang	31
+想来	Gxiong Glai	824
 想来	Gxiong Glêi	824
 想来	Gxiong lai	824
 想来	xiang Glêi	824
@@ -321589,6 +321768,7 @@ use_preset_vocabulary: false
 愈合	Gyu Wgot	25609
 愈合	Gyu he	25609
 愈合	yu he	25609
+愈来愈	Gyu Glai Gyu	659
 愈来愈	Gyu Glêi Gyu	659
 愈来愈	Gyu lai Gyu	659
 愈来愈	yu lai yu	659
@@ -323033,10 +323213,12 @@ use_preset_vocabulary: false
 慕名	Gmu Wmiang	351
 慕名	Gmu ming	351
 慕名	mu ming	351
+慕名而来	Gmu Gmin Geo Glai	29
 慕名而来	Gmu Gmin Geo Glêi	29
 慕名而来	Gmu Gmin Geo lai	29
 慕名而来	Gmu Gmin er Glêi	29
 慕名而来	Gmu Gmin er lai	29
+慕名而来	Gmu Wmiang Geo Glai	29
 慕名而来	Gmu Wmiang Geo Glêi	29
 慕名而来	Gmu ming Geo Glêi	29
 慕名而来	Gmu ming Geo lai	29
@@ -323262,6 +323444,7 @@ use_preset_vocabulary: false
 慢慢悠悠	Gman Gman you Gyiu	9
 慢慢悠悠	Gman Gman you you	9
 慢慢悠悠	man man you you	9
+慢慢来	Gman Gman Glai	48
 慢慢来	Gman Gman Glêi	48
 慢慢来	Gman Gman lai	48
 慢慢来	man man lai	48
@@ -328183,6 +328366,7 @@ use_preset_vocabulary: false
 手写体	shou Gxia Gti	13
 手写体	shou xie Gti	13
 手写体	shou xie ti	13
+手到拿来	Gseu Gdau Glak Glai	20
 手到拿来	Gseu Gdau Glak Glêi	20
 手到拿来	Gseu Gdau Glak lai	20
 手到拿来	Gseu Gdau na Glêi	20
@@ -328191,6 +328375,7 @@ use_preset_vocabulary: false
 手到拿来	Gseu dao Glak lai	20
 手到拿来	Gseu dao na Glêi	20
 手到拿来	Gseu dao na lai	20
+手到拿来	Gxiu Gdau Glak Glai	20
 手到拿来	Gxiu Gdau Glak Glêi	20
 手到拿来	shou Gdau Glak Glêi	20
 手到拿来	shou Gdau Glak lai	20
@@ -328200,10 +328385,12 @@ use_preset_vocabulary: false
 手到拿来	shou dao Glak lai	20
 手到拿来	shou dao na Glêi	20
 手到拿来	shou dao na lai	20
+手到擒来	Gseu Gdau Gqin Glai	62
 手到擒来	Gseu Gdau Gqin Glêi	62
 手到擒来	Gseu Gdau Gqin lai	62
 手到擒来	Gseu dao Gqin Glêi	62
 手到擒来	Gseu dao Gqin lai	62
+手到擒来	Gxiu Gdau Gqin Glai	62
 手到擒来	Gxiu Gdau Gqin Glêi	62
 手到擒来	shou Gdau Gqin Glêi	62
 手到擒来	shou Gdau Gqin lai	62
@@ -329408,6 +329595,7 @@ use_preset_vocabulary: false
 扑面	Gpuk mian	129
 扑面	pu Gmiên	129
 扑面	pu mian	129
+扑面而来	Gpuk Gmiên Geo Glai	121
 扑面而来	Gpuk Gmiên Geo Glêi	121
 扑面而来	Gpuk Gmiên Geo lai	121
 扑面而来	Gpuk Gmiên er Glêi	121
@@ -329552,6 +329740,7 @@ use_preset_vocabulary: false
 打出	Gda Gcet	125804
 打出	Gda chu	125804
 打出	da chu	125804
+打出来	Gda Gcet Glai	20000
 打出来	Gda Gcet Glêi	20000
 打出来	Gda Gcet lai	20000
 打出来	Gda chu Glêi	20000
@@ -339306,6 +339495,7 @@ use_preset_vocabulary: false
 拚搏	pan bo	17
 招	Gzêu	125000
 招	zhao	125000
+招之即来	Gzêu Gzï Gjit Glai	7
 招之即来	Gzêu Gzï Gjit Glêi	7
 招之即来	Gzêu Gzï Gjit lai	7
 招之即来	Gzêu Gzï ji Glêi	7
@@ -339561,6 +339751,7 @@ use_preset_vocabulary: false
 招术	Gzêu shu	76
 招术	zhao Gsuet	76
 招术	zhao shu	76
+招来	Gzêu Glai	263
 招来	Gzêu Glêi	263
 招来	Gzêu lai	263
 招来	zhao Glêi	263
@@ -340811,10 +341002,12 @@ use_preset_vocabulary: false
 拿捏	Glak nie	147
 拿捏	na Gniêt	147
 拿捏	na nie	147
+拿来	Glak Glai	50792
 拿来	Glak Glêi	50792
 拿来	Glak lai	50792
 拿来	na Glêi	50792
 拿来	na lai	50792
+拿来主义	Glak Glai Gjyu Gni	21
 拿来主义	Glak Glêi Gjyu Gni	21
 拿来主义	Glak Glêi Gjyu yi	21
 拿来主义	Glak Glêi zhu Gni	21
@@ -342951,6 +343144,8 @@ use_preset_vocabulary: false
 挪开	Glo Gkai	44
 挪开	nuo Gkai	44
 挪开	nuo kai	44
+挪来挪去	Glo Glai Glo Gqyu	100000
+挪来挪去	Glo Glai Glo Wqiê	100000
 挪来挪去	Glo Glêi Glo Gqyu	100000
 挪来挪去	Glo Glêi Glo Wqiê	100000
 挪来挪去	Glo Glêi Glo qu	100000
@@ -343873,6 +344068,7 @@ use_preset_vocabulary: false
 换方	Gwon fang	100000
 换方	huan Gfong	100000
 换方	huan fang	100000
+换来	Gwon Glai	334
 换来	Gwon Glêi	334
 换来	Gwon lai	334
 换来	huan Glêi	334
@@ -345625,8 +345821,10 @@ use_preset_vocabulary: false
 接下	Gjiêt xia	81
 接下	jie Gha	81
 接下	jie xia	81
+接下来	Gjiêt Gha Glai	141010
 接下来	Gjiêt Gha Glêi	141010
 接下来	Gjiêt Gha lai	141010
+接下来	Gjiêt Wga Glai	141010
 接下来	Gjiêt Wga Glêi	141010
 接下来	Gjiêt xia Glêi	141010
 接下来	Gjiêt xia lai	141010
@@ -346108,6 +346306,7 @@ use_preset_vocabulary: false
 接踵	Gjiêt zhong	55
 接踵	jie Gzung	55
 接踵	jie zhong	55
+接踵而来	Gjiêt Gzung Geo Glai	227
 接踵而来	Gjiêt Gzung Geo Glêi	227
 接踵而来	Gjiêt Gzung Geo lai	227
 接踵而来	Gjiêt Gzung er Glêi	227
@@ -348673,8 +348872,10 @@ use_preset_vocabulary: false
 携程	Gfui cheng	59
 携程	xie Gcen	59
 携程	xie cheng	59
+携起手来	Gfui Gqi Gseu Glai	20
 携起手来	Gfui Gqi Gseu Glêi	20
 携起手来	Gfui Gqi Gseu lai	20
+携起手来	Gfui Gqi Gxiu Glai	20
 携起手来	Gfui Gqi Gxiu Glêi	20
 携起手来	Gfui Gqi shou Glêi	20
 携起手来	Gfui Gqi shou lai	20
@@ -358271,6 +358472,7 @@ use_preset_vocabulary: false
 数条	Gsu tiao	57
 数条	shu Gtiêu	57
 数条	shu tiao	57
+数来宝	Gsu Glai Gbau	20
 数来宝	Gsu Glêi Gbau	20
 数来宝	Gsu Glêi bao	20
 数来宝	Gsu lai Gbau	20
@@ -361078,6 +361280,7 @@ use_preset_vocabulary: false
 文泰	Gwun Gtai	60
 文泰	wen Gtai	60
 文泰	wen tai	60
+文泰来	Gwun Gtai Glai	364
 文泰来	Gwun Gtai Glêi	364
 文泰来	Gwun Gtai lai	364
 文泰来	wen Gtai Glêi	364
@@ -364985,6 +365188,7 @@ use_preset_vocabulary: false
 新机制	Gxin Gji zhi	38
 新机制	xin ji zhi	38
 新村	Gxin Gcun	391
+新来乍到	Gxin Glai Gza Gdau	18
 新来乍到	Gxin Glêi Gza Gdau	18
 新来乍到	Gxin Glêi Gza dao	18
 新来乍到	Gxin Glêi zha Gdau	18
@@ -370227,6 +370431,7 @@ use_preset_vocabulary: false
 既有	Gji Gyiu	2115
 既有	Gji you	2115
 既有	ji you	2115
+既来之	Gji Glai Gzï	19
 既来之	Gji Glêi Gzï	19
 既来之	Gji Glêi zhi	19
 既来之	Gji lai Gzï	19
@@ -372495,10 +372700,12 @@ use_preset_vocabulary: false
 时下	Gxi Wga	178
 时下	shi Gha	178
 时下	shi xia	178
+时不再来	Gsï Gbet Gzai Glai	14
 时不再来	Gsï Gbet Gzai Glêi	14
 时不再来	Gsï Gbet Gzai lai	14
 时不再来	Gsï bu Gzai Glêi	14
 时不再来	Gsï bu Gzai lai	14
+时不再来	Gxi Gbet Gzai Glai	14
 时不再来	Gxi Gbet Gzai Glêi	14
 时不再来	shi Gbet Gzai Glêi	14
 时不再来	shi Gbet Gzai lai	14
@@ -373055,10 +373262,12 @@ use_preset_vocabulary: false
 时机	Gxi Gji	51771
 时机	shi Gji	51771
 时机	shi ji	51771
+时来运转	Gsï Glai Gyun Gzon	24
 时来运转	Gsï Glêi Gyun Gzon	24
 时来运转	Gsï Glêi Gyun zhuan	24
 时来运转	Gsï lai Gyun Gzon	24
 时来运转	Gsï lai Gyun zhuan	24
+时来运转	Gxi Glai Gyun Gzon	24
 时来运转	Gxi Glêi Gyun Gzon	24
 时来运转	shi Glêi Gyun Gzon	24
 时来运转	shi Glêi Gyun zhuan	24
@@ -376294,8 +376503,10 @@ use_preset_vocabulary: false
 春卷	Gcun juan	25
 春卷	chun Gjyuon	25
 春卷	chun juan	25
+春去秋来	Gcun Gqiê Gqiu Glai	10
 春去秋来	Gcun Gqiê Gqiu Glêi	10
 春去秋来	Gcun Gqiê Gqiu lai	10
+春去秋来	Gcun Wqyu Gqiu Glai	10
 春去秋来	Gcun Wqyu Gqiu Glêi	10
 春去秋来	Gcun qu Gqiu Glêi	10
 春去秋来	Gcun qu Gqiu lai	10
@@ -380109,6 +380320,7 @@ use_preset_vocabulary: false
 曱巴子	yue ba zi	100000
 曲	Gqyut	145000
 曲	qu	145000
+曲凤来	Gqyut Gfung Glai	108
 曲凤来	Gqyut Gfung Glêi	108
 曲凤来	Gqyut Gfung lai	108
 曲凤来	Gqyut feng Glêi	108
@@ -382707,6 +382919,7 @@ use_preset_vocabulary: false
 有可能	you Gko neng	35000
 有可能	you ke Glên	35000
 有可能	you ke neng	35000
+有史以来	Gyiu Gsï Gyi Glai	292
 有史以来	Gyiu Gsï Gyi Glêi	292
 有史以来	Gyiu Gsï Gyi lai	292
 有史以来	Gyiu shi Gyi Glêi	292
@@ -382839,6 +383052,7 @@ use_preset_vocabulary: false
 有备无患	you bei Gwu Gfon	29
 有备无患	you bei Gwu huan	29
 有备无患	you bei wu huan	29
+有备而来	Gyiu Gpi Geo Glai	47
 有备而来	Gyiu Gpi Geo Glêi	47
 有备而来	Gyiu Gpi Geo lai	47
 有备而来	Gyiu Gpi er Glêi	47
@@ -383514,6 +383728,7 @@ use_preset_vocabulary: false
 有时间	you Gsï jian	15156
 有时间	you shi Ggan	15156
 有时间	you shi jian	15156
+有朋自远方来	Gyiu Gpung Gcï Gyuon Gfong Glai	12
 有朋自远方来	Gyiu Gpung Gcï Gyuon Gfong Glêi	12
 有朋自远方来	Gyiu Gpung Gcï Gyuon Gfong lai	12
 有朋自远方来	Gyiu Gpung Gcï Gyuon fang Glêi	12
@@ -383530,6 +383745,7 @@ use_preset_vocabulary: false
 有朋自远方来	Gyiu Gpung zi yuan Gfong lai	12
 有朋自远方来	Gyiu Gpung zi yuan fang Glêi	12
 有朋自远方来	Gyiu Gpung zi yuan fang lai	12
+有朋自远方来	Gyiu Wpên Gcï Gyuon Gfong Glai	12
 有朋自远方来	Gyiu Wpên Gcï Gyuon Gfong Glêi	12
 有朋自远方来	Gyiu peng Gcï Gyuon Gfong Glêi	12
 有朋自远方来	Gyiu peng Gcï Gyuon Gfong lai	12
@@ -383736,6 +383952,7 @@ use_preset_vocabulary: false
 有条有理	you tiao Gyiu Gli	11
 有条有理	you tiao you Gli	11
 有条有理	you tiao you li	11
+有来无回	Gyiu Glai Gwu Gfui	8
 有来无回	Gyiu Glêi Gwu Gfui	8
 有来无回	Gyiu Glêi Gwu hui	8
 有来无回	Gyiu lai Gwu Gfui	8
@@ -383745,6 +383962,7 @@ use_preset_vocabulary: false
 有来无回	you lai Gwu Gfui	8
 有来无回	you lai Gwu hui	8
 有来无回	you lai wu hui	8
+有来有往	Gyiu Glai Gyiu Gwong	10
 有来有往	Gyiu Glêi Gyiu Gwong	10
 有来有往	Gyiu Glêi Gyiu wang	10
 有来有往	Gyiu Glêi you Gwong	10
@@ -383986,8 +384204,10 @@ use_preset_vocabulary: false
 有生之年	you sheng Gzï nian	52
 有生之年	you sheng zhi Gniên	52
 有生之年	you sheng zhi nian	52
+有生以来	Gyiu Gsên Gyi Glai	70
 有生以来	Gyiu Gsên Gyi Glêi	70
 有生以来	Gyiu Gsên Gyi lai	70
+有生以来	Gyiu Wsang Gyi Glai	70
 有生以来	Gyiu Wsang Gyi Glêi	70
 有生以来	Gyiu sheng Gyi Glêi	70
 有生以来	Gyiu sheng Gyi lai	70
@@ -387126,10 +387346,12 @@ use_preset_vocabulary: false
 未有	Gwi you	460
 未有	wei Gyiu	460
 未有	wei you	460
+未来	Gwi Glai	11069
 未来	Gwi Glêi	11069
 未来	Gwi lai	11069
 未来	wei Glêi	11069
 未来	wei lai	11069
+未来主义	Gwi Glai Gjyu Gni	42
 未来主义	Gwi Glêi Gjyu Gni	42
 未来主义	Gwi Glêi Gjyu yi	42
 未来主义	Gwi Glêi zhu Gni	42
@@ -387146,6 +387368,7 @@ use_preset_vocabulary: false
 未来主义	wei lai Gjyu yi	42
 未来主义	wei lai zhu Gni	42
 未来主义	wei lai zhu yi	42
+未来学	Gwi Glai Ghok	14
 未来学	Gwi Glêi Ghok	14
 未来学	Gwi Glêi xue	14
 未来学	Gwi lai Ghok	14
@@ -387154,6 +387377,7 @@ use_preset_vocabulary: false
 未来学	wei Glêi xue	14
 未来学	wei lai Ghok	14
 未来学	wei lai xue	14
+未来派	Gwi Glai Gpai	7
 未来派	Gwi Glêi Gpai	7
 未来派	Gwi lai Gpai	7
 未来派	wei Glêi Gpai	7
@@ -387655,15 +387879,19 @@ use_preset_vocabulary: false
 本条	ben tiao	25023
 本条目	Gben Gtiêu Gmuk	15335
 本条目	ben	15335
+本来	Gben Glai	200000
 本来	Gben Glêi	200000
 本来	Gben lai	200000
 本来	ben lai	200000
+本来是	Gben Glai Gsï	20000
+本来是	Gben Glai Gxi	20000
 本来是	Gben Glêi Gsï	20000
 本来是	Gben Glêi Gxi	20000
 本来是	Gben Glêi shi	20000
 本来是	Gben lai Gsï	20000
 本来是	Gben lai shi	20000
 本来是	ben lai shi	20000
+本来面目	Gben Glai Gmiên Gmuk	143
 本来面目	Gben Glêi Gmiên Gmuk	143
 本来面目	Gben Glêi Gmiên mu	143
 本来面目	Gben Glêi mian Gmuk	143
@@ -390946,6 +391174,7 @@ use_preset_vocabulary: false
 李景隆	Gli jing Glung	142
 李景隆	Gli jing long	142
 李景隆	li jing long	142
+李来亨	Gli Glai Ghên	139
 李来亨	Gli Glêi Ghên	139
 李来亨	Gli Glêi heng	139
 李来亨	Gli lai Ghên	139
@@ -392259,9 +392488,11 @@ use_preset_vocabulary: false
 条顿人	tiao Gden ren	7
 条顿人	tiao dun Gnin	7
 条顿人	tiao dun ren	7
+来	Glai	200000
 来	Glat	100000
 来	Glêi	200000
 来	lai	200000
+来不及	Glai Gbet Gqit	6178
 来不及	Glêi Gbet Gqit	6178
 来不及	Glêi Gbet ji	6178
 来不及	Glêi bu Gqit	6178
@@ -392270,6 +392501,7 @@ use_preset_vocabulary: false
 来不及	lai Gbet ji	6178
 来不及	lai bu Gqit	6178
 来不及	lai bu ji	6178
+来不得	Glai Gbet Gdêt	24
 来不得	Glêi Gbet Gdêt	24
 来不得	Glêi Gbet de	24
 来不得	Glêi bu Gdêt	24
@@ -392278,14 +392510,18 @@ use_preset_vocabulary: false
 来不得	lai Gbet de	24
 来不得	lai bu Gdêt	24
 来不得	lai bu de	24
+来世	Glai Gsï	62
+来世	Glai Gxi	62
 来世	Glêi Gsï	62
 来世	Glêi Gxi	62
 来世	Glêi shi	62
 来世	lai Gxi	62
 来世	lai shi	62
+来临	Glai Glin	816
 来临	Glêi Glin	816
 来临	lai Glin	816
 来临	lai lin	816
+来之不易	Glai Gzï Gbet Gyi	137
 来之不易	Glêi Gzï Gbet Gyi	137
 来之不易	Glêi Gzï bu Gyi	137
 来之不易	Glêi zhi Gbet Gyi	137
@@ -392295,18 +392531,22 @@ use_preset_vocabulary: false
 来之不易	lai zhi Gbet Gyi	137
 来之不易	lai zhi bu Gyi	137
 来之不易	lai zhi bu yi	137
+来了	Glai Gliêu	32693
 来了	Glêi Gliêu	32693
 来了	Glêi le	32693
 来了	lai Gliêu	32693
 来了	lai le	32693
+来事	Glai Gsï	100000
 来事	Glêi Gsï	100000
 来事	Glêi shi	100000
 来事	lai Gsï	100000
 来事	lai shi	100000
+来京	Glai Gjin	282
 来京	Glêi Gjin	282
 来京	Glêi jing	282
 来京	lai Gjin	282
 来京	lai jing	282
+来俊臣	Glai Gjyun Gcen	10
 来俊臣	Glêi Gjyun Gcen	10
 来俊臣	Glêi Gjyun chen	10
 来俊臣	Glêi jun Gcen	10
@@ -392315,13 +392555,16 @@ use_preset_vocabulary: false
 来俊臣	lai Gjyun chen	10
 来俊臣	lai jun Gcen	10
 来俊臣	lai jun chen	10
+来信	Glai Gxin	829
 来信	Glêi Gxin	829
 来信	lai Gxin	829
 来信	lai xin	829
+来凤	Glai Gfung	40
 来凤	Glêi Gfung	40
 来凤	Glêi feng	40
 来凤	lai Gfung	40
 来凤	lai feng	40
+来凤县	Glai Gfung Gxiên	257
 来凤县	Glêi Gfung Gxiên	257
 来凤县	Glêi Gfung xian	257
 来凤县	Glêi feng Gxiên	257
@@ -392330,26 +392573,32 @@ use_preset_vocabulary: false
 来凤县	lai Gfung xian	257
 来凤县	lai feng Gxiên	257
 来凤县	lai feng xian	257
+来函	Glai Ghon	21
 来函	Glêi Ghon	21
 来函	Glêi han	21
 来函	lai Ghon	21
 来函	lai han	21
+来到	Glai Gdau	8779
 来到	Glêi Gdau	8779
 来到	Glêi dao	8779
 来到	lai Gdau	8779
 来到	lai dao	8779
+来劲	Glai Gjin	47
 来劲	Glêi Gjin	47
 来劲	lai Gjin	47
 来劲	lai jin	47
+来劲儿	Glai Gjin Geo	7
 来劲儿	Glêi Gjin Geo	7
 来劲儿	Glêi Gjin er	7
 来劲儿	lai Gjin Geo	7
 来劲儿	lai Gjin er	7
 来劲儿	lai jin er	7
+来势	Glai Gsï	265
 来势	Glêi Gsï	265
 来势	Glêi shi	265
 来势	lai Gsï	265
 来势	lai shi	265
+来势汹汹	Glai Gsï Gxiung Gxiung	40
 来势汹汹	Glêi Gsï Gxiung Gxiung	40
 来势汹汹	Glêi Gsï Gxiung xiong	40
 来势汹汹	Glêi Gsï xiong Gxiung	40
@@ -392366,14 +392615,18 @@ use_preset_vocabulary: false
 来势汹汹	lai shi Gxiung xiong	40
 来势汹汹	lai shi xiong Gxiung	40
 来势汹汹	lai shi xiong xiong	40
+来华	Glai Gfa	369
 来华	Glêi Gfa	369
 来华	Glêi hua	369
 来华	lai Gfa	369
 来华	lai hua	369
+来历	Glai Glit	744
 来历	Glêi Glit	744
 来历	Glêi li	744
 来历	lai Glit	744
 来历	lai li	744
+来历不明	Glai Glit Gbet Gmin	41
+来历不明	Glai Glit Gbet Wmiang	41
 来历不明	Glêi Glit Gbet Gmin	41
 来历不明	Glêi Glit Gbet Wmiang	41
 来历不明	Glêi Glit Gbet ming	41
@@ -392391,10 +392644,12 @@ use_preset_vocabulary: false
 来历不明	lai li Gbet ming	41
 来历不明	lai li bu Gmin	41
 来历不明	lai li bu ming	41
+来回	Glai Gfui	26115
 来回	Glêi Gfui	26115
 来回	Glêi hui	26115
 来回	lai Gfui	26115
 来回	lai hui	26115
+来复枪	Glai Gfuk Gqiong	20
 来复枪	Glêi Gfuk Gqiong	20
 来复枪	Glêi Gfuk qiang	20
 来复枪	Glêi fu Gqiong	20
@@ -392403,30 +392658,38 @@ use_preset_vocabulary: false
 来复枪	lai Gfuk qiang	20
 来复枪	lai fu Gqiong	20
 来复枪	lai fu qiang	20
+来头	Glai Gtêu	86
 来头	Glêi Gtêu	86
 来头	Glêi tou	86
 来头	lai Gtêu	86
 来头	lai tou	86
+来客	Glai Gkak	109
+来客	Glai Wkiêt	109
 来客	Glêi Gkak	109
 来客	Glêi Wkiêt	109
 来客	Glêi ke	109
 来客	lai Gkak	109
 来客	lai ke	109
+来宾	Glai Gbin	166
 来宾	Glêi Gbin	166
 来宾	lai Gbin	166
 来宾	lai bin	166
+来年	Glai Gniên	99
 来年	Glêi Gniên	99
 来年	Glêi nian	99
 来年	lai Gniên	99
 来年	lai nian	99
+来往	Glai Gwong	942
 来往	Glêi Gwong	942
 来往	Glêi wang	942
 来往	lai Gwong	942
 来往	lai wang	942
+来得	Glai Gdêt	729
 来得	Glêi Gdêt	729
 来得	Glêi de	729
 来得	lai Gdêt	729
 来得	lai de	729
+来得及	Glai Gdêt Gqit	25802
 来得及	Glêi Gdêt Gqit	25802
 来得及	Glêi Gdêt ji	25802
 来得及	Glêi de Gqit	25802
@@ -392435,6 +392698,8 @@ use_preset_vocabulary: false
 来得及	lai Gdêt ji	25802
 来得及	lai de Gqit	25802
 来得及	lai de ji	25802
+来得赢	Glai Gdêt Gyang	100000
+来得赢	Glai Gdêt Wyin	100000
 来得赢	Glêi Gdêt Gyang	100000
 来得赢	Glêi Gdêt Wyin	100000
 来得赢	Glêi Gdêt ying	100000
@@ -392444,13 +392709,16 @@ use_preset_vocabulary: false
 来得赢	lai Gdêt ying	100000
 来得赢	lai de Gyang	100000
 来得赢	lai de ying	100000
+来意	Glai Gyi	156
 来意	Glêi Gyi	156
 来意	lai Gyi	156
 来意	lai yi	156
+来料	Glai Gliêu	10
 来料	Glêi Gliêu	10
 来料	Glêi liao	10
 来料	lai Gliêu	10
 来料	lai liao	10
+来料加工	Glai Gliêu Gga Ggung	29
 来料加工	Glêi Gliêu Gga Ggung	29
 来料加工	Glêi Gliêu Gga gong	29
 来料加工	Glêi Gliêu jia Ggung	29
@@ -392467,11 +392735,15 @@ use_preset_vocabulary: false
 来料加工	lai liao Gga gong	29
 来料加工	lai liao jia Ggung	29
 来料加工	lai liao jia gong	29
+来日	Glai Gnit	25171
+来日	Glai Wlet	25171
 来日	Glêi Gnit	25171
 来日	Glêi Wlet	25171
 来日	Glêi ri	25171
 来日	lai Gnit	25171
 来日	lai ri	25171
+来日大难	Glai Glet Gtai Glan	12
+来日大难	Glai Wnit Gtai Glan	12
 来日大难	Glêi Glet Gtai Glan	12
 来日大难	Glêi Glet Gtai nan	12
 来日大难	Glêi Glet da Glan	12
@@ -392489,6 +392761,8 @@ use_preset_vocabulary: false
 来日大难	lai ri Gtai nan	12
 来日大难	lai ri da Glan	12
 来日大难	lai ri da nan	12
+来日方长	Glai Glet Gfong Gcong	20
+来日方长	Glai Wnit Gfong Gcong	20
 来日方长	Glêi Glet Gfong Gcong	20
 来日方长	Glêi Glet Gfong chang	20
 来日方长	Glêi Glet fang Gcong	20
@@ -392506,11 +392780,14 @@ use_preset_vocabulary: false
 来日方长	lai ri Gfong chang	20
 来日方长	lai ri fang Gcong	20
 来日方长	lai ri fang chang	20
+来时	Glai Gsï	699
+来时	Glai Gxi	699
 来时	Glêi Gsï	699
 来时	Glêi Gxi	699
 来时	Glêi shi	699
 来时	lai Gsï	699
 来时	lai shi	699
+来晏了	Glai Gngan Gliêu	100000
 来晏了	Glêi Gngan Gliêu	100000
 来晏了	Glêi Gngan le	100000
 来晏了	Glêi yan Gliêu	100000
@@ -392519,6 +392796,18 @@ use_preset_vocabulary: false
 来晏了	lai Gngan le	100000
 来晏了	lai yan Gliêu	100000
 来晏了	lai yan le	100000
+来来去去	Glai Glai Gqiê Gqiê	78
+来来去去	Glai Glai Gqiê Wqyu	78
+来来去去	Glai Glai Wqyu Gqiê	78
+来来去去	Glai Glai Wqyu Wqyu	78
+来来去去	Glai Glêi Gqiê Gqiê	78
+来来去去	Glai Glêi Gqiê Wqyu	78
+来来去去	Glai Glêi Wqyu Gqiê	78
+来来去去	Glai Glêi Wqyu Wqyu	78
+来来去去	Glêi Glai Gqiê Gqiê	78
+来来去去	Glêi Glai Gqiê Wqyu	78
+来来去去	Glêi Glai Wqyu Gqiê	78
+来来去去	Glêi Glai Wqyu Wqyu	78
 来来去去	Glêi Glêi Gqiê Gqiê	78
 来来去去	Glêi Glêi Gqiê Wqyu	78
 来来去去	Glêi Glêi Gqiê qu	78
@@ -392538,6 +392827,9 @@ use_preset_vocabulary: false
 来来去去	lai lai Gqiê qu	78
 来来去去	lai lai qu Gqiê	78
 来来去去	lai lai qu qu	78
+来来回回	Glai Glai Gfui Gfui	49
+来来回回	Glai Glêi Gfui Gfui	49
+来来回回	Glêi Glai Gfui Gfui	49
 来来回回	Glêi Glêi Gfui Gfui	49
 来来回回	Glêi Glêi Gfui hui	49
 来来回回	Glêi Glêi hui Gfui	49
@@ -392554,6 +392846,9 @@ use_preset_vocabulary: false
 来来回回	lai lai Gfui hui	49
 来来回回	lai lai hui Gfui	49
 来来回回	lai lai hui hui	49
+来来往往	Glai Glai Gwong Gwong	98
+来来往往	Glai Glêi Gwong Gwong	98
+来来往往	Glêi Glai Gwong Gwong	98
 来来往往	Glêi Glêi Gwong Gwong	98
 来来往往	Glêi Glêi Gwong wang	98
 来来往往	Glêi Glêi wang Gwong	98
@@ -392570,10 +392865,12 @@ use_preset_vocabulary: false
 来来往往	lai lai Gwong wang	98
 来来往往	lai lai wang Gwong	98
 来来往往	lai lai wang wang	98
+来校	Glai Ghau	13
 来校	Glêi Ghau	13
 来校	Glêi xiao	13
 来校	lai Ghau	13
 来校	lai xiao	13
+来水量	Glai Gsui Gliong	15
 来水量	Glêi Gsui Gliong	15
 来水量	Glêi Gsui liang	15
 来水量	Glêi shui Gliong	15
@@ -392582,15 +392879,18 @@ use_preset_vocabulary: false
 来水量	lai Gsui liang	15
 来水量	lai shui Gliong	15
 来水量	lai shui liang	15
+来源	Glai Gnyuon	134434
 来源	Glêi Gnyuon	134434
 来源	Glêi yuan	134434
 来源	lai Gnyuon	134434
 来源	lai yuan	134434
+来源于	Glai Gnyuon Gyu	25965
 来源于	Glêi Gnyuon Gyu	25965
 来源于	Glêi yuan Gyu	25965
 来源于	lai Gnyuon Gyu	25965
 来源于	lai yuan Gyu	25965
 来源于	lai yuan yu	25965
+来源国	Glai Gnyuon Gguêt	11
 来源国	Glêi Gnyuon Gguêt	11
 来源国	Glêi Gnyuon guo	11
 来源国	Glêi yuan Gguêt	11
@@ -392599,22 +392899,29 @@ use_preset_vocabulary: false
 来源国	lai Gnyuon guo	11
 来源国	lai yuan Gguêt	11
 来源国	lai yuan guo	11
+来潮	Glai Gcêu	40
 来潮	Glêi Gcêu	40
 来潮	Glêi chao	40
 来潮	lai Gcêu	40
 来潮	lai chao	40
+来犯	Glai Gfan	95
 来犯	Glêi Gfan	95
 来犯	lai Gfan	95
 来犯	lai fan	95
+来生	Glai Gsên	58
+来生	Glai Wsang	58
 来生	Glêi Gsên	58
 来生	Glêi Wsang	58
 来生	Glêi sheng	58
 来生	lai Gsên	58
 来生	lai sheng	58
+来电	Glai Gtiên	138
 来电	Glêi Gtiên	138
 来电	Glêi dian	138
 来电	lai Gtiên	138
 来电	lai dian	138
+来界岭	Glai Ggai Glin	13
+来界岭	Glai Ggai Wliang	13
 来界岭	Glêi Ggai Glin	13
 来界岭	Glêi Ggai Wliang	13
 来界岭	Glêi Ggai ling	13
@@ -392624,10 +392931,12 @@ use_preset_vocabulary: false
 来界岭	lai Ggai ling	13
 来界岭	lai jie Glin	13
 来界岭	lai jie ling	13
+来看	Glai Gkon	104619
 来看	Glêi Gkon	104619
 来看	Glêi kan	104619
 来看	lai Gkon	104619
 来看	lai kan	104619
+来福儿	Glai Gfuk Geo	11
 来福儿	Glêi Gfuk Geo	11
 来福儿	Glêi Gfuk er	11
 来福儿	Glêi fu Geo	11
@@ -392636,14 +392945,18 @@ use_preset_vocabulary: false
 来福儿	lai Gfuk er	11
 来福儿	lai fu Geo	11
 来福儿	lai fu er	11
+来稿	Glai Ggau	57
 来稿	Glêi Ggau	57
 来稿	Glêi gao	57
 来稿	lai Ggau	57
 来稿	lai gao	57
+来者	Glai Gza	196
 来者	Glêi Gza	196
 来者	Glêi zhe	196
 来者	lai Gza	196
 来者	lai zhe	196
+来者不拒	Glai Gza Gbet Gqyu	27
+来者不拒	Glai Gza Gbet Wkiê	27
 来者不拒	Glêi Gza Gbet Gqyu	27
 来者不拒	Glêi Gza Gbet Wkiê	27
 来者不拒	Glêi Gza Gbet ju	27
@@ -392661,6 +392974,7 @@ use_preset_vocabulary: false
 来者不拒	lai zhe Gbet ju	27
 来者不拒	lai zhe bu Gqyu	27
 来者不拒	lai zhe bu ju	27
+来而不往非礼也	Glai Geo Gbet Gwong Gfui Gli Gya	23
 来而不往非礼也	Glêi Geo Gbet Gwong Gfui Gli Gya	23
 来而不往非礼也	Glêi Geo Gbet Gwong Gfui Gli ye	23
 来而不往非礼也	Glêi Geo Gbet Gwong fei Gli Gya	23
@@ -392726,21 +393040,26 @@ use_preset_vocabulary: false
 来而不往非礼也	lai er bu wang fei Gli Gya	23
 来而不往非礼也	lai er bu wang fei Gli ye	23
 来而不往非礼也	lai er bu wang fei li ye	23
+来自	Glai Gcï	36801
 来自	Glêi Gcï	36801
 来自	Glêi zi	36801
 来自	lai Gcï	36801
 来自	lai zi	36801
+来苏	Glai Gsu	10
 来苏	Glêi Gsu	10
 来苏	lai Gsu	10
 来苏	lai su	10
+来讲	Glai Ggong	817
 来讲	Glêi Ggong	817
 来讲	Glêi jiang	817
 来讲	lai Ggong	817
 来讲	lai jiang	817
+来访	Glai Gfong	867
 来访	Glêi Gfong	867
 来访	Glêi fang	867
 来访	lai Gfong	867
 来访	lai fang	867
+来访者	Glai Gfong Gza	31
 来访者	Glêi Gfong Gza	31
 来访者	Glêi Gfong zhe	31
 来访者	Glêi fang Gza	31
@@ -392749,18 +393068,24 @@ use_preset_vocabulary: false
 来访者	lai Gfong zhe	31
 来访者	lai fang Gza	31
 来访者	lai fang zhe	31
+来话	Glai Gwa	80008
+来话	Glai Wfa	80008
 来话	Glêi Gwa	80008
 来话	Glêi Wfa	80008
 来话	Glêi hua	80008
 来话	lai Gwa	80008
 来话	lai hua	80008
+来说	Glai Gsot	10451
 来说	Glêi Gsot	10451
 来说	Glêi shuo	10451
 来说	lai Gsot	10451
 来说	lai shuo	10451
+来路	Glai Glu	119
 来路	Glêi Glu	119
 来路	lai Glu	119
 来路	lai lu	119
+来路不明	Glai Glu Gbet Gmin	12
+来路不明	Glai Glu Gbet Wmiang	12
 来路不明	Glêi Glu Gbet Gmin	12
 来路不明	Glêi Glu Gbet Wmiang	12
 来路不明	Glêi Glu Gbet ming	12
@@ -392771,10 +393096,13 @@ use_preset_vocabulary: false
 来路不明	lai Glu bu Gmin	12
 来路不明	lai Glu bu ming	12
 来路不明	lai lu bu ming	12
+来风	Glai Gfung	65
 来风	Glêi Gfung	65
 来风	Glêi feng	65
 来风	lai Gfung	65
 来风	lai feng	65
+来龙去脉	Glai Glung Gqiê Gmêt	118
+来龙去脉	Glai Glung Wqyu Gmêt	118
 来龙去脉	Glêi Glung Gqiê Gmêt	118
 来龙去脉	Glêi Glung Gqiê mai	118
 来龙去脉	Glêi Glung Wqyu Gmêt	118
@@ -414602,12 +414930,16 @@ use_preset_vocabulary: false
 死去	Gsï qu	1154
 死去	si Gqiê	1154
 死去	si qu	1154
+死去活来	Gsï Gqiê Gwot Glai	133
 死去活来	Gsï Gqiê Gwot Glêi	133
 死去活来	Gsï Gqiê Gwot lai	133
+死去活来	Gsï Gqiê Gwut Glai	133
 死去活来	Gsï Gqiê Gwut Glêi	133
 死去活来	Gsï Gqiê huo Glêi	133
 死去活来	Gsï Gqiê huo lai	133
+死去活来	Gsï Wqyu Gwot Glai	133
 死去活来	Gsï Wqyu Gwot Glêi	133
+死去活来	Gsï Wqyu Gwut Glai	133
 死去活来	Gsï Wqyu Gwut Glêi	133
 死去活来	Gsï qu Gwot Glêi	133
 死去活来	Gsï qu Gwot lai	133
@@ -421346,6 +421678,7 @@ use_preset_vocabulary: false
 水杉	Gsui shan	48
 水杉	shui Gsa	48
 水杉	shui shan	48
+水来土掩	Gsui Glai Gtu Gyên	22
 水来土掩	Gsui Glêi Gtu Gyên	22
 水来土掩	Gsui Glêi Gtu yan	22
 水来土掩	Gsui lai Gtu Gyên	22
@@ -428807,6 +429140,7 @@ use_preset_vocabulary: false
 没有规矩	mei you Ggui Gjyu	13
 没有规矩	mei you Ggui ju	13
 没有规矩	mei you gui ju	13
+没来由	Gmêt Glai Gyiu	119
 没来由	Gmêt Glêi Gyiu	119
 没来由	Gmêt Glêi you	119
 没来由	Gmêt lai Gyiu	119
@@ -433781,6 +434115,7 @@ use_preset_vocabulary: false
 泰晤士河	Gtai Gwu shi Gho	54
 泰晤士河	Gtai Gwu shi he	54
 泰晤士河	tai wu shi he	54
+泰来	Gtai Glai	390
 泰来	Gtai Glêi	390
 泰来	Gtai lai	390
 泰来	tai lai	390
@@ -437973,35 +438308,34 @@ use_preset_vocabulary: false
 浒	Gfu	90000
 浒	Gxyu	90000
 浒	hu	90000
-浓	Glung	126878
 浓	Gniung	126878
 浓	nong	126878
-浓厚	Glung Ghêu	1369
-浓厚	Glung hou	1369
+浓厚	Gniung Ghêu	1369
+浓厚	Gniung hou	1369
 浓厚	nong Ghêu	1369
 浓厚	nong hou	1369
-浓墨重彩	Glung Gmêt Gcung Gcai	20
-浓墨重彩	Glung Gmêt zhong Gcai	20
-浓墨重彩	Glung Wmak Gcung Gcai	20
-浓墨重彩	Glung mo Gcung Gcai	20
-浓墨重彩	Glung mo zhong Gcai	20
+浓墨重彩	Gniung Gmêt Gcung Gcai	20
+浓墨重彩	Gniung Gmêt zhong Gcai	20
+浓墨重彩	Gniung Wmak Gcung Gcai	20
+浓墨重彩	Gniung mo Gcung Gcai	20
+浓墨重彩	Gniung mo zhong Gcai	20
 浓墨重彩	nong Gmêt Gcung Gcai	20
 浓墨重彩	nong Gmêt zhong Gcai	20
 浓墨重彩	nong mo Gcung Gcai	20
 浓墨重彩	nong mo zhong Gcai	20
 浓墨重彩	nong mo zhong cai	20
-浓妆	Glung Gzong	26
-浓妆	Glung zhuang	26
+浓妆	Gniung Gzong	26
+浓妆	Gniung zhuang	26
 浓妆	nong Gzong	26
 浓妆	nong zhuang	26
-浓妆艳抹	Glung Gzong Gyên Gmot	40
-浓妆艳抹	Glung Gzong Gyên mo	40
-浓妆艳抹	Glung Gzong yan Gmot	40
-浓妆艳抹	Glung Gzong yan mo	40
-浓妆艳抹	Glung zhuang Gyên Gmot	40
-浓妆艳抹	Glung zhuang Gyên mo	40
-浓妆艳抹	Glung zhuang yan Gmot	40
-浓妆艳抹	Glung zhuang yan mo	40
+浓妆艳抹	Gniung Gzong Gyên Gmot	40
+浓妆艳抹	Gniung Gzong Gyên mo	40
+浓妆艳抹	Gniung Gzong yan Gmot	40
+浓妆艳抹	Gniung Gzong yan mo	40
+浓妆艳抹	Gniung zhuang Gyên Gmot	40
+浓妆艳抹	Gniung zhuang Gyên mo	40
+浓妆艳抹	Gniung zhuang yan Gmot	40
+浓妆艳抹	Gniung zhuang yan mo	40
 浓妆艳抹	nong Gzong Gyên Gmot	40
 浓妆艳抹	nong Gzong Gyên mo	40
 浓妆艳抹	nong Gzong yan Gmot	40
@@ -438010,67 +438344,67 @@ use_preset_vocabulary: false
 浓妆艳抹	nong zhuang Gyên mo	40
 浓妆艳抹	nong zhuang yan Gmot	40
 浓妆艳抹	nong zhuang yan mo	40
-浓密	Glung Gmêt	161
-浓密	Glung mi	161
+浓密	Gniung Gmêt	161
+浓密	Gniung mi	161
 浓密	nong Gmêt	161
 浓密	nong mi	161
-浓度	Glung Gtu	1043
-浓度	Glung du	1043
+浓度	Gniung Gtu	1043
+浓度	Gniung du	1043
 浓度	nong Gtu	1043
 浓度	nong du	1043
-浓汁	Glung Gzet	9
-浓汁	Glung zhi	9
+浓汁	Gniung Gzet	9
+浓汁	Gniung zhi	9
 浓汁	nong Gzet	9
 浓汁	nong zhi	9
-浓浓	Glung Glung	48
-浓浓	Glung nong	48
-浓浓	nong Glung	48
+浓浓	Gniung Gniung	48
+浓浓	Gniung nong	48
+浓浓	nong Gniung	48
 浓浓	nong nong	48
-浓浓嗰	Glung Glung Ggo	119
-浓浓嗰	Glung Glung ge	119
-浓浓嗰	Glung nong Ggo	119
-浓浓嗰	Glung nong ge	119
-浓浓嗰	nong Glung Ggo	119
-浓浓嗰	nong Glung ge	119
+浓浓嗰	Gniung Gniung Ggo	119
+浓浓嗰	Gniung Gniung ge	119
+浓浓嗰	Gniung nong Ggo	119
+浓浓嗰	Gniung nong ge	119
+浓浓嗰	nong Gniung Ggo	119
+浓浓嗰	nong Gniung ge	119
 浓浓嗰	nong nong Ggo	119
 浓浓嗰	nong nong ge	119
-浓浓的	Glung Glung Gdit	119
-浓浓的	Glung Glung de	119
-浓浓的	Glung nong Gdit	119
-浓浓的	Glung nong de	119
-浓浓的	nong Glung Gdit	119
-浓浓的	nong Glung de	119
+浓浓的	Gniung Gniung Gdit	119
+浓浓的	Gniung Gniung de	119
+浓浓的	Gniung nong Gdit	119
+浓浓的	Gniung nong de	119
+浓浓的	nong Gniung Gdit	119
+浓浓的	nong Gniung de	119
 浓浓的	nong nong Gdit	119
 浓浓的	nong nong de	119
-浓淡	Glung Gtan	52
-浓淡	Glung dan	52
+浓淡	Gniung Gtan	52
+浓淡	Gniung dan	52
 浓淡	nong Gtan	52
 浓淡	nong dan	52
-浓烈	Glung Gliêt	247
-浓烈	Glung lie	247
+浓烈	Gniung Gliêt	247
+浓烈	Gniung lie	247
 浓烈	nong Gliêt	247
 浓烈	nong lie	247
-浓烟	Glung Gyên	216
-浓烟	Glung yan	216
+浓烟	Gniung Gyên	216
+浓烟	Gniung yan	216
 浓烟	nong Gyên	216
 浓烟	nong yan	216
-浓烟滚滚	Glung Gyên Ggun Ggun	14
-浓烟滚滚	Glung yan Ggun Ggun	14
+浓烟滚滚	Gniung Gyên Ggun Ggun	14
+浓烟滚滚	Gniung yan Ggun Ggun	14
 浓烟滚滚	nong Gyên Ggun Ggun	14
 浓烟滚滚	nong yan Ggun Ggun	14
 浓烟滚滚	nong yan gun gun	14
-浓眉	Glung Gmi	72
-浓眉	Glung mei	72
+浓眉	Gniung Gmi	72
+浓眉	Gniung mei	72
 浓眉	nong Gmi	72
 浓眉	nong mei	72
-浓眉大眼	Glung Gmi Gtai Gngan	65
-浓眉大眼	Glung Gmi Gtai yan	65
-浓眉大眼	Glung Gmi da Gngan	65
-浓眉大眼	Glung Gmi da yan	65
-浓眉大眼	Glung mei Gtai Gngan	65
-浓眉大眼	Glung mei Gtai yan	65
-浓眉大眼	Glung mei da Gngan	65
-浓眉大眼	Glung mei da yan	65
+浓眉大眼	Gniung Gmi Gtai Gngan	65
+浓眉大眼	Gniung Gmi Gtai yan	65
+浓眉大眼	Gniung Gmi da Gngan	65
+浓眉大眼	Gniung Gmi da yan	65
+浓眉大眼	Gniung mei Gtai Gngan	65
+浓眉大眼	Gniung mei Gtai yan	65
+浓眉大眼	Gniung mei da Gngan	65
+浓眉大眼	Gniung mei da yan	65
 浓眉大眼	nong Gmi Gtai Gngan	65
 浓眉大眼	nong Gmi Gtai yan	65
 浓眉大眼	nong Gmi da Gngan	65
@@ -438079,42 +438413,42 @@ use_preset_vocabulary: false
 浓眉大眼	nong mei Gtai yan	65
 浓眉大眼	nong mei da Gngan	65
 浓眉大眼	nong mei da yan	65
-浓绿	Glung Gliuk	26
-浓绿	Glung lv	26
+浓绿	Gniung Gliuk	26
+浓绿	Gniung lv	26
 浓绿	nong Gliuk	26
 浓绿	nong lv	26
-浓缩	Glung Gsok	692
-浓缩	Glung suo	692
+浓缩	Gniung Gsok	692
+浓缩	Gniung suo	692
 浓缩	nong Gsok	692
 浓缩	nong suo	692
-浓艳	Glung Gyên	33
-浓艳	Glung yan	33
+浓艳	Gniung Gyên	33
+浓艳	Gniung yan	33
 浓艳	nong Gyên	33
 浓艳	nong yan	33
-浓茶	Glung Gca	75
-浓茶	Glung cha	75
+浓茶	Gniung Gca	75
+浓茶	Gniung cha	75
 浓茶	nong Gca	75
 浓茶	nong cha	75
-浓荫	Glung Gyin	46
+浓荫	Gniung Gyin	46
 浓荫	nong Gyin	46
 浓荫	nong yin	46
-浓郁	Glung Gyut	1227
-浓郁	Glung yu	1227
+浓郁	Gniung Gyut	1227
+浓郁	Gniung yu	1227
 浓郁	nong Gyut	1227
 浓郁	nong yu	1227
-浓重	Glung Gcung	259
-浓重	Glung zhong	259
+浓重	Gniung Gcung	259
+浓重	Gniung zhong	259
 浓重	nong Gcung	259
 浓重	nong zhong	259
-浓雾	Glung Gwu	125
+浓雾	Gniung Gwu	125
 浓雾	nong Gwu	125
 浓雾	nong wu	125
-浓香	Glung Gxiong	49
-浓香	Glung xiang	49
+浓香	Gniung Gxiong	49
+浓香	Gniung xiang	49
 浓香	nong Gxiong	49
 浓香	nong xiang	49
-浓黑	Glung Ghêt	43
-浓黑	Glung hei	43
+浓黑	Gniung Ghêt	43
+浓黑	Gniung hei	43
 浓黑	nong Ghêt	43
 浓黑	nong hei	43
 浔	Gxyun	90000
@@ -448532,6 +448866,7 @@ use_preset_vocabulary: false
 源源本本	yuan Gnyuon Gben Gben	12
 源源本本	yuan yuan Gben Gben	12
 源源本本	yuan yuan ben ben	12
+源源而来	Gnyuon Gnyuon Geo Glai	13
 源源而来	Gnyuon Gnyuon Geo Glêi	13
 源源而来	Gnyuon Gnyuon Geo lai	13
 源源而来	Gnyuon Gnyuon er Glêi	13
@@ -459514,6 +459849,7 @@ use_preset_vocabulary: false
 熊希龄	xiong Gxi Glin	20
 熊希龄	xiong Gxi ling	20
 熊希龄	xiong xi ling	20
+熊庆来	Gxiung Gqin Glai	16
 熊庆来	Gxiung Gqin Glêi	16
 熊庆来	Gxiung Gqin lai	16
 熊庆来	Gxiung qing Glêi	16
@@ -459770,6 +460106,7 @@ use_preset_vocabulary: false
 熙攘	Gxi Glong	40
 熙攘	Gxi rang	40
 熙攘	xi rang	40
+熙来攘往	Gxi Glai Glong Gwong	32
 熙来攘往	Gxi Glêi Glong Gwong	32
 熙来攘往	Gxi Glêi Glong wang	32
 熙来攘往	Gxi Glêi rang Gwong	32
@@ -466575,6 +466912,7 @@ use_preset_vocabulary: false
 独当一面	du dang Gyit mian	58
 独当一面	du dang yi Gmiên	58
 独当一面	du dang yi mian	58
+独往独来	Gtuk Gwong Gtuk Glai	24
 独往独来	Gtuk Gwong Gtuk Glêi	24
 独往独来	Gtuk Gwong Gtuk lai	24
 独往独来	Gtuk Gwong du Glêi	24
@@ -466664,6 +467002,7 @@ use_preset_vocabulary: false
 独木难支	du mu Glan zhi	9
 独木难支	du mu nan Gzï	9
 独木难支	du mu nan zhi	9
+独来独往	Gtuk Glai Gtuk Gwong	25056
 独来独往	Gtuk Glêi Gtuk Gwong	25056
 独来独往	Gtuk Glêi Gtuk wang	25056
 独来独往	Gtuk Glêi du Gwong	25056
@@ -472099,6 +472438,7 @@ use_preset_vocabulary: false
 王本固	Gwong Gben Ggu	7
 王本固	wang Gben Ggu	7
 王本固	wang ben gu	7
+王本来	Gwong Gben Glai	18
 王本来	Gwong Gben Glêi	18
 王本来	Gwong Gben lai	18
 王本来	wang Gben Glêi	18
@@ -479202,8 +479542,10 @@ use_preset_vocabulary: false
 生杀予夺	sheng sha Gyu Gtot	19
 生杀予夺	sheng sha Gyu duo	19
 生杀予夺	sheng sha yu duo	19
+生来	Gsên Glai	285
 生来	Gsên Glêi	285
 生来	Gsên lai	285
+生来	Wsang Glai	285
 生来	Wsang Glêi	285
 生来	sheng Glêi	285
 生来	sheng lai	285
@@ -480737,6 +481079,7 @@ use_preset_vocabulary: false
 用材林	Gyung Gcai Glin	332
 用材林	yong Gcai Glin	332
 用材林	yong cai lin	332
+用来	Gyung Glai	153037
 用来	Gyung Glêi	153037
 用来	Gyung lai	153037
 用来	yong Glêi	153037
@@ -481661,10 +482004,12 @@ use_preset_vocabulary: false
 由是	Gyiu shi	124
 由是	you Gsï	124
 由是	you shi	124
+由来	Gyiu Glai	188
 由来	Gyiu Glêi	188
 由来	Gyiu lai	188
 由来	you Glêi	188
 由来	you lai	188
+由来已久	Gyiu Glai Gyi Gjiu	116
 由来已久	Gyiu Glêi Gyi Gjiu	116
 由来已久	Gyiu lai Gyi Gjiu	116
 由来已久	you Glêi Gyi Gjiu	116
@@ -481715,6 +482060,7 @@ use_preset_vocabulary: false
 由此可见	you ci Gko jian	373
 由此可见	you ci ke Gjiên	373
 由此可见	you ci ke jian	373
+由此看来	Gyiu Gcï Gkon Glai	83
 由此看来	Gyiu Gcï Gkon Glêi	83
 由此看来	Gyiu Gcï Gkon lai	83
 由此看来	Gyiu Gcï kan Glêi	83
@@ -485632,8 +485978,10 @@ use_preset_vocabulary: false
 留下	Gliu Wga	55578
 留下	Gliu xia	55578
 留下	liu xia	55578
+留下来	Gliu Gha Glai	577
 留下来	Gliu Gha Glêi	577
 留下来	Gliu Gha lai	577
+留下来	Gliu Wga Glai	577
 留下来	Gliu Wga Glêi	577
 留下来	Gliu xia Glêi	577
 留下来	Gliu xia lai	577
@@ -496457,13 +496805,13 @@ use_preset_vocabulary: false
 盛暑	Gsen shu	31
 盛暑	sheng Gxyu	31
 盛暑	sheng shu	31
-盛有浓	Gsen Gyiu Glung	8
+盛有浓	Gsen Gyiu Gniung	8
 盛有浓	Gsen Gyiu nong	8
-盛有浓	Gsen you Glung	8
+盛有浓	Gsen you Gniung	8
 盛有浓	Gsen you nong	8
-盛有浓	sheng Gyiu Glung	8
+盛有浓	sheng Gyiu Gniung	8
 盛有浓	sheng Gyiu nong	8
-盛有浓	sheng you Glung	8
+盛有浓	sheng you Gniung	8
 盛有浓	sheng you nong	8
 盛有生	Gsen Gyiu Gsên	8
 盛有生	Gsen Gyiu Wsang	8
@@ -497348,6 +497696,8 @@ use_preset_vocabulary: false
 直播间	zhi Gbo Ggan	13
 直播间	zhi Gbo jian	13
 直播间	zhi bo jian	13
+直来直去	Gcet Glai Gcet Gqiê	50
+直来直去	Gcet Glai Gcet Wqyu	50
 直来直去	Gcet Glêi Gcet Gqiê	50
 直来直去	Gcet Glêi Gcet Wqyu	50
 直来直去	Gcet Glêi Gcet qu	50
@@ -499268,6 +499618,8 @@ use_preset_vocabulary: false
 眉批	Gmi Gpi	13
 眉批	mei Gpi	13
 眉批	mei pi	13
+眉来眼去	Gmi Glai Gngan Gqiê	23
+眉来眼去	Gmi Glai Gngan Wqyu	23
 眉来眼去	Gmi Glêi Gngan Gqiê	23
 眉来眼去	Gmi Glêi Gngan Wqyu	23
 眉来眼去	Gmi Glêi Gngan qu	23
@@ -499652,6 +500004,7 @@ use_preset_vocabulary: false
 看望	Gkon wang	627
 看望	kan Gwong	627
 看望	kan wang	627
+看来	Gkon Glai	66636
 看来	Gkon Glêi	66636
 看来	Gkon lai	66636
 看来	kan Glêi	66636
@@ -499776,6 +500129,7 @@ use_preset_vocabulary: false
 看走眼	kan Gzêu yan	20
 看走眼	kan zou Gngan	20
 看走眼	kan zou yan	20
+看起来	Gkon Gqi Glai	90569
 看起来	Gkon Gqi Glêi	90569
 看起来	Gkon Gqi lai	90569
 看起来	kan Gqi Glêi	90569
@@ -509192,6 +509546,7 @@ use_preset_vocabulary: false
 礼宾司	Gli Gbin Gsï	17
 礼宾司	Gli Gbin si	17
 礼宾司	li bin si	17
+礼尚往来	Gli Gsong Gwong Glai	16
 礼尚往来	Gli Gsong Gwong Glêi	16
 礼尚往来	Gli Gsong Gwong lai	16
 礼尚往来	Gli Gsong wang Glêi	16
@@ -511326,6 +511681,7 @@ use_preset_vocabulary: false
 神权	Gxin Gqyuon	91
 神权	shen Gqyuon	91
 神权	shen quan	91
+神来之笔	Gsen Glai Gzï Gbit	527
 神来之笔	Gsen Glêi Gzï Gbit	527
 神来之笔	Gsen Glêi Gzï bi	527
 神来之笔	Gsen Glêi zhi Gbit	527
@@ -511334,6 +511690,7 @@ use_preset_vocabulary: false
 神来之笔	Gsen lai Gzï bi	527
 神来之笔	Gsen lai zhi Gbit	527
 神来之笔	Gsen lai zhi bi	527
+神来之笔	Gxin Glai Gzï Gbit	527
 神来之笔	Gxin Glêi Gzï Gbit	527
 神来之笔	shen Glêi Gzï Gbit	527
 神来之笔	shen Glêi Gzï bi	527
@@ -520159,6 +520516,7 @@ use_preset_vocabulary: false
 空穴	Gkung xue	89
 空穴	kong Gxyuot	89
 空穴	kong xue	89
+空穴来风	Gkung Gxyuot Glai Gfung	46
 空穴来风	Gkung Gxyuot Glêi Gfung	46
 空穴来风	Gkung Gxyuot Glêi feng	46
 空穴来风	Gkung Gxyuot lai Gfung	46
@@ -520773,10 +521131,14 @@ use_preset_vocabulary: false
 突增	Gtet zeng	20
 突增	tu Gzên	20
 突增	tu zeng	20
+突如其来	Gtet Geo Gqi Glai	263
 突如其来	Gtet Geo Gqi Glêi	263
+突如其来	Gtet Geo Wqiê Glai	263
 突如其来	Gtet Geo Wqiê Glêi	263
+突如其来	Gtet Glu Gqi Glai	263
 突如其来	Gtet Glu Gqi Glêi	263
 突如其来	Gtet Glu Gqi lai	263
+突如其来	Gtet Glu Wqiê Glai	263
 突如其来	Gtet Glu Wqiê Glêi	263
 突如其来	Gtet ru Gqi Glêi	263
 突如其来	Gtet ru Gqi lai	263
@@ -520855,6 +521217,7 @@ use_preset_vocabulary: false
 突然性	tu Glên xing	40
 突然性	tu ran Gxin	40
 突然性	tu ran xing	40
+突然想不起来	Gtet Glên Gxiong Gbet Gqi Glai	100000
 突然想不起来	Gtet Glên Gxiong Gbet Gqi Glêi	100000
 突然想不起来	Gtet Glên Gxiong Gbet Gqi lai	100000
 突然想不起来	Gtet Glên Gxiong bu Gqi Glêi	100000
@@ -534747,6 +535110,7 @@ use_preset_vocabulary: false
 箇一下	ge Gyit xia	800
 箇一下	ge yi Gha	800
 箇一下	ge yi xia	800
+箇一来	Ggo Gyit Glai	231
 箇一来	Ggo Gyit Glêi	231
 箇一来	Ggo Gyit lai	231
 箇一来	Ggo yi Glêi	231
@@ -534907,6 +535271,7 @@ use_preset_vocabulary: false
 箇样	Ggo yang	200000
 箇样	ge Gyong	200000
 箇样	ge yang	200000
+箇样一来	Ggo Gyong Gyit Glai	518
 箇样一来	Ggo Gyong Gyit Glêi	518
 箇样一来	Ggo Gyong Gyit lai	518
 箇样一来	Ggo Gyong yi Glêi	518
@@ -539466,6 +539831,7 @@ use_preset_vocabulary: false
 素朴	Gsu piao	92
 素朴	su piao	92
 素材	Gsu Gcai	25261
+素来	Gsu Glai	441
 素来	Gsu Glêi	441
 素来	Gsu lai	441
 素来	su lai	441
@@ -540282,6 +540648,7 @@ use_preset_vocabulary: false
 紫气	Gzï Gqi	37
 紫气	zi Gqi	37
 紫气	zi qi	37
+紫气东来	Gzï Gqi Gdung Glai	16
 紫气东来	Gzï Gqi Gdung Glêi	16
 紫气东来	Gzï Gqi Gdung lai	16
 紫气东来	Gzï Gqi dong Glêi	16
@@ -544275,6 +544642,7 @@ use_preset_vocabulary: false
 纷纷扬扬	Gfen Gfen yang Gyong	35
 纷纷扬扬	Gfen Gfen yang yang	35
 纷纷扬扬	fen fen yang yang	35
+纷至沓来	Gfen Gzï Gdat Glai	89
 纷至沓来	Gfen Gzï Gdat Glêi	89
 纷至沓来	Gfen Gzï Gdat lai	89
 纷至沓来	Gfen Gzï ta Glêi	89
@@ -549472,6 +549840,7 @@ use_preset_vocabulary: false
 继室	Gji Gset	19
 继室	Gji shi	19
 继室	ji shi	19
+继往开来	Gji Gwong Gkai Glai	56
 继往开来	Gji Gwong Gkai Glêi	56
 继往开来	Gji Gwong Gkai lai	56
 继往开来	Gji wang Gkai Glêi	56
@@ -559295,6 +559664,8 @@ use_preset_vocabulary: false
 翻搅	fan jiao	9
 翻新	Gfan Gxin	95
 翻本	Gfan Gben	19
+翻来复去	Gfan Glai Gfuk Gqiê	11
+翻来复去	Gfan Glai Gfuk Wqyu	11
 翻来复去	Gfan Glêi Gfuk Gqiê	11
 翻来复去	Gfan Glêi Gfuk Wqyu	11
 翻来复去	Gfan Glêi Gfuk qu	11
@@ -559305,6 +559676,8 @@ use_preset_vocabulary: false
 翻来复去	Gfan lai fu Gqiê	11
 翻来复去	Gfan lai fu qu	11
 翻来复去	fan lai fu qu	11
+翻来覆去	Gfan Glai Gfuk Gqiê	200
+翻来覆去	Gfan Glai Gfuk Wqyu	200
 翻来覆去	Gfan Glêi Gfuk Gqiê	200
 翻来覆去	Gfan Glêi Gfuk Wqyu	200
 翻来覆去	Gfan Glêi Gfuk qu	200
@@ -560799,6 +561172,7 @@ use_preset_vocabulary: false
 老死	Glau si	55
 老死	lao Gsï	55
 老死	lao si	55
+老死不相往来	Glau Gsï Gbet Gxiong Gwong Glai	16
 老死不相往来	Glau Gsï Gbet Gxiong Gwong Glêi	16
 老死不相往来	Glau Gsï Gbet Gxiong Gwong lai	16
 老死不相往来	Glau Gsï Gbet Gxiong wang Glêi	16
@@ -562034,6 +562408,7 @@ use_preset_vocabulary: false
 而是	Geo shi	200000
 而是	er Gsï	200000
 而是	er shi	200000
+而来	Geo Glai	10998
 而来	Geo Glêi	10998
 而来	Geo lai	10998
 而来	er Glêi	10998
@@ -565926,11 +566301,11 @@ use_preset_vocabulary: false
 肌骨	Gji Gguet	13
 肌骨	Gji gu	13
 肌骨	ji gu	13
-肌骨子人	Gji Gguet Gzï Gnin	100000
-肌骨子人	Gji Gguet Gzï Wlen	100000
-肌骨子人	Gji Gguet Gzï ren	100000
-肌骨子人	Gji Gguet zi Gnin	100000
-肌骨子人	Gji Gguet zi ren	100000
+肌骨子人	Gji Ggut Gzï Gnin	100000
+肌骨子人	Gji Ggut Gzï Wlen	100000
+肌骨子人	Gji Ggut Gzï ren	100000
+肌骨子人	Gji Ggut zi Gnin	100000
+肌骨子人	Gji Ggut zi ren	100000
 肌骨子人	Gji gu Gzï Gnin	100000
 肌骨子人	Gji gu Gzï ren	100000
 肌骨子人	Gji gu zi Gnin	100000
@@ -569250,8 +569625,10 @@ use_preset_vocabulary: false
 胡本杨	hu Gben Gyong	13
 胡本杨	hu Gben yang	13
 胡本杨	hu ben yang	13
+胡来	Gfu Glai	95
 胡来	Gfu Glêi	95
 胡来	Gfu lai	95
+胡来	Gwu Glai	95
 胡来	Gwu Glêi	95
 胡来	hu Glêi	95
 胡来	hu lai	95
@@ -574509,6 +574886,7 @@ use_preset_vocabulary: false
 自古	Gcï Ggu	1022
 自古	zi Ggu	1022
 自古	zi gu	1022
+自古以来	Gcï Ggu Gyi Glai	392
 自古以来	Gcï Ggu Gyi Glêi	392
 自古以来	Gcï Ggu Gyi lai	392
 自古以来	zi Ggu Gyi Glêi	392
@@ -575139,10 +575517,12 @@ use_preset_vocabulary: false
 自杀者	zi Gsat zhe	12
 自杀者	zi sha Gza	12
 自杀者	zi sha zhe	12
+自来	Gcï Glai	467
 自来	Gcï Glêi	467
 自来	Gcï lai	467
 自来	zi Glêi	467
 自来	zi lai	467
+自来水	Gcï Glai Gsui	146
 自来水	Gcï Glêi Gsui	146
 自来水	Gcï Glêi shui	146
 自来水	Gcï lai Gsui	146
@@ -575151,6 +575531,7 @@ use_preset_vocabulary: false
 自来水	zi Glêi shui	146
 自来水	zi lai Gsui	146
 自来水	zi lai shui	146
+自来水厂	Gcï Glai Gsui Gcong	8
 自来水厂	Gcï Glêi Gsui Gcong	8
 自来水厂	Gcï Glêi Gsui chang	8
 自来水厂	Gcï Glêi shui Gcong	8
@@ -575167,6 +575548,7 @@ use_preset_vocabulary: false
 自来水厂	zi lai Gsui chang	8
 自来水厂	zi lai shui Gcong	8
 自来水厂	zi lai shui chang	8
+自来水笔	Gcï Glai Gsui Gbit	35
 自来水笔	Gcï Glêi Gsui Gbit	35
 自来水笔	Gcï Glêi Gsui bi	35
 自来水笔	Gcï Glêi shui Gbit	35
@@ -575183,6 +575565,7 @@ use_preset_vocabulary: false
 自来水笔	zi lai Gsui bi	35
 自来水笔	zi lai shui Gbit	35
 自来水笔	zi lai shui bi	35
+自来水管	Gcï Glai Gsui Gguon	10
 自来水管	Gcï Glêi Gsui Gguon	10
 自来水管	Gcï Glêi Gsui guan	10
 自来水管	Gcï Glêi shui Gguon	10
@@ -576988,21 +577371,21 @@ use_preset_vocabulary: false
 臭氧洞	chou Gyong dong	13
 臭氧洞	chou yang Gtung	13
 臭氧洞	chou yang dong	13
-臭氧浓度	Gceu Gyong Glung Gtu	7
-臭氧浓度	Gceu Gyong Glung du	7
+臭氧浓度	Gceu Gyong Gniung Gtu	7
+臭氧浓度	Gceu Gyong Gniung du	7
 臭氧浓度	Gceu Gyong nong Gtu	7
 臭氧浓度	Gceu Gyong nong du	7
-臭氧浓度	Gceu yang Glung Gtu	7
-臭氧浓度	Gceu yang Glung du	7
+臭氧浓度	Gceu yang Gniung Gtu	7
+臭氧浓度	Gceu yang Gniung du	7
 臭氧浓度	Gceu yang nong Gtu	7
 臭氧浓度	Gceu yang nong du	7
-臭氧浓度	Gqiu Gyong Glung Gtu	7
-臭氧浓度	chou Gyong Glung Gtu	7
-臭氧浓度	chou Gyong Glung du	7
+臭氧浓度	Gqiu Gyong Gniung Gtu	7
+臭氧浓度	chou Gyong Gniung Gtu	7
+臭氧浓度	chou Gyong Gniung du	7
 臭氧浓度	chou Gyong nong Gtu	7
 臭氧浓度	chou Gyong nong du	7
-臭氧浓度	chou yang Glung Gtu	7
-臭氧浓度	chou yang Glung du	7
+臭氧浓度	chou yang Gniung Gtu	7
+臭氧浓度	chou yang Gniung du	7
 臭氧浓度	chou yang nong Gtu	7
 臭氧浓度	chou yang nong du	7
 臭水	Gceu Gsui	18
@@ -578672,6 +579055,7 @@ use_preset_vocabulary: false
 舵轮	duo lun	9
 舶	Gpêt	102437
 舶	bo	102437
+舶来品	Gpêt Glai Gpin	13
 舶来品	Gpêt Glêi Gpin	13
 舶来品	Gpêt lai Gpin	13
 舶来品	bo Glêi Gpin	13
@@ -584211,6 +584595,7 @@ use_preset_vocabulary: false
 苦寒	Gku Ghon	51
 苦寒	Gku han	51
 苦寒	ku han	51
+苦尽甘来	Gku Gqin Ggon Glai	24
 苦尽甘来	Gku Gqin Ggon Glêi	24
 苦尽甘来	Gku Gqin Ggon lai	24
 苦尽甘来	Gku Gqin gan Glêi	24
@@ -593389,6 +593774,7 @@ use_preset_vocabulary: false
 董明月	dong Gmin yue	10
 董明月	dong ming Gnyuot	10
 董明月	dong ming yue	10
+董来扶	Gdung Glai Gfu	8
 董来扶	Gdung Glêi Gfu	8
 董来扶	Gdung lai Gfu	8
 董来扶	dong Glêi Gfu	8
@@ -595898,6 +596284,7 @@ use_preset_vocabulary: false
 薄板	Gpo Gban	33
 薄板	bao Gban	33
 薄板	bao ban	33
+薄熙来	Gpo Gxi Glai	13
 薄熙来	Gpo Gxi Glêi	13
 薄熙来	Gpo Gxi lai	13
 薄熙来	bao Gxi Glêi	13
@@ -598641,6 +599028,7 @@ use_preset_vocabulary: false
 蜂拥而上	feng yong Geo shang	32
 蜂拥而上	feng yong er Gsong	32
 蜂拥而上	feng yong er shang	32
+蜂拥而来	Gfung Gyung Geo Glai	39
 蜂拥而来	Gfung Gyung Geo Glêi	39
 蜂拥而来	Gfung Gyung Geo lai	39
 蜂拥而来	Gfung Gyung er Glêi	39
@@ -602130,6 +602518,8 @@ use_preset_vocabulary: false
 衣服	Gyi Gfuk	5052
 衣服	Gyi fu	5052
 衣服	yi fu	5052
+衣来伸手	Gyi Glai Gsen Gseu	11
+衣来伸手	Gyi Glai Gsen Gxiu	11
 衣来伸手	Gyi Glêi Gsen Gseu	11
 衣来伸手	Gyi Glêi Gsen Gxiu	11
 衣来伸手	Gyi Glêi Gsen shou	11
@@ -610958,6 +611348,7 @@ use_preset_vocabulary: false
 言明	Gniên ming	53
 言明	yan Gmin	53
 言明	yan ming	53
+言来语	Gniên Glai Gnyu	8
 言来语	Gniên Glêi Gnyu	8
 言来语	Gniên Glêi yu	8
 言来语	Gniên lai Gnyu	8
@@ -611985,6 +612376,7 @@ use_preset_vocabulary: false
 讠	Gniên	4867
 讠	yan	4867
 计	Gji	200000
+计上心来	Gji Gsong Gxin Glai	22
 计上心来	Gji Gsong Gxin Glêi	22
 计上心来	Gji Gsong Gxin lai	22
 计上心来	Gji shang Gxin Glêi	22
@@ -614467,6 +614859,7 @@ use_preset_vocabulary: false
 许皇帝	xu Gfong Gdi	128
 许皇帝	xu huang Gdi	128
 许皇帝	xu huang di	128
+许福来	Gxyu Gfuk Glai	13
 许福来	Gxyu Gfuk Glêi	13
 许福来	Gxyu Gfuk lai	13
 许福来	Gxyu fu Glêi	13
@@ -618090,6 +618483,7 @@ use_preset_vocabulary: false
 说不得	shuo Gbet de	279
 说不得	shuo bu Gdêt	279
 说不得	shuo bu de	279
+说不来	Gsot Gbet Glai	10
 说不来	Gsot Gbet Glêi	10
 说不来	Gsot Gbet lai	10
 说不来	Gsot bu Glêi	10
@@ -618442,10 +618836,13 @@ use_preset_vocabulary: false
 说服力	shuo Gfuk li	183
 说服力	shuo fu Glit	183
 说服力	shuo fu li	183
+说来	Gsot Glai	1342
 说来	Gsot Glêi	1342
 说来	Gsot lai	1342
 说来	shuo Glêi	1342
 说来	shuo lai	1342
+说来话长	Gsot Glai Gwa Gcong	66
+说来话长	Gsot Glai Wfa Gcong	66
 说来话长	Gsot Glêi Gwa Gcong	66
 说来话长	Gsot Glêi Gwa chang	66
 说来话长	Gsot Glêi Wfa Gcong	66
@@ -618463,6 +618860,8 @@ use_preset_vocabulary: false
 说来话长	shuo lai Gwa chang	66
 说来话长	shuo lai hua Gcong	66
 说来话长	shuo lai hua chang	66
+说来说去	Gsot Glai Gsot Gqiê	95
+说来说去	Gsot Glai Gsot Wqyu	95
 说来说去	Gsot Glêi Gsot Gqiê	95
 说来说去	Gsot Glêi Gsot Wqyu	95
 说来说去	Gsot Glêi Gsot qu	95
@@ -618833,8 +619232,10 @@ use_preset_vocabulary: false
 请教	Wqin Ggau	847
 请教	qing Ggau	847
 请教	qing jiao	847
+请来	Gqiang Glai	512
 请来	Gqiang Glêi	512
 请来	Gqiang lai	512
+请来	Wqin Glai	512
 请来	Wqin Glêi	512
 请来	qing Glêi	512
 请来	qing lai	512
@@ -620519,6 +620920,7 @@ use_preset_vocabulary: false
 调料	Gtiêu liao	79
 调料	tiao Gliêu	79
 调料	tiao liao	79
+调来	Gtiêu Glai	215
 调来	Gtiêu Glêi	215
 调来	Gtiêu lai	215
 调来	diao Glêi	215
@@ -620979,6 +621381,7 @@ use_preset_vocabulary: false
 谈得	Gtan Gdêt	1263
 谈得	Gtan de	1263
 谈得	tan de	1263
+谈得来	Gtan Gdêt Glai	25025
 谈得来	Gtan Gdêt Glêi	25025
 谈得来	Gtan Gdêt lai	25025
 谈得来	Gtan de Glêi	25025
@@ -627470,6 +627873,7 @@ use_preset_vocabulary: false
 贺龙	Gho long	199
 贺龙	he Glung	199
 贺龙	he long	199
+贺龙来	Gho Glung Glai	256
 贺龙来	Gho Glung Glêi	256
 贺龙来	Gho Glung lai	256
 贺龙来	Gho long Glêi	256
@@ -630372,6 +630776,7 @@ use_preset_vocabulary: false
 走村串户	zou Gcun chuan Gfu	16
 走村串户	zou Gcun chuan hu	16
 走村串户	zou cun chuan hu	16
+走来	Gzêu Glai	1041
 走来	Gzêu Glêi	1041
 走来	Gzêu lai	1041
 走来	zou Glêi	1041
@@ -631062,6 +631467,7 @@ use_preset_vocabulary: false
 赶明儿	gan Gmin er	46
 赶明儿	gan ming Geo	46
 赶明儿	gan ming er	46
+赶来	Ggon Glai	1228
 赶来	Ggon Glêi	1228
 赶来	Ggon lai	1228
 赶来	gan Glêi	1228
@@ -631272,6 +631678,7 @@ use_preset_vocabulary: false
 起早贪黑	Gqi zao tan Ghêt	35
 起早贪黑	Gqi zao tan hei	35
 起早贪黑	qi zao tan hei	35
+起来	Gqi Glai	200000
 起来	Gqi Glêi	200000
 起来	Gqi lai	200000
 起来	qi lai	200000
@@ -632434,6 +632841,7 @@ use_preset_vocabulary: false
 越权	Gyuot quan	27
 越权	yue Gqyuon	27
 越权	yue quan	27
+越来越	Gyuot Glai Gyuot	32867
 越来越	Gyuot Glêi Gyuot	32867
 越来越	Gyuot Glêi yue	32867
 越来越	Gyuot lai Gyuot	32867
@@ -636721,6 +637129,8 @@ use_preset_vocabulary: false
 转机	Gzon Gji	290
 转机	zhuan Gji	290
 转机	zhuan ji	290
+转来转去	Gzon Glai Gzon Gqiê	105
+转来转去	Gzon Glai Gzon Wqyu	105
 转来转去	Gzon Glêi Gzon Gqiê	105
 转来转去	Gzon Glêi Gzon Wqyu	105
 转来转去	Gzon Glêi Gzon qu	105
@@ -641001,6 +641411,7 @@ use_preset_vocabulary: false
 达朗贝尔	da lang Gbi er	8
 达朗贝尔	da lang bei Geo	8
 达朗贝尔	da lang bei er	8
+达来诺尔	Gtat Glai Glok Geo	11
 达来诺尔	Gtat Glêi Glok Geo	11
 达来诺尔	Gtat Glêi Glok er	11
 达来诺尔	Gtat Glêi nuo Geo	11
@@ -641643,9 +642054,12 @@ use_preset_vocabulary: false
 过时	Gguo shi	25340
 过时	guo shi	25340
 过期	Gguo Gqi	20186
+过来	Gguo Glai	140268
 过来	Gguo Glêi	140268
 过来	Gguo lai	140268
 过来	guo lai	140268
+过来人	Gguo Glai Gnin	56
+过来人	Gguo Glai Wlen	56
 过来人	Gguo Glêi Gnin	56
 过来人	Gguo Glêi Wlen	56
 过来人	Gguo Glêi ren	56
@@ -642117,10 +642531,12 @@ use_preset_vocabulary: false
 迎晓	Gnin xiao	128
 迎晓	ying Gxiêu	128
 迎晓	ying xiao	128
+迎来	Gnin Glai	748
 迎来	Gnin Glêi	748
 迎来	Gnin lai	748
 迎来	ying Glêi	748
 迎来	ying lai	748
+迎来送往	Gnin Glai Gsung Gwong	25
 迎来送往	Gnin Glêi Gsung Gwong	25
 迎来送往	Gnin Glêi Gsung wang	25
 迎来送往	Gnin Glêi song Gwong	25
@@ -642175,6 +642591,7 @@ use_preset_vocabulary: false
 迎面	Gnin mian	607
 迎面	ying Gmiên	607
 迎面	ying mian	607
+迎面而来	Gnin Gmiên Geo Glai	66
 迎面而来	Gnin Gmiên Geo Glêi	66
 迎面而来	Gnin Gmiên Geo lai	66
 迎面而来	Gnin Gmiên er Glêi	66
@@ -642763,6 +643180,7 @@ use_preset_vocabulary: false
 近年	Gqin nian	616
 近年	jin Gniên	616
 近年	jin nian	616
+近年来	Gqin Gniên Glai	3723
 近年来	Gqin Gniên Glêi	3723
 近年来	Gqin Gniên lai	3723
 近年来	Gqin nian Glêi	3723
@@ -642788,8 +643206,10 @@ use_preset_vocabulary: false
 近日	Gqin ri	2033
 近日	jin Glet	2033
 近日	jin ri	2033
+近日来	Gqin Glet Glai	43
 近日来	Gqin Glet Glêi	43
 近日来	Gqin Glet lai	43
+近日来	Gqin Wnit Glai	43
 近日来	Gqin Wnit Glêi	43
 近日来	Gqin ri Glêi	43
 近日来	Gqin ri lai	43
@@ -642833,6 +643253,7 @@ use_preset_vocabulary: false
 近朱者赤	jin zhu Gza chi	13
 近朱者赤	jin zhu zhe Gcet	13
 近朱者赤	jin zhu zhe chi	13
+近来	Gqin Glai	1311
 近来	Gqin Glêi	1311
 近来	Gqin lai	1311
 近来	jin Glêi	1311
@@ -643435,6 +643856,7 @@ use_preset_vocabulary: false
 这一下	zhe Gyit xia	800
 这一下	zhe yi Gha	800
 这一下	zhe yi xia	800
+这一来	Gza Gyit Glai	231
 这一来	Gza Gyit Glêi	231
 这一来	Gza Gyit lai	231
 这一来	Gza yi Glêi	231
@@ -643627,6 +644049,7 @@ use_preset_vocabulary: false
 这样	Gza yang	200000
 这样	zhe Gyong	200000
 这样	zhe yang	200000
+这样一来	Gza Gyong Gyit Glai	518
 这样一来	Gza Gyong Gyit Glêi	518
 这样一来	Gza Gyong Gyit lai	518
 这样一来	Gza Gyong yi Glêi	518
@@ -643976,6 +644399,7 @@ use_preset_vocabulary: false
 进料	Gjin liao	8
 进料	jin liao	8
 进村	Gjin Gcun	79
+进来	Gjin Glai	56878
 进来	Gjin Glêi	56878
 进来	Gjin lai	56878
 进来	jin lai	56878
@@ -644597,6 +645021,7 @@ use_preset_vocabulary: false
 远道	Gyuon dao	91
 远道	yuan Gtau	91
 远道	yuan dao	91
+远道而来	Gyuon Gtau Geo Glai	48
 远道而来	Gyuon Gtau Geo Glêi	48
 远道而来	Gyuon Gtau Geo lai	48
 远道而来	Gyuon Gtau er Glêi	48
@@ -645005,8 +645430,10 @@ use_preset_vocabulary: false
 连日	Gliên ri	336
 连日	lian Glet	336
 连日	lian ri	336
+连日来	Gliên Glet Glai	124
 连日来	Gliên Glet Glêi	124
 连日来	Gliên Glet lai	124
+连日来	Gliên Wnit Glai	124
 连日来	Gliên Wnit Glêi	124
 连日来	Gliên ri Glêi	124
 连日来	Gliên ri lai	124
@@ -646707,6 +647134,7 @@ use_preset_vocabulary: false
 送往	Gsung wang	453
 送往	song Gwong	453
 送往	song wang	453
+送往迎来	Gsung Gwong Gnin Glai	11
 送往迎来	Gsung Gwong Gnin Glêi	11
 送往迎来	Gsung Gwong Gnin lai	11
 送往迎来	Gsung Gwong ying Glêi	11
@@ -646735,6 +647163,7 @@ use_preset_vocabulary: false
 送料	Gsung liao	131
 送料	song Gliêu	131
 送料	song liao	131
+送来	Gsung Glai	1049
 送来	Gsung Glêi	1049
 送来	Gsung lai	1049
 送来	song Glêi	1049
@@ -647238,6 +647667,8 @@ use_preset_vocabulary: false
 逆时针	ni Gsï zhen	43
 逆时针	ni shi Gzen	43
 逆时针	ni shi zhen	43
+逆来顺受	Gnit Glai Gsun Gseu	49
+逆来顺受	Gnit Glai Gsun Gxiu	49
 逆来顺受	Gnit Glêi Gsun Gseu	49
 逆来顺受	Gnit Glêi Gsun Gxiu	49
 逆来顺受	Gnit Glêi Gsun shou	49
@@ -647247,6 +647678,8 @@ use_preset_vocabulary: false
 逆来顺受	Gnit lai Gsun shou	49
 逆来顺受	Gnit lai shun Gseu	49
 逆来顺受	Gnit lai shun shou	49
+逆来顺受	Wniak Glai Gsun Gseu	49
+逆来顺受	Wniak Glai Gsun Gxiu	49
 逆来顺受	Wniak Glêi Gsun Gseu	49
 逆来顺受	Wniak Glêi Gsun Gxiu	49
 逆来顺受	ni Glêi Gsun Gseu	49
@@ -658222,8 +658655,10 @@ use_preset_vocabulary: false
 醒木	Wxin Gmuk	12
 醒木	xing Gmuk	12
 醒木	xing mu	12
+醒来	Gxiang Glai	462
 醒来	Gxiang Glêi	462
 醒来	Gxiang lai	462
+醒来	Wxin Glai	462
 醒来	Wxin Glêi	462
 醒来	xing Glêi	462
 醒来	xing lai	462
@@ -668476,6 +668911,7 @@ use_preset_vocabulary: false
 长久之计	chang Gjiu Gzï Gji	34
 长久之计	chang Gjiu zhi Gji	34
 长久之计	chang jiu zhi ji	34
+长久以来	Gcong Gjiu Gyi Glai	67
 长久以来	Gcong Gjiu Gyi Glêi	67
 长久以来	Gcong Gjiu Gyi lai	67
 长久以来	chang Gjiu Gyi Glêi	67
@@ -669105,6 +669541,7 @@ use_preset_vocabulary: false
 长期	Gzong Gqi	200000
 长期	chang Gqi	200000
 长期	chang qi	200000
+长期以来	Gzong Gqi Gyi Glai	761
 长期以来	Gzong Gqi Gyi Glêi	761
 长期以来	Gzong Gqi Gyi lai	761
 长期以来	chang Gqi Gyi Glêi	761
@@ -671620,6 +672057,7 @@ use_preset_vocabulary: false
 闲杂人员	xian za Gnin yuan	10
 闲杂人员	xian za ren Gyuon	10
 闲杂人员	xian za ren yuan	10
+闲来无事	Ghan Glai Gwu Gsï	44
 闲来无事	Ghan Glêi Gwu Gsï	44
 闲来无事	Ghan Glêi Gwu shi	44
 闲来无事	Ghan lai Gwu Gsï	44
@@ -677446,6 +677884,7 @@ use_preset_vocabulary: false
 阿杜瓦	a Gtu Gwa	7
 阿杜瓦	a du Gwa	7
 阿杜瓦	a du wa	7
+阿来	Gnga Glai	12
 阿来	Gnga Glêi	12
 阿来	Gnga lai	12
 阿来	a Glêi	12
@@ -683030,6 +683469,7 @@ use_preset_vocabulary: false
 随之	Gsui zhi	1207
 随之	Wqi Gzï	1207
 随之	sui zhi	1207
+随之而来	Gsui Gzï Geo Glai	98
 随之而来	Gsui Gzï Geo Glêi	98
 随之而来	Gsui Gzï Geo lai	98
 随之而来	Gsui Gzï er Glêi	98
@@ -683038,6 +683478,7 @@ use_preset_vocabulary: false
 随之而来	Gsui zhi Geo lai	98
 随之而来	Gsui zhi er Glêi	98
 随之而来	Gsui zhi er lai	98
+随之而来	Wqi Gzï Geo Glai	98
 随之而来	Wqi Gzï Geo Glêi	98
 随之而来	sui zhi er lai	98
 随从	Gsui Gcung	509
@@ -685978,6 +686419,7 @@ use_preset_vocabulary: false
 雨影	Gyu Wyang	7
 雨影	Gyu ying	7
 雨影	yu ying	7
+雨来	Gyu Glai	166
 雨来	Gyu Glêi	166
 雨来	Gyu lai	166
 雨来	yu lai	166
@@ -697260,6 +697702,8 @@ use_preset_vocabulary: false
 颠扑不破	dian pu Gbet Gpo	15
 颠扑不破	dian pu bu Gpo	15
 颠扑不破	dian pu bu po	15
+颠来倒去	Gdiên Glai Gdau Gqiê	21
+颠来倒去	Gdiên Glai Gdau Wqyu	21
 颠来倒去	Gdiên Glêi Gdau Gqiê	21
 颠来倒去	Gdiên Glêi Gdau Wqyu	21
 颠来倒去	Gdiên Glêi Gdau qu	21
@@ -699039,10 +699483,12 @@ use_preset_vocabulary: false
 飞机票	fei Gji Gpiêu	46
 飞机票	fei Gji piao	46
 飞机票	fei ji piao	46
+飞来	Gfui Glai	391
 飞来	Gfui Glêi	391
 飞来	Gfui lai	391
 飞来	fei Glêi	391
 飞来	fei lai	391
+飞来峰	Gfui Glai Gfung	29
 飞来峰	Gfui Glêi Gfung	29
 飞来峰	Gfui Glêi feng	29
 飞来峰	Gfui lai Gfung	29
@@ -699051,6 +699497,8 @@ use_preset_vocabulary: false
 飞来峰	fei Glêi feng	29
 飞来峰	fei lai Gfung	29
 飞来峰	fei lai feng	29
+飞来横祸	Gfui Glai Gwang Gfo	11
+飞来横祸	Gfui Glai Wfen Gfo	11
 飞来横祸	Gfui Glêi Gwang Gfo	11
 飞来横祸	Gfui Glêi Gwang huo	11
 飞来横祸	Gfui Glêi Wfen Gfo	11
@@ -700110,6 +700558,7 @@ use_preset_vocabulary: false
 饭时	Gfan Gxi	59
 饭时	Gfan shi	59
 饭时	fan shi	59
+饭来张口	Gfan Glai Gzong Gkiêu	21
 饭来张口	Gfan Glêi Gzong Gkiêu	21
 饭来张口	Gfan Glêi Gzong kou	21
 饭来张口	Gfan Glêi zhang Gkiêu	21
@@ -704065,14 +704514,17 @@ use_preset_vocabulary: false
 马术	Gma Gsuet	56
 马术	Gma shu	56
 马术	ma shu	56
+马来	Gma Glai	557
 马来	Gma Glêi	557
 马来	Gma lai	557
 马来	ma lai	557
+马来亚	Gma Glai Gnga	80
 马来亚	Gma Glêi Gnga	80
 马来亚	Gma Glêi ya	80
 马来亚	Gma lai Gnga	80
 马来亚	Gma lai ya	80
 马来亚	ma lai ya	80
+马来半岛	Gma Glai Gbon Gdau	116
 马来半岛	Gma Glêi Gbon Gdau	116
 马来半岛	Gma Glêi Gbon dao	116
 马来半岛	Gma Glêi ban Gdau	116
@@ -704082,16 +704534,20 @@ use_preset_vocabulary: false
 马来半岛	Gma lai ban Gdau	116
 马来半岛	Gma lai ban dao	116
 马来半岛	ma lai ban dao	116
+马来族	Gma Glai Gcuk	9
 马来族	Gma Glêi Gcuk	9
 马来族	Gma Glêi zu	9
 马来族	Gma lai Gcuk	9
 马来族	Gma lai zu	9
 马来族	ma lai zu	9
+马来西亚	Gma Glai Gxi Gnga	820
 马来西亚	Gma Glêi Gxi Gnga	820
 马来西亚	Gma Glêi Gxi ya	820
 马来西亚	Gma lai Gxi Gnga	820
 马来西亚	Gma lai Gxi ya	820
 马来西亚	ma lai xi ya	820
+马来西亚人	Gma Glai Gxi Gnga Gnin	10
+马来西亚人	Gma Glai Gxi Gnga Wlen	10
 马来西亚人	Gma Glêi Gxi Gnga Gnin	10
 马来西亚人	Gma Glêi Gxi Gnga Wlen	10
 马来西亚人	Gma Glêi Gxi Gnga ren	10
@@ -704102,11 +704558,13 @@ use_preset_vocabulary: false
 马来西亚人	Gma lai Gxi ya Gnin	10
 马来西亚人	Gma lai Gxi ya ren	10
 马来西亚人	ma lai xi ya ren	10
+马来西亚队	Gma Glai Gxi Gnga Gdui	49
 马来西亚队	Gma Glêi Gxi Gnga Gdui	49
 马来西亚队	Gma Glêi Gxi ya Gdui	49
 马来西亚队	Gma lai Gxi Gnga Gdui	49
 马来西亚队	Gma lai Gxi ya Gdui	49
 马来西亚队	ma lai xi ya dui	49
+马来语	Gma Glai Gnyu	32
 马来语	Gma Glêi Gnyu	32
 马来语	Gma Glêi yu	32
 马来语	Gma lai Gnyu	32
@@ -705267,6 +705725,7 @@ use_preset_vocabulary: false
 驶抵	Gsï Gdi	20
 驶抵	shi Gdi	20
 驶抵	shi di	20
+驶来	Gsï Glai	58
 驶来	Gsï Glêi	58
 驶来	Gsï lai	58
 驶来	shi Glêi	58
@@ -708307,12 +708766,12 @@ use_preset_vocabulary: false
 高活性	gao Gwot xing	8
 高活性	gao huo Gxin	8
 高活性	gao huo xing	8
-高浓度	Ggau Glung Gtu	90
-高浓度	Ggau Glung du	90
+高浓度	Ggau Gniung Gtu	90
+高浓度	Ggau Gniung du	90
 高浓度	Ggau nong Gtu	90
 高浓度	Ggau nong du	90
-高浓度	gao Glung Gtu	90
-高浓度	gao Glung du	90
+高浓度	gao Gniung Gtu	90
+高浓度	gao Gniung du	90
 高浓度	gao nong Gtu	90
 高浓度	gao nong du	90
 高涨	Ggau Gzong	789
@@ -711801,6 +712260,7 @@ use_preset_vocabulary: false
 鲍文岳	bao Gwun yue	7
 鲍文岳	bao wen Gngok	7
 鲍文岳	bao wen yue	7
+鲍春来	Gpau Gcun Glai	276
 鲍春来	Gpau Gcun Glêi	276
 鲍春来	Gpau Gcun lai	276
 鲍春来	Gpau chun Glêi	276
@@ -716029,10 +716489,12 @@ use_preset_vocabulary: false
 黄木道人	huang mu Gtau ren	13
 黄木道人	huang mu dao Gnin	13
 黄木道人	huang mu dao ren	13
+黄来儿	Gwong Glai Geo	13
 黄来儿	Gwong Glêi Geo	13
 黄来儿	Gwong Glêi er	13
 黄来儿	Gwong lai Geo	13
 黄来儿	Gwong lai er	13
+黄来儿	Wfong Glai Geo	13
 黄来儿	Wfong Glêi Geo	13
 黄来儿	huang Glêi Geo	13
 黄来儿	huang Glêi er	13

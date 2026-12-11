@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_lancong_new_rel_full_gan_nowenbai
   name: lancong
-  version: "1.3.9"
+  version: "1.3.10"
 translator:
   dictionary: gannyu_lancong_new_rel
   prism: gannyu_lancong_new_rel_full_gan_nowenbai
@@ -142,6 +142,8 @@ speller:
     - derive/^Gden$/Fdirn/
     - fuzz/^Gdiak$/Fdia/
     - fuzz/^Gdiak$/Fdiat/
+    - fuzz/^Gdik$/Fdi/
+    - fuzz/^Gdik$/Fdit/
     - fuzz/^Gdit$/Fdi/
     - fuzz/^Gdit$/Fdik/
     - derive/^Gdiên$/Fdieen/
@@ -318,6 +320,8 @@ speller:
     - derive/^Ghêu$/Fhou/
     - fuzz/^Gjiak$/Fjia/
     - fuzz/^Gjiak$/Fjiat/
+    - fuzz/^Gjik$/Fji/
+    - fuzz/^Gjik$/Fjit/
     - fuzz/^Gjiok$/Fjio/
     - fuzz/^Gjiok$/Fjiot/
     - fuzz/^Gjit$/Fji/
@@ -326,6 +330,14 @@ speller:
     - fuzz/^Gjiuk$/Fjiut/
     - derive/^Gjiê$/Fjie/
     - derive/^Gjiê$/Fjiee/
+    - fuzz/^Gjiêk$/Fjie/
+    - fuzz/^Gjiêk$/Fjiee/
+    - derive/^Gjiêk$/Fjieek/
+    - fuzz/^Gjiêk$/Fjieet/
+    - derive/^Gjiêk$/Fjiek/
+    - fuzz/^Gjiêk$/Fjiet/
+    - fuzz/^Gjiêk$/Fjiê/
+    - fuzz/^Gjiêk$/Fjiêt/
     - derive/^Gjiên$/Fjieen/
     - derive/^Gjiên$/Fjien/
     - fuzz/^Gjiêt$/Fjie/
@@ -340,6 +352,14 @@ speller:
     - derive/^Gjiêu$/Fjieu/
     - fuzz/^Gjyu$/Fju/
     - derive/^Gjyu$/Fjv/
+    - fuzz/^Gjyuk$/Fju/
+    - fuzz/^Gjyuk$/Fjuk/
+    - fuzz/^Gjyuk$/Fjut/
+    - fuzz/^Gjyuk$/Fjv/
+    - derive/^Gjyuk$/Fjvk/
+    - fuzz/^Gjyuk$/Fjvt/
+    - fuzz/^Gjyuk$/Fjyu/
+    - fuzz/^Gjyuk$/Fjyut/
     - fuzz/^Gjyun$/Fjun/
     - derive/^Gjyun$/Fjvn/
     - derive/^Gjyuon$/Fjuen/
@@ -415,6 +435,30 @@ speller:
     - derive/^Gjyuê$/Fjvê/
     - derive/^Gjyuê$/Fjyue/
     - derive/^Gjyuê$/Fjyuee/
+    - fuzz/^Gjyuêk$/Fjue/
+    - fuzz/^Gjyuêk$/Fjuee/
+    - derive/^Gjyuêk$/Fjueek/
+    - fuzz/^Gjyuêk$/Fjueet/
+    - derive/^Gjyuêk$/Fjuek/
+    - fuzz/^Gjyuêk$/Fjuet/
+    - fuzz/^Gjyuêk$/Fjuê/
+    - fuzz/^Gjyuêk$/Fjuêk/
+    - fuzz/^Gjyuêk$/Fjuêt/
+    - fuzz/^Gjyuêk$/Fjve/
+    - derive/^Gjyuêk$/Fjveek/
+    - derive/^Gjyuêk$/Fjvek/
+    - fuzz/^Gjyuêk$/Fjvet/
+    - fuzz/^Gjyuêk$/Fjvê/
+    - derive/^Gjyuêk$/Fjvêk/
+    - fuzz/^Gjyuêk$/Fjvêt/
+    - fuzz/^Gjyuêk$/Fjyue/
+    - fuzz/^Gjyuêk$/Fjyuee/
+    - derive/^Gjyuêk$/Fjyueek/
+    - fuzz/^Gjyuêk$/Fjyueet/
+    - derive/^Gjyuêk$/Fjyuek/
+    - fuzz/^Gjyuêk$/Fjyuet/
+    - fuzz/^Gjyuêk$/Fjyuê/
+    - fuzz/^Gjyuêk$/Fjyuêt/
     - fuzz/^Gkak$/Fka/
     - fuzz/^Gkak$/Fkat/
     - fuzz/^Gkat$/Fka/
@@ -501,6 +545,8 @@ speller:
     - derive/^Glet$/Flirt/
     - fuzz/^Gliak$/Flia/
     - fuzz/^Gliak$/Fliat/
+    - fuzz/^Glik$/Fli/
+    - fuzz/^Glik$/Flit/
     - fuzz/^Gliok$/Flio/
     - fuzz/^Gliok$/Fliot/
     - fuzz/^Glit$/Fli/
@@ -550,39 +596,14 @@ speller:
     - derive/^Gluon$/Fnuon/
     - fuzz/^Glyu$/Flu/
     - derive/^Glyu$/Flv/
-    - derive/^Glyuot$/Flue/
-    - derive/^Glyuot$/Fluek/
-    - derive/^Glyuot$/Fluer/
-    - derive/^Glyuot$/Fluert/
-    - derive/^Glyuot$/Fluet/
-    - derive/^Glyuot$/Fluir/
-    - derive/^Glyuot$/Fluirt/
-    - fuzz/^Glyuot$/Fluo/
-    - fuzz/^Glyuot$/Fluok/
-    - fuzz/^Glyuot$/Fluot/
-    - derive/^Glyuot$/Flve/
-    - derive/^Glyuot$/Flvek/
-    - derive/^Glyuot$/Flver/
-    - derive/^Glyuot$/Flverk/
-    - derive/^Glyuot$/Flvert/
-    - derive/^Glyuot$/Flvet/
-    - derive/^Glyuot$/Flvir/
-    - derive/^Glyuot$/Flvirk/
-    - derive/^Glyuot$/Flvirt/
-    - fuzz/^Glyuot$/Flvo/
-    - fuzz/^Glyuot$/Flvok/
-    - derive/^Glyuot$/Flvot/
-    - derive/^Glyuot$/Flyue/
-    - derive/^Glyuot$/Flyuek/
-    - derive/^Glyuot$/Flyuer/
-    - derive/^Glyuot$/Flyuerk/
-    - derive/^Glyuot$/Flyuert/
-    - derive/^Glyuot$/Flyuet/
-    - derive/^Glyuot$/Flyuir/
-    - derive/^Glyuot$/Flyuirk/
-    - derive/^Glyuot$/Flyuirt/
-    - fuzz/^Glyuot$/Flyuo/
-    - fuzz/^Glyuot$/Flyuok/
+    - fuzz/^Glyuk$/Flu/
+    - fuzz/^Glyuk$/Fluk/
+    - fuzz/^Glyuk$/Flut/
+    - fuzz/^Glyuk$/Flv/
+    - derive/^Glyuk$/Flvk/
+    - fuzz/^Glyuk$/Flvt/
+    - fuzz/^Glyuk$/Flyu/
+    - fuzz/^Glyuk$/Flyut/
     - fuzz/^Glyut$/Flu/
     - fuzz/^Glyut$/Fluk/
     - fuzz/^Glyut$/Flut/
@@ -591,6 +612,28 @@ speller:
     - derive/^Glyut$/Flvt/
     - fuzz/^Glyut$/Flyu/
     - fuzz/^Glyut$/Flyuk/
+    - fuzz/^Glyuêk$/Flue/
+    - derive/^Glyuêk$/Flueek/
+    - derive/^Glyuêk$/Fluek/
+    - fuzz/^Glyuêk$/Fluet/
+    - fuzz/^Glyuêk$/Fluê/
+    - fuzz/^Glyuêk$/Fluêk/
+    - fuzz/^Glyuêk$/Fluêt/
+    - fuzz/^Glyuêk$/Flve/
+    - derive/^Glyuêk$/Flveek/
+    - derive/^Glyuêk$/Flvek/
+    - fuzz/^Glyuêk$/Flvet/
+    - fuzz/^Glyuêk$/Flvê/
+    - derive/^Glyuêk$/Flvêk/
+    - fuzz/^Glyuêk$/Flvêt/
+    - fuzz/^Glyuêk$/Flyue/
+    - fuzz/^Glyuêk$/Flyuee/
+    - derive/^Glyuêk$/Flyueek/
+    - fuzz/^Glyuêk$/Flyueet/
+    - derive/^Glyuêk$/Flyuek/
+    - fuzz/^Glyuêk$/Flyuet/
+    - fuzz/^Glyuêk$/Flyuê/
+    - fuzz/^Glyuêk$/Flyuêt/
     - derive/^Glê$/Fle/
     - derive/^Glê$/Flee/
     - derive/^Glêi$/Fleei/
@@ -628,6 +671,8 @@ speller:
     - derive/^Gmau$/Fmao/
     - derive/^Gmen$/Fmern/
     - derive/^Gmen$/Fmirn/
+    - fuzz/^Gmik$/Fmi/
+    - fuzz/^Gmik$/Fmit/
     - fuzz/^Gmit$/Fmi/
     - fuzz/^Gmit$/Fmik/
     - derive/^Gmiê$/Fmie/
@@ -939,6 +984,30 @@ speller:
     - derive/^Gqyuê$/Fqvê/
     - derive/^Gqyuê$/Fqyue/
     - derive/^Gqyuê$/Fqyuee/
+    - fuzz/^Gqyuêk$/Fque/
+    - fuzz/^Gqyuêk$/Fquee/
+    - derive/^Gqyuêk$/Fqueek/
+    - fuzz/^Gqyuêk$/Fqueet/
+    - derive/^Gqyuêk$/Fquek/
+    - fuzz/^Gqyuêk$/Fquet/
+    - fuzz/^Gqyuêk$/Fquê/
+    - fuzz/^Gqyuêk$/Fquêk/
+    - fuzz/^Gqyuêk$/Fquêt/
+    - fuzz/^Gqyuêk$/Fqve/
+    - derive/^Gqyuêk$/Fqveek/
+    - derive/^Gqyuêk$/Fqvek/
+    - fuzz/^Gqyuêk$/Fqvet/
+    - fuzz/^Gqyuêk$/Fqvê/
+    - derive/^Gqyuêk$/Fqvêk/
+    - fuzz/^Gqyuêk$/Fqvêt/
+    - fuzz/^Gqyuêk$/Fqyue/
+    - fuzz/^Gqyuêk$/Fqyuee/
+    - derive/^Gqyuêk$/Fqyueek/
+    - fuzz/^Gqyuêk$/Fqyueet/
+    - derive/^Gqyuêk$/Fqyuek/
+    - fuzz/^Gqyuêk$/Fqyuet/
+    - fuzz/^Gqyuêk$/Fqyuê/
+    - fuzz/^Gqyuêk$/Fqyuêt/
     - fuzz/^Gsak$/Fsa/
     - fuzz/^Gsak$/Fsat/
     - fuzz/^Gsat$/Fsa/
@@ -1073,6 +1142,8 @@ speller:
     - derive/^Gwi$/Fwiri/
     - derive/^Gwi$/Fwui/
     - derive/^Gwi$/Fwuiri/
+    - fuzz/^Gwok$/Fwo/
+    - fuzz/^Gwok$/Fwot/
     - derive/^Gwon$/Fweirn/
     - derive/^Gwon$/Fwen/
     - derive/^Gwon$/Fwern/
@@ -1116,12 +1187,22 @@ speller:
     - fuzz/^Gwêt$/Fwêk/
     - fuzz/^Gxiak$/Fxia/
     - fuzz/^Gxiak$/Fxiat/
+    - fuzz/^Gxik$/Fxi/
+    - fuzz/^Gxik$/Fxit/
     - fuzz/^Gxiok$/Fxio/
     - fuzz/^Gxiok$/Fxiot/
     - fuzz/^Gxit$/Fxi/
     - fuzz/^Gxit$/Fxik/
     - fuzz/^Gxiuk$/Fxiu/
     - fuzz/^Gxiuk$/Fxiut/
+    - fuzz/^Gxiêk$/Fxie/
+    - fuzz/^Gxiêk$/Fxiee/
+    - derive/^Gxiêk$/Fxieek/
+    - fuzz/^Gxiêk$/Fxieet/
+    - derive/^Gxiêk$/Fxiek/
+    - fuzz/^Gxiêk$/Fxiet/
+    - fuzz/^Gxiêk$/Fxiê/
+    - fuzz/^Gxiêk$/Fxiêt/
     - derive/^Gxiên$/Fxieen/
     - derive/^Gxiên$/Fxien/
     - fuzz/^Gxiêt$/Fxie/
@@ -1136,6 +1217,14 @@ speller:
     - derive/^Gxiêu$/Fxieu/
     - fuzz/^Gxyu$/Fxu/
     - derive/^Gxyu$/Fxv/
+    - fuzz/^Gxyuk$/Fxu/
+    - fuzz/^Gxyuk$/Fxuk/
+    - fuzz/^Gxyuk$/Fxut/
+    - fuzz/^Gxyuk$/Fxv/
+    - derive/^Gxyuk$/Fxvk/
+    - fuzz/^Gxyuk$/Fxvt/
+    - fuzz/^Gxyuk$/Fxyu/
+    - fuzz/^Gxyuk$/Fxyut/
     - fuzz/^Gxyun$/Fxun/
     - derive/^Gxyun$/Fxvn/
     - derive/^Gxyuon$/Fxuen/
@@ -1211,11 +1300,37 @@ speller:
     - derive/^Gxyuê$/Fxvê/
     - derive/^Gxyuê$/Fxyue/
     - derive/^Gxyuê$/Fxyuee/
+    - fuzz/^Gxyuêk$/Fxue/
+    - fuzz/^Gxyuêk$/Fxuee/
+    - derive/^Gxyuêk$/Fxueek/
+    - fuzz/^Gxyuêk$/Fxueet/
+    - derive/^Gxyuêk$/Fxuek/
+    - fuzz/^Gxyuêk$/Fxuet/
+    - fuzz/^Gxyuêk$/Fxuê/
+    - fuzz/^Gxyuêk$/Fxuêk/
+    - fuzz/^Gxyuêk$/Fxuêt/
+    - fuzz/^Gxyuêk$/Fxve/
+    - derive/^Gxyuêk$/Fxveek/
+    - derive/^Gxyuêk$/Fxvek/
+    - fuzz/^Gxyuêk$/Fxvet/
+    - fuzz/^Gxyuêk$/Fxvê/
+    - derive/^Gxyuêk$/Fxvêk/
+    - fuzz/^Gxyuêk$/Fxvêt/
+    - fuzz/^Gxyuêk$/Fxyue/
+    - fuzz/^Gxyuêk$/Fxyuee/
+    - derive/^Gxyuêk$/Fxyueek/
+    - fuzz/^Gxyuêk$/Fxyueet/
+    - derive/^Gxyuêk$/Fxyuek/
+    - fuzz/^Gxyuêk$/Fxyuet/
+    - fuzz/^Gxyuêk$/Fxyuê/
+    - fuzz/^Gxyuêk$/Fxyuêt/
     - fuzz/^Gyit$/Fyi/
     - fuzz/^Gyit$/Fyik/
     - derive/^Gyiu$/Fyou/
     - fuzz/^Gyok$/Fyo/
     - fuzz/^Gyok$/Fyot/
+    - fuzz/^Gyuk$/Fyu/
+    - fuzz/^Gyuk$/Fyut/
     - fuzz/^Gyuon$/Fyoin/
     - derive/^Gyuon$/Fyuen/
     - derive/^Gyuon$/Fyueng/
@@ -1238,8 +1353,27 @@ speller:
     - fuzz/^Gyut$/Fyuk/
     - derive/^Gyuê$/Fyue/
     - derive/^Gyuê$/Fyuee/
+    - fuzz/^Gyuêk$/Fyue/
+    - fuzz/^Gyuêk$/Fyuee/
+    - derive/^Gyuêk$/Fyueek/
+    - fuzz/^Gyuêk$/Fyueet/
+    - derive/^Gyuêk$/Fyuek/
+    - fuzz/^Gyuêk$/Fyuet/
+    - fuzz/^Gyuêk$/Fyuê/
+    - fuzz/^Gyuêk$/Fyuêt/
+    - derive/^Gyuên$/Fyueen/
+    - derive/^Gyuên$/Fyuen/
+    - derive/^Gyuên$/Fyueng/
     - derive/^Gyê$/Fye/
     - derive/^Gyê$/Fyee/
+    - fuzz/^Gyêk$/Fye/
+    - fuzz/^Gyêk$/Fyee/
+    - derive/^Gyêk$/Fyeek/
+    - fuzz/^Gyêk$/Fyeet/
+    - derive/^Gyêk$/Fyek/
+    - fuzz/^Gyêk$/Fyet/
+    - fuzz/^Gyêk$/Fyê/
+    - fuzz/^Gyêk$/Fyêt/
     - derive/^Gyên$/Fyan/
     - derive/^Gyên$/Fyeen/
     - derive/^Gyên$/Fyen/
@@ -1260,6 +1394,17 @@ speller:
     - fuzz/^Gzat$/Fza/
     - fuzz/^Gzat$/Fzak/
     - derive/^Gzau$/Fzao/
+    - fuzz/^Gzek$/Fze/
+    - fuzz/^Gzek$/Fzep/
+    - fuzz/^Gzek$/Fzer/
+    - derive/^Gzek$/Fzerk/
+    - fuzz/^Gzek$/Fzerp/
+    - fuzz/^Gzek$/Fzert/
+    - fuzz/^Gzek$/Fzet/
+    - fuzz/^Gzek$/Fzir/
+    - derive/^Gzek$/Fzirk/
+    - fuzz/^Gzek$/Fzirp/
+    - fuzz/^Gzek$/Fzirt/
     - derive/^Gzen$/Fzern/
     - derive/^Gzen$/Fzirn/
     - fuzz/^Gzet$/Fze/
@@ -1293,6 +1438,15 @@ speller:
     - fuzz/^Gzuk$/Fzut/
     - derive/^Gzê$/Fze/
     - derive/^Gzê$/Fzee/
+    - fuzz/^Gzêk$/Fze/
+    - fuzz/^Gzêk$/Fzee/
+    - derive/^Gzêk$/Fzeek/
+    - fuzz/^Gzêk$/Fzeet/
+    - derive/^Gzêk$/Fzek/
+    - fuzz/^Gzêk$/Fzep/
+    - fuzz/^Gzêk$/Fzet/
+    - fuzz/^Gzêk$/Fzê/
+    - fuzz/^Gzêk$/Fzêt/
     - derive/^Gzên$/Fzeen/
     - derive/^Gzên$/Fzen/
     - fuzz/^Gzêt$/Fze/

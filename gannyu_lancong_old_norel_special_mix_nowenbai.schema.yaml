@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_lancong_old_norel_special_mix_nowenbai
   name: lancong
-  version: "1.3.9"
+  version: "1.3.10"
 translator:
   dictionary: gannyu_lancong_old_rel
   prism: gannyu_lancong_old_rel_special_mix_nowenbai
@@ -1900,6 +1900,8 @@ speller:
     - derive/^Ghêu$/Fheu/
     - derive/^Gjiê$/Fjie/
     - derive/^Gjiê$/Fjiee/
+    - derive/^Gjiêk$/Fjieek/
+    - derive/^Gjiêk$/Fjiek/
     - derive/^Gjiên$/Fjieen/
     - derive/^Gjiên$/Fjien/
     - derive/^Gjiêt$/Fjieet/
@@ -1908,6 +1910,8 @@ speller:
     - derive/^Gjiêu$/Fjieu/
     - derive/^Gjyuê$/Fjyue/
     - derive/^Gjyuê$/Fjyuee/
+    - derive/^Gjyuêk$/Fjyueek/
+    - derive/^Gjyuêk$/Fjyuek/
     - derive/^Gkiê$/Fkie/
     - derive/^Gkiê$/Fkiee/
     - derive/^Gkiên$/Fkieen/
@@ -1932,6 +1936,8 @@ speller:
     - derive/^Gliêt$/Fliet/
     - derive/^Gliêu$/Flieeu/
     - derive/^Gliêu$/Flieu/
+    - derive/^Glyuêk$/Flyueek/
+    - derive/^Glyuêk$/Flyuek/
     - derive/^Glê$/Fle/
     - derive/^Glê$/Flee/
     - derive/^Glêi$/Fleei/
@@ -2006,6 +2012,8 @@ speller:
     - derive/^Gqiêu$/Fqieu/
     - derive/^Gqyuê$/Fqyue/
     - derive/^Gqyuê$/Fqyuee/
+    - derive/^Gqyuêk$/Fqyueek/
+    - derive/^Gqyuêk$/Fqyuek/
     - derive/^Gsen$/Fsern/
     - derive/^Gsen$/Fsirn/
     - derive/^Gset$/Fsert/
@@ -2048,6 +2056,8 @@ speller:
     - derive/^Gwê$/Fwee/
     - derive/^Gwêt$/Fweet/
     - derive/^Gwêt$/Fwet/
+    - derive/^Gxiêk$/Fxieek/
+    - derive/^Gxiêk$/Fxiek/
     - derive/^Gxiên$/Fxieen/
     - derive/^Gxiên$/Fxien/
     - derive/^Gxiêt$/Fxieet/
@@ -2056,16 +2066,26 @@ speller:
     - derive/^Gxiêu$/Fxieu/
     - derive/^Gxyuê$/Fxyue/
     - derive/^Gxyuê$/Fxyuee/
+    - derive/^Gxyuêk$/Fxyueek/
+    - derive/^Gxyuêk$/Fxyuek/
     - derive/^Gyuê$/Fyue/
     - derive/^Gyuê$/Fyuee/
+    - derive/^Gyuêk$/Fyueek/
+    - derive/^Gyuêk$/Fyuek/
+    - derive/^Gyuên$/Fyueen/
+    - derive/^Gyuên$/Fyuen/
     - derive/^Gyê$/Fye/
     - derive/^Gyê$/Fyee/
+    - derive/^Gyêk$/Fyeek/
+    - derive/^Gyêk$/Fyek/
     - derive/^Gyên$/Fyeen/
     - derive/^Gyên$/Fyen/
     - derive/^Gyêt$/Fyeet/
     - derive/^Gyêt$/Fyet/
     - derive/^Gyêu$/Fyeeu/
     - derive/^Gyêu$/Fyeu/
+    - derive/^Gzek$/Fzerk/
+    - derive/^Gzek$/Fzirk/
     - derive/^Gzen$/Fzern/
     - derive/^Gzen$/Fzirn/
     - derive/^Gzet$/Fzert/
@@ -2076,6 +2096,8 @@ speller:
     - derive/^Gzuet$/Fzuirt/
     - derive/^Gzê$/Fze/
     - derive/^Gzê$/Fzee/
+    - derive/^Gzêk$/Fzeek/
+    - derive/^Gzêk$/Fzek/
     - derive/^Gzên$/Fzeen/
     - derive/^Gzên$/Fzen/
     - derive/^Gzêt$/Fzeet/
