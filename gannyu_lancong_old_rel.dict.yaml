@@ -3,7 +3,7 @@
 
 ---
 name: gannyu_lancong_old_rel
-version: "1.3.10"
+version: "1.3.11"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -14907,9 +14907,9 @@ use_preset_vocabulary: false
 一大半	yi Gtai ban	194
 一大半	yi da Gbon	194
 一大半	yi da ban	194
-一大堆	Gyit Gto Gdui	100000
+一大堆	Gyit Gtai Gdui	100000
 一大堆	Gyit da Gdui	100000
-一大堆	yi Gto Gdui	100000
+一大堆	yi Gtai Gdui	100000
 一大堆	yi da Gdui	100000
 一大堆	yi da dui	100000
 一大家子	Gyit Gtai Gga Gzï	25
@@ -96609,6 +96609,7 @@ use_preset_vocabulary: false
 侪辈	chai Gbi	26
 侪辈	chai bei	26
 侬	Glung	129298
+侬	Glên	129298
 侬	nong	129298
 侭	Gjin	120000
 侭是	Gjin Gsï	125000
@@ -192204,23 +192205,23 @@ use_preset_vocabulary: false
 呼呼地	hu Gfu di	39
 呼呼地	hu hu Gti	39
 呼呼地	hu hu di	39
-呼呼大睡	Gfu Gfu Gto Gsui	100000
-呼呼大睡	Gfu Gfu Gto shui	100000
+呼呼大睡	Gfu Gfu Gtai Gsui	100000
+呼呼大睡	Gfu Gfu Gtai shui	100000
 呼呼大睡	Gfu Gfu da Gsui	100000
 呼呼大睡	Gfu Gfu da shui	100000
-呼呼大睡	Gfu Wku Gto Gsui	100000
-呼呼大睡	Gfu hu Gto Gsui	100000
-呼呼大睡	Gfu hu Gto shui	100000
+呼呼大睡	Gfu Wku Gtai Gsui	100000
+呼呼大睡	Gfu hu Gtai Gsui	100000
+呼呼大睡	Gfu hu Gtai shui	100000
 呼呼大睡	Gfu hu da Gsui	100000
 呼呼大睡	Gfu hu da shui	100000
-呼呼大睡	Wku Gfu Gto Gsui	100000
-呼呼大睡	Wku Wku Gto Gsui	100000
-呼呼大睡	hu Gfu Gto Gsui	100000
-呼呼大睡	hu Gfu Gto shui	100000
+呼呼大睡	Wku Gfu Gtai Gsui	100000
+呼呼大睡	Wku Wku Gtai Gsui	100000
+呼呼大睡	hu Gfu Gtai Gsui	100000
+呼呼大睡	hu Gfu Gtai shui	100000
 呼呼大睡	hu Gfu da Gsui	100000
 呼呼大睡	hu Gfu da shui	100000
-呼呼大睡	hu hu Gto Gsui	100000
-呼呼大睡	hu hu Gto shui	100000
+呼呼大睡	hu hu Gtai Gsui	100000
+呼呼大睡	hu hu Gtai shui	100000
 呼呼大睡	hu hu da Gsui	100000
 呼呼大睡	hu hu da shui	100000
 呼和浩特	Gfu Gfo Ghau Gtêt	241
@@ -226657,9 +226658,9 @@ use_preset_vocabulary: false
 多夜	Gdo ye	7
 多夜	duo Gya	7
 多夜	duo ye	7
-多大	Gdo Gto	130000
+多大	Gdo Gtai	130000
 多大	Gdo da	130000
-多大	duo Gto	130000
+多大	duo Gtai	130000
 多大	duo da	130000
 多天	Gdo Gtiên	374
 多天	Gdo tian	374
@@ -229323,10 +229324,10 @@ use_preset_vocabulary: false
 大做文章	da zuo Gwun zhang	54
 大做文章	da zuo wen Gzong	54
 大做文章	da zuo wen zhang	54
-大傻逼	Gto Gsa Gbit	100000
-大傻逼	Gto Gsa bi	100000
-大傻逼	Gto sha Gbit	100000
-大傻逼	Gto sha bi	100000
+大傻逼	Gtai Gsa Gbit	100000
+大傻逼	Gtai Gsa bi	100000
+大傻逼	Gtai sha Gbit	100000
+大傻逼	Gtai sha bi	100000
 大傻逼	da Gsa Gbit	100000
 大傻逼	da Gsa bi	100000
 大傻逼	da sha Gbit	100000
@@ -229941,10 +229942,6 @@ use_preset_vocabulary: false
 大半天	Gtai Gbon tian	5085
 大半天	Gtai ban Gtiên	5085
 大半天	Gtai ban tian	5085
-大半天	Gto Gbon Gtiên	13
-大半天	Gto Gbon tian	13
-大半天	Gto ban Gtiên	13
-大半天	Gto ban tian	13
 大半天	da Gbon Gtiên	5085
 大半天	da Gbon tian	5085
 大半天	da ban Gtiên	5085
@@ -234797,8 +234794,8 @@ use_preset_vocabulary: false
 大败亏输	da bai Gkui Gxyu	35
 大败亏输	da bai Gkui shu	35
 大败亏输	da bai kui shu	35
-大赚	Gto Gcan	100000
-大赚	Gto zhuan	100000
+大赚	Gtai Gcan	100000
+大赚	Gtai zhuan	100000
 大赚	da Gcan	100000
 大赚	da zhuan	100000
 大赛	Gtai Gsai	1020
@@ -235480,16 +235477,16 @@ use_preset_vocabulary: false
 大难临头	da nan Glin Gtêu	57
 大难临头	da nan Glin tou	57
 大难临头	da nan lin tou	57
-大雁	Gtai Gan	94
+大雁	Gtai Gngan	94
 大雁	Gtai yan	94
-大雁	da Gan	94
+大雁	da Gngan	94
 大雁	da yan	94
-大雁塔	Gtai Gan Gtat	14
-大雁塔	Gtai Gan ta	14
+大雁塔	Gtai Gngan Gtat	14
+大雁塔	Gtai Gngan ta	14
 大雁塔	Gtai yan Gtat	14
 大雁塔	Gtai yan ta	14
-大雁塔	da Gan Gtat	14
-大雁塔	da Gan ta	14
+大雁塔	da Gngan Gtat	14
+大雁塔	da Gngan ta	14
 大雁塔	da yan Gtat	14
 大雁塔	da yan ta	14
 大雄宝殿	Gtai Gxiung Gbau Gtiên	91
@@ -240987,9 +240984,9 @@ use_preset_vocabulary: false
 头陀	Gtêu tuo	798
 头陀	tou Gto	798
 头陀	tou tuo	798
-头雁	Gtêu Gan	7
+头雁	Gtêu Gngan	7
 头雁	Gtêu yan	7
-头雁	tou Gan	7
+头雁	tou Gngan	7
 头雁	tou yan	7
 头面	Gtêu Gmiên	91
 头面	Gtêu mian	91
@@ -272317,6 +272314,10 @@ use_preset_vocabulary: false
 尔伯爵	er Gbak jue	9
 尔伯爵	er bo Gjiok	9
 尔伯爵	er bo jue	9
+尔侬	Gn Glên	120000
+尔侬	Gn nong	120000
+尔侬	er Glên	120000
+尔侬	er nong	120000
 尔克	Geo Gkiêt	8
 尔克	Geo ke	8
 尔克	er Gkiêt	8
@@ -316843,6 +316844,10 @@ use_preset_vocabulary: false
 恁们	Gn Gmen	200000
 恁们	nen Gmen	200000
 恁们	nen men	200000
+恁侬	Gn Glên	120000
+恁侬	Gn nong	120000
+恁侬	nen Glên	120000
+恁侬	nen nong	120000
 恂	Gxyun	71632
 恂	xun	71632
 恃	Gsï	107463
@@ -325921,6 +325926,10 @@ use_preset_vocabulary: false
 我会	Gngo hui	1196
 我会	wo Gfui	1196
 我会	wo hui	1196
+我侬	Gngo Glên	120000
+我侬	Gngo nong	120000
+我侬	wo Glên	120000
+我侬	wo nong	120000
 我俩	Gngo Gliong	135
 我俩	Gngo lia	135
 我俩	wo Gliong	135
@@ -333524,9 +333533,9 @@ use_preset_vocabulary: false
 把子	Gba Gzï	125460
 把子	Gba zi	125460
 把子	ba zi	125460
-把子大	Gba Gzï Gto	100000
+把子大	Gba Gzï Gtai	100000
 把子大	Gba Gzï da	100000
-把子大	Gba zi Gto	100000
+把子大	Gba zi Gtai	100000
 把子大	Gba zi da	100000
 把子大	ba zi da	100000
 把守	Gba Gseu	246
@@ -361886,9 +361895,9 @@ use_preset_vocabulary: false
 斐然	fei ran	64
 斑	Gban	120000
 斑块	Gban Gkuai	56
-斑头雁	Gban Gtêu Gan	22
+斑头雁	Gban Gtêu Gngan	22
 斑头雁	Gban Gtêu yan	22
-斑头雁	Gban tou Gan	22
+斑头雁	Gban tou Gngan	22
 斑头雁	Gban tou yan	22
 斑头雁	ban tou yan	22
 斑岩	Gban Gngan	48
@@ -407187,12 +407196,12 @@ use_preset_vocabulary: false
 楚长顺	chu Gcong shun	11
 楚长顺	chu zhang Gsun	11
 楚长顺	chu zhang shun	11
-楚雁潮	Gcu Gan Gcêu	530
-楚雁潮	Gcu Gan chao	530
+楚雁潮	Gcu Gngan Gcêu	530
+楚雁潮	Gcu Gngan chao	530
 楚雁潮	Gcu yan Gcêu	530
 楚雁潮	Gcu yan chao	530
-楚雁潮	chu Gan Gcêu	530
-楚雁潮	chu Gan chao	530
+楚雁潮	chu Gngan Gcêu	530
+楚雁潮	chu Gngan chao	530
 楚雁潮	chu yan Gcêu	530
 楚雁潮	chu yan chao	530
 楚雄	Gcu Gxiung	33
@@ -427563,12 +427572,12 @@ use_preset_vocabulary: false
 沈阳队	shen Gyong Gdui	15
 沈阳队	shen yang Gdui	15
 沈阳队	shen yang dui	15
-沈雁冰	Gsen Gan Gbin	11
-沈雁冰	Gsen Gan bing	11
+沈雁冰	Gsen Gngan Gbin	11
+沈雁冰	Gsen Gngan bing	11
 沈雁冰	Gsen yan Gbin	11
 沈雁冰	Gsen yan bing	11
-沈雁冰	shen Gan Gbin	11
-沈雁冰	shen Gan bing	11
+沈雁冰	shen Gngan Gbin	11
+沈雁冰	shen Gngan bing	11
 沈雁冰	shen yan Gbin	11
 沈雁冰	shen yan bing	11
 沈雯	Gsen Gwun	13
@@ -427856,21 +427865,21 @@ use_preset_vocabulary: false
 沉香	Gcen xiang	326
 沉香	chen Gxiong	326
 沉香	chen xiang	326
-沉鱼落雁	Gcen Gniê Glok Gan	20
+沉鱼落雁	Gcen Gniê Glok Gngan	20
 沉鱼落雁	Gcen Gniê Glok yan	20
-沉鱼落雁	Gcen Gniê luo Gan	20
+沉鱼落雁	Gcen Gniê luo Gngan	20
 沉鱼落雁	Gcen Gniê luo yan	20
-沉鱼落雁	Gcen yu Glok Gan	20
+沉鱼落雁	Gcen yu Glok Gngan	20
 沉鱼落雁	Gcen yu Glok yan	20
-沉鱼落雁	Gcen yu luo Gan	20
+沉鱼落雁	Gcen yu luo Gngan	20
 沉鱼落雁	Gcen yu luo yan	20
-沉鱼落雁	chen Gniê Glok Gan	20
+沉鱼落雁	chen Gniê Glok Gngan	20
 沉鱼落雁	chen Gniê Glok yan	20
-沉鱼落雁	chen Gniê luo Gan	20
+沉鱼落雁	chen Gniê luo Gngan	20
 沉鱼落雁	chen Gniê luo yan	20
-沉鱼落雁	chen yu Glok Gan	20
+沉鱼落雁	chen yu Glok Gngan	20
 沉鱼落雁	chen yu Glok yan	20
-沉鱼落雁	chen yu luo Gan	20
+沉鱼落雁	chen yu luo Gngan	20
 沉鱼落雁	chen yu luo yan	20
 沉默	Gcen Gmêt	2313
 沉默	Gcen mo	2313
@@ -428614,13 +428623,13 @@ use_preset_vocabulary: false
 沙船	Gsa chuan	22
 沙船	sha Gson	22
 沙船	sha chuan	22
-沙落雁	Gsa Glok Gan	22
+沙落雁	Gsa Glok Gngan	22
 沙落雁	Gsa Glok yan	22
-沙落雁	Gsa luo Gan	22
+沙落雁	Gsa luo Gngan	22
 沙落雁	Gsa luo yan	22
-沙落雁	sha Glok Gan	22
+沙落雁	sha Glok Gngan	22
 沙落雁	sha Glok yan	22
-沙落雁	sha luo Gan	22
+沙落雁	sha luo Gngan	22
 沙落雁	sha luo yan	22
 沙蚕	Gsa Gcon	20
 沙蚕	Gsa can	20
@@ -446033,6 +446042,11 @@ use_preset_vocabulary: false
 渠们	Gqiê Gmen	200000
 渠们	qu Gmen	200000
 渠们	qu men	200000
+渠侬	Gjiê Glên	120000
+渠侬	Gjiê nong	120000
+渠侬	Gqiê Glên	120000
+渠侬	qu Glên	120000
+渠侬	qu nong	120000
 渠化	Gjiê Gfa	16
 渠化	Gqiê Gfa	16
 渠化	Gqiê hua	16
@@ -508286,7 +508300,7 @@ use_preset_vocabulary: false
 碰到	Gpung dao	131547
 碰到	peng Gdau	131547
 碰到	peng dao	131547
-碰到了屋样大嗰鬼	Gpung Gdau Gliêu Gwuk Gyong Gto Ggo Ggui	100000
+碰到了屋样大嗰鬼	Gpung Gdau Gliêu Gwuk Gyong Gtai Ggo Ggui	100000
 碰到了屋样大嗰鬼	peng dao le wu yang da ge gui	100000
 碰壁	Gpung Gbiak	90
 碰壁	Gpung Wbit	90
@@ -572683,21 +572697,21 @@ use_preset_vocabulary: false
 脱骨	Gtot gu	135206
 脱骨	tuo Gguet	135206
 脱骨	tuo gu	135206
-脱骨脱大	Gtot Gguet Gtot Gto	100000
+脱骨脱大	Gtot Gguet Gtot Gtai	100000
 脱骨脱大	Gtot Gguet Gtot da	100000
-脱骨脱大	Gtot Gguet tuo Gto	100000
+脱骨脱大	Gtot Gguet tuo Gtai	100000
 脱骨脱大	Gtot Gguet tuo da	100000
-脱骨脱大	Gtot gu Gtot Gto	100000
+脱骨脱大	Gtot gu Gtot Gtai	100000
 脱骨脱大	Gtot gu Gtot da	100000
-脱骨脱大	Gtot gu tuo Gto	100000
+脱骨脱大	Gtot gu tuo Gtai	100000
 脱骨脱大	Gtot gu tuo da	100000
-脱骨脱大	tuo Gguet Gtot Gto	100000
+脱骨脱大	tuo Gguet Gtot Gtai	100000
 脱骨脱大	tuo Gguet Gtot da	100000
-脱骨脱大	tuo Gguet tuo Gto	100000
+脱骨脱大	tuo Gguet tuo Gtai	100000
 脱骨脱大	tuo Gguet tuo da	100000
-脱骨脱大	tuo gu Gtot Gto	100000
+脱骨脱大	tuo gu Gtot Gtai	100000
 脱骨脱大	tuo gu Gtot da	100000
-脱骨脱大	tuo gu tuo Gto	100000
+脱骨脱大	tuo gu tuo Gtai	100000
 脱骨脱大	tuo gu tuo da	100000
 脱髓鞘	Gtot Gsui Gsau	13
 脱髓鞘	Gtot Gsui qiao	13
@@ -673659,7 +673673,8 @@ use_preset_vocabulary: false
 阯	Gzï	4923
 阯	zhi	4923
 阰	Gpi	4271
-阱	Gqin	77316
+阱	Gjiang	77316
+阱	Gjin	77316
 阱	jing	77316
 防	Gfong	170000
 防	fang	170000
@@ -683163,9 +683178,10 @@ use_preset_vocabulary: false
 陷落	Ghan luo	5288
 陷落	xian Glok	5288
 陷落	xian luo	5288
-陷阱	Ghan Gqin	569
+陷阱	Ghan Gjiang	569
+陷阱	Ghan Wjin	569
 陷阱	Ghan jing	569
-陷阱	xian Gqin	569
+陷阱	xian Gjiang	569
 陷阱	xian jing	569
 陷阵	Ghan Gcen	13
 陷阵	Ghan zhen	13
@@ -684898,49 +684914,48 @@ use_preset_vocabulary: false
 雀鹰	Gqiok ying	7
 雀鹰	que Gyin	7
 雀鹰	que ying	7
-雁	Gan	120000
-雁	Gngang	120000
+雁	Gngan	120000
 雁	yan	120000
-雁北	Gan Gbêt	25
-雁北	Gan bei	25
+雁北	Gngan Gbêt	25
+雁北	Gngan bei	25
 雁北	yan Gbêt	25
 雁北	yan bei	25
-雁塔	Gan Gtat	10
-雁塔	Gan ta	10
+雁塔	Gngan Gtat	10
+雁塔	Gngan ta	10
 雁塔	yan Gtat	10
 雁塔	yan ta	10
-雁栖湖	Gan Gqi Gfu	18
-雁栖湖	Gan Gqi Gwu	18
-雁栖湖	Gan Gqi hu	18
+雁栖湖	Gngan Gqi Gfu	18
+雁栖湖	Gngan Gqi Gwu	18
+雁栖湖	Gngan Gqi hu	18
 雁栖湖	yan Gqi Gfu	18
 雁栖湖	yan Gqi hu	18
 雁栖湖	yan qi hu	18
-雁湖	Gan Gfu	256
-雁湖	Gan Gwu	256
-雁湖	Gan hu	256
+雁湖	Gngan Gfu	256
+雁湖	Gngan Gwu	256
+雁湖	Gngan hu	256
 雁湖	yan Gfu	256
 雁湖	yan hu	256
-雁荡	Gan Gtong	14
-雁荡	Gan dang	14
+雁荡	Gngan Gtong	14
+雁荡	Gngan dang	14
 雁荡	yan Gtong	14
 雁荡	yan dang	14
-雁荡山	Gan Gtong Gsan	51
-雁荡山	Gan Gtong shan	51
-雁荡山	Gan dang Gsan	51
-雁荡山	Gan dang shan	51
+雁荡山	Gngan Gtong Gsan	51
+雁荡山	Gngan Gtong shan	51
+雁荡山	Gngan dang Gsan	51
+雁荡山	Gngan dang shan	51
 雁荡山	yan Gtong Gsan	51
 雁荡山	yan Gtong shan	51
 雁荡山	yan dang Gsan	51
 雁荡山	yan dang shan	51
-雁行	Gan Gxin	47
-雁行	Gan Whên	47
-雁行	Gan hang	47
+雁行	Gngan Gxin	47
+雁行	Gngan Whên	47
+雁行	Gngan hang	47
 雁行	yan Gxin	47
 雁行	yan hang	47
-雁门	Gan Gmen	77
+雁门	Gngan Gmen	77
 雁门	yan Gmen	77
 雁门	yan men	77
-雁门关	Gan Gmen Gguan	125
+雁门关	Gngan Gmen Gguan	125
 雁门关	yan Gmen Gguan	125
 雁门关	yan men guan	125
 雂	Gqiên	5106
@@ -713815,9 +713830,9 @@ use_preset_vocabulary: false
 鸿门宴	hong Gmen Gngan	55
 鸿门宴	hong Gmen yan	55
 鸿门宴	hong men yan	55
-鸿雁	Gfung Gan	56
+鸿雁	Gfung Gngan	56
 鸿雁	Gfung yan	56
-鸿雁	hong Gan	56
+鸿雁	hong Gngan	56
 鸿雁	hong yan	56
 鸿鹄	Gfung Gfuk	8
 鸿鹄	Gfung gu	8
@@ -718600,14 +718615,14 @@ use_preset_vocabulary: false
 黏性	Gniên xing	14
 黏性	nian Gxin	14
 黏性	nian xing	14
-黏性大	Gniên Gxin Gto	100000
+黏性大	Gniên Gxin Gtai	100000
 黏性大	Gniên Gxin da	100000
-黏性大	Gniên Wxiang Gto	100000
-黏性大	Gniên xing Gto	100000
+黏性大	Gniên Wxiang Gtai	100000
+黏性大	Gniên xing Gtai	100000
 黏性大	Gniên xing da	100000
-黏性大	nian Gxin Gto	100000
+黏性大	nian Gxin Gtai	100000
 黏性大	nian Gxin da	100000
-黏性大	nian xing Gto	100000
+黏性大	nian xing Gtai	100000
 黏性大	nian xing da	100000
 黏液	Gniên Gyit	104
 黏液	Gniên ye	104
