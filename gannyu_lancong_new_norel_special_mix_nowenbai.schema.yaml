@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_lancong_new_norel_special_mix_nowenbai
   name: lancong
-  version: "1.3.11"
+  version: "1.3.12"
 translator:
   dictionary: gannyu_lancong_new_rel
   prism: gannyu_lancong_new_rel_special_mix_nowenbai
@@ -1215,6 +1215,7 @@ translator:
     - "满满的"
     - "漂亮"
     - "漱口"
+    - "潜水"
     - "火儿"
     - "点儿"
     - "烂泥"
@@ -1576,6 +1577,7 @@ translator:
     - "身子骨儿"
     - "身材"
     - "身材魁梧"
+    - "身躯"
     - "躲猫猫"
     - "躺平"
     - "车儿"
@@ -1986,6 +1988,8 @@ speller:
     - derive/^Gnên$/Fnen/
     - derive/^Gpen$/Fpern/
     - derive/^Gpen$/Fpirn/
+    - derive/^Gpet$/Fpert/
+    - derive/^Gpet$/Fpirt/
     - derive/^Gpiê$/Fpie/
     - derive/^Gpiê$/Fpiee/
     - derive/^Gpiên$/Fpieen/

@@ -3,7 +3,7 @@
 
 ---
 name: gannyu_lancong_new_rel
-version: "1.3.11"
+version: "1.3.12"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -6225,7 +6225,6 @@ use_preset_vocabulary: false
 一两招	yi liang Gzêu	12
 一两招	yi liang zhao	12
 一两日	Gyit Gliong Gnit	19
-一两日	Gyit Gliong Wlet	19
 一两日	Gyit Gliong ri	19
 一两日	Gyit liang Gnit	19
 一两日	Gyit liang ri	19
@@ -9087,7 +9086,6 @@ use_preset_vocabulary: false
 一二年	yi er Gniên	41
 一二年	yi er nian	41
 一二日	Gyit Geo Gnit	66
-一二日	Gyit Geo Wlet	66
 一二日	Gyit Geo ri	66
 一二日	Gyit er Gnit	66
 一二日	Gyit er ri	66
@@ -9911,12 +9909,10 @@ use_preset_vocabulary: false
 一十一年	yi shi yi Gniên	508
 一十一年	yi shi yi nian	508
 一十一日	Gyit Gxit Gyit Gnit	88
-一十一日	Gyit Gxit Gyit Wlet	88
 一十一日	Gyit Gxit Gyit ri	88
 一十一日	Gyit Gxit yi Gnit	88
 一十一日	Gyit Gxit yi ri	88
 一十一日	Gyit Wset Gyit Gnit	88
-一十一日	Gyit Wset Gyit Wlet	88
 一十一日	Gyit shi Gyit Gnit	88
 一十一日	Gyit shi Gyit ri	88
 一十一日	Gyit shi yi Gnit	88
@@ -10283,9 +10279,7 @@ use_preset_vocabulary: false
 一十七年	yi shi qi Gniên	779
 一十七年	yi shi qi nian	779
 一十七日	Gyit Gxit Gqit Gnit	114
-一十七日	Gyit Gxit Gqit Wlet	114
 一十七日	Gyit Wset Gqit Gnit	114
-一十七日	Gyit Wset Gqit Wlet	114
 一十七日	shi qi ri	114
 一十七次	Gyit Gxit Gqit Gcï	8
 一十七次	Gyit Gxit Gqit ci	8
@@ -10448,9 +10442,7 @@ use_preset_vocabulary: false
 一十三拳	yi shi Gsan quan	13
 一十三拳	yi shi san quan	13
 一十三日	Gyit Gxit Gsan Gnit	91
-一十三日	Gyit Gxit Gsan Wlet	91
 一十三日	Gyit Wset Gsan Gnit	91
-一十三日	Gyit Wset Gsan Wlet	91
 一十三日	shi san ri	91
 一十三条	Gyit Gxit Gsan Gtiêu	10
 一十三条	Gyit Gxit Gsan tiao	10
@@ -10601,9 +10593,7 @@ use_preset_vocabulary: false
 一十九年	yi shi Gjiu nian	566
 一十九年	yi shi jiu nian	566
 一十九日	Gyit Gxit Gjiu Gnit	116
-一十九日	Gyit Gxit Gjiu Wlet	116
 一十九日	Gyit Wset Gjiu Gnit	116
-一十九日	Gyit Wset Gjiu Wlet	116
 一十九日	shi jiu ri	116
 一十九路	Gyit Gxit Gjiu Glu	33
 一十九路	Gyit Wset Gjiu Glu	33
@@ -10936,9 +10926,7 @@ use_preset_vocabulary: false
 一十二支	yi shi er Gzï	7
 一十二支	yi shi er zhi	7
 一十二日	Gyit Gxit Geo Gnit	85
-一十二日	Gyit Gxit Geo Wlet	85
 一十二日	Gyit Wset Geo Gnit	85
-一十二日	Gyit Wset Geo Wlet	85
 一十二日	shi er ri	85
 一十二时	Gyit Gxit Geo Gsï	15
 一十二时	Gyit Gxit Geo Gxi	15
@@ -11447,9 +11435,7 @@ use_preset_vocabulary: false
 一十五年	yi shi wu Gniên	1817
 一十五年	yi shi wu nian	1817
 一十五日	Gyit Gxit Gng Gnit	254
-一十五日	Gyit Gxit Gng Wlet	254
 一十五日	Gyit Wset Gng Gnit	254
-一十五日	Gyit Wset Gng Wlet	254
 一十五日	shi wu ri	254
 一十五次	Gyit Gxit Gng Gcï	12
 一十五次	Gyit Gxit Gng ci	12
@@ -11689,10 +11675,8 @@ use_preset_vocabulary: false
 一十余招	yi shi Gyu zhao	113
 一十余招	yi shi yu zhao	113
 一十余日	Gyit Gxit Gyu Gnit	15
-一十余日	Gyit Gxit Gyu Wlet	15
 一十余日	Gyit Gxit Gyu ri	15
 一十余日	Gyit Wset Gyu Gnit	15
-一十余日	Gyit Wset Gyu Wlet	15
 一十余日	Gyit shi Gyu Gnit	15
 一十余日	Gyit shi Gyu ri	15
 一十余日	yi Gxit Gyu Gnit	15
@@ -12036,9 +12020,7 @@ use_preset_vocabulary: false
 一十八年	yi shi ba Gniên	1859
 一十八年	yi shi ba nian	1859
 一十八日	Gyit Gxit Gbat Gnit	271
-一十八日	Gyit Gxit Gbat Wlet	271
 一十八日	Gyit Wset Gbat Gnit	271
-一十八日	Gyit Wset Gbat Wlet	271
 一十八日	shi ba ri	271
 一十八棵	Gyit Gxit Gbat Gkuo	8
 一十八棵	Gyit Gxit Gbat ke	8
@@ -12323,9 +12305,7 @@ use_preset_vocabulary: false
 一十六年	yi shi liu Gniên	522
 一十六年	yi shi liu nian	522
 一十六日	Gyit Gxit Gliuk Gnit	93
-一十六日	Gyit Gxit Gliuk Wlet	93
 一十六日	Gyit Wset Gliuk Gnit	93
-一十六日	Gyit Wset Gliuk Wlet	93
 一十六日	shi liu ri	93
 一十六条	Gyit Gxit Gliuk Gtiêu	24
 一十六条	Gyit Gxit Gliuk tiao	24
@@ -12682,10 +12662,8 @@ use_preset_vocabulary: false
 一十几斤	yi shi Gji Gjin	15
 一十几斤	yi shi ji jin	15
 一十几日	Gyit Gxit Gji Gnit	109
-一十几日	Gyit Gxit Gji Wlet	109
 一十几日	Gyit Gxit Gji ri	109
 一十几日	Gyit Wset Gji Gnit	109
-一十几日	Gyit Wset Gji Wlet	109
 一十几日	Gyit shi Gji Gnit	109
 一十几日	Gyit shi Gji ri	109
 一十几日	shi ji ri	7
@@ -13058,12 +13036,10 @@ use_preset_vocabulary: false
 一十四所	yi shi si Gso	258
 一十四所	yi shi si suo	258
 一十四日	Gyit Gxit Gsï Gnit	90
-一十四日	Gyit Gxit Gsï Wlet	90
 一十四日	Gyit Gxit Gsï ri	90
 一十四日	Gyit Gxit si Gnit	90
 一十四日	Gyit Gxit si ri	90
 一十四日	Gyit Wset Gsï Gnit	90
-一十四日	Gyit Wset Gsï Wlet	90
 一十四日	Gyit shi Gsï Gnit	90
 一十四日	Gyit shi Gsï ri	90
 一十四日	Gyit shi si Gnit	90
@@ -13381,12 +13357,10 @@ use_preset_vocabulary: false
 一十多年	yi shi duo Gniên	465
 一十多年	yi shi duo nian	465
 一十多日	Gyit Gxit Gdo Gnit	84
-一十多日	Gyit Gxit Gdo Wlet	84
 一十多日	Gyit Gxit Gdo ri	84
 一十多日	Gyit Gxit duo Gnit	84
 一十多日	Gyit Gxit duo ri	84
 一十多日	Gyit Wset Gdo Gnit	84
-一十多日	Gyit Wset Gdo Wlet	84
 一十多日	Gyit shi Gdo Gnit	84
 一十多日	Gyit shi Gdo ri	84
 一十多日	Gyit shi duo Gnit	84
@@ -16328,12 +16302,11 @@ use_preset_vocabulary: false
 一无是处	yi Gwu shi chu	37
 一无是处	yi wu shi chu	37
 一日	Gyit Gnit	132277
-一日	Gyit Wlet	132277
 一日	Gyit ri	132277
 一日	yi Gnit	132277
 一日	yi ri	132277
 一日三餐	Gyit Glet Gsan Gcan	59
-一日三餐	Gyit Wnit Gsan Gcan	59
+一日三餐	Gyit Wniak Gsan Gcan	59
 一日三餐	Gyit ri Gsan Gcan	59
 一日三餐	yi Glet Gsan Gcan	59
 一日三餐	yi ri Gsan Gcan	59
@@ -16342,7 +16315,7 @@ use_preset_vocabulary: false
 一日不见	Gyit Glet Gbuk jian	8
 一日不见	Gyit Glet bu Gjiên	8
 一日不见	Gyit Glet bu jian	8
-一日不见	Gyit Wnit Gbuk Gjiên	8
+一日不见	Gyit Wniak Gbuk Gjiên	8
 一日不见	Gyit ri Gbuk Gjiên	8
 一日不见	Gyit ri Gbuk jian	8
 一日不见	Gyit ri bu Gjiên	8
@@ -16359,7 +16332,7 @@ use_preset_vocabulary: false
 一日之功	Gyit Glet Gzï gong	11
 一日之功	Gyit Glet zhi Ggung	11
 一日之功	Gyit Glet zhi gong	11
-一日之功	Gyit Wnit Gzï Ggung	11
+一日之功	Gyit Wniak Gzï Ggung	11
 一日之功	Gyit ri Gzï Ggung	11
 一日之功	Gyit ri Gzï gong	11
 一日之功	Gyit ri zhi Ggung	11
@@ -16376,7 +16349,6 @@ use_preset_vocabulary: false
 一日到夜	Gyit Gnit Gdau ye	200000
 一日到夜	Gyit Gnit dao Gya	200000
 一日到夜	Gyit Gnit dao ye	200000
-一日到夜	Gyit Wlet Gdau Gya	200000
 一日到夜	Gyit ri Gdau Gya	200000
 一日到夜	Gyit ri Gdau ye	200000
 一日到夜	Gyit ri dao Gya	200000
@@ -16391,7 +16363,7 @@ use_preset_vocabulary: false
 一日到夜	yi ri dao ye	200000
 一日千里	Gyit Glet Gqiên Gli	26
 一日千里	Gyit Glet qian Gli	26
-一日千里	Gyit Wnit Gqiên Gli	26
+一日千里	Gyit Wniak Gqiên Gli	26
 一日千里	Gyit ri Gqiên Gli	26
 一日千里	Gyit ri qian Gli	26
 一日千里	yi Glet Gqiên Gli	26
@@ -16400,10 +16372,7 @@ use_preset_vocabulary: false
 一日千里	yi ri qian Gli	26
 一日千里	yi ri qian li	26
 一日日	Gyit Gnit Gnit	8
-一日日	Gyit Gnit Wlet	8
 一日日	Gyit Gnit ri	8
-一日日	Gyit Wlet Gnit	8
-一日日	Gyit Wlet Wlet	8
 一日日	Gyit ri Gnit	8
 一日日	Gyit ri ri	8
 一日日	yi Gnit Gnit	8
@@ -16412,7 +16381,7 @@ use_preset_vocabulary: false
 一日日	yi ri ri	8
 一日游	Gyit Glet Gyiu	109
 一日游	Gyit Glet you	109
-一日游	Gyit Wnit Gyiu	109
+一日游	Gyit Wniak Gyiu	109
 一日游	Gyit ri Gyiu	109
 一日游	Gyit ri you	109
 一日游	yi Glet Gyiu	109
@@ -18758,10 +18727,8 @@ use_preset_vocabulary: false
 一百斤	yi bai Gjin	36
 一百斤	yi bai jin	36
 一百日	Gyit Gbak Gnit	9
-一百日	Gyit Gbak Wlet	9
 一百日	Gyit Gbak ri	9
 一百日	Gyit Wbêt Gnit	9
-一百日	Gyit Wbêt Wlet	9
 一百日	Gyit bai Gnit	9
 一百日	Gyit bai ri	9
 一百日	yi Gbak Gnit	9
@@ -21516,11 +21483,11 @@ use_preset_vocabulary: false
 丁文江	ding wen jiang	25
 丁日昌	Gdiang Glet Gcong	9
 丁日昌	Gdiang Glet chang	9
-丁日昌	Gdiang Wnit Gcong	9
+丁日昌	Gdiang Wniak Gcong	9
 丁日昌	Gdiang ri Gcong	9
 丁日昌	Gdiang ri chang	9
 丁日昌	Wdin Glet Gcong	9
-丁日昌	Wdin Wnit Gcong	9
+丁日昌	Wdin Wniak Gcong	9
 丁日昌	ding Glet Gcong	9
 丁日昌	ding Glet chang	9
 丁日昌	ding ri Gcong	9
@@ -21854,10 +21821,8 @@ use_preset_vocabulary: false
 七七四十九响	qi qi si shi Gjiu xiang	128
 七七四十九响	qi qi si shi jiu xiang	128
 七七四十九日	Gqit Gqit Gsï Gxit Gjiu Gnit	8
-七七四十九日	Gqit Gqit Gsï Gxit Gjiu Wlet	8
 七七四十九日	Gqit Gqit Gsï Gxit Gjiu ri	8
 七七四十九日	Gqit Gqit Gsï Wset Gjiu Gnit	8
-七七四十九日	Gqit Gqit Gsï Wset Gjiu Wlet	8
 七七四十九日	Gqit Gqit Gsï shi Gjiu Gnit	8
 七七四十九日	Gqit Gqit Gsï shi Gjiu ri	8
 七七四十九日	Gqit Gqit si Gxit Gjiu Gnit	8
@@ -22412,7 +22377,6 @@ use_preset_vocabulary: false
 七八斤	qi ba Gjin	8
 七八斤	qi ba jin	8
 七八日	Gqit Gbat Gnit	23
-七八日	Gqit Gbat Wlet	23
 七八日	Gqit Gbat ri	23
 七八日	Gqit ba Gnit	23
 七八日	Gqit ba ri	23
@@ -23169,7 +23133,6 @@ use_preset_vocabulary: false
 七断八续	qi duan ba Gxyuk	8
 七断八续	qi duan ba xu	8
 七日	Gqit Gnit	268
-七日	Gqit Wlet	268
 七日	Gqit ri	268
 七日	qi Gnit	268
 七日	qi ri	268
@@ -23710,11 +23673,11 @@ use_preset_vocabulary: false
 万亿吨	wan yi dun	15
 万亿日元	Gwan Gyi Glet Gyuên	40
 万亿日元	Gwan Gyi Glet yuan	40
-万亿日元	Gwan Gyi Wnit Gyuên	40
+万亿日元	Gwan Gyi Wniak Gyuên	40
 万亿日元	Gwan Gyi ri Gyuên	40
 万亿日元	Gwan Gyi ri yuan	40
 万亿日元	Wman Gyi Glet Gyuên	40
-万亿日元	Wman Gyi Wnit Gyuên	40
+万亿日元	Wman Gyi Wniak Gyuên	40
 万亿日元	wan yi ri yuan	40
 万亿次	Gwan Gyi Gcï	7
 万亿次	Gwan Gyi ci	7
@@ -24063,12 +24026,10 @@ use_preset_vocabulary: false
 万名	Wman Wmin	409
 万名	wan ming	409
 万后日	Gwan Ghêu Gnit	100000
-万后日	Gwan Ghêu Wlet	100000
 万后日	Gwan Ghêu ri	100000
 万后日	Gwan hou Gnit	100000
 万后日	Gwan hou ri	100000
 万后日	Wman Ghêu Gnit	100000
-万后日	Wman Ghêu Wlet	100000
 万后日	wan hou ri	100000
 万向	Gwan Gxiong	561
 万向	Gwan xiang	561
@@ -24712,11 +24673,11 @@ use_preset_vocabulary: false
 万无一失	wan wu yi shi	199
 万日元	Gwan Glet Gyuên	31
 万日元	Gwan Glet yuan	31
-万日元	Gwan Wnit Gyuên	31
+万日元	Gwan Wniak Gyuên	31
 万日元	Gwan ri Gyuên	31
 万日元	Gwan ri yuan	31
 万日元	Wman Glet Gyuên	31
-万日元	Wman Wnit Gyuên	31
+万日元	Wman Wniak Gyuên	31
 万日元	wan ri yuan	31
 万明坚	Gwan Gmin Gjiên	16
 万明坚	Gwan Gmin jian	16
@@ -25549,7 +25510,7 @@ use_preset_vocabulary: false
 三五成群	Gsan wu cheng qun	189
 三五成群	san wu cheng qun	189
 三五日	Gsan Gng Glet	30
-三五日	Gsan Gng Wnit	30
+三五日	Gsan Gng Wniak	30
 三五日	Gsan Gng ri	30
 三五日	Gsan wu Glet	30
 三五日	Gsan wu ri	30
@@ -25848,12 +25809,10 @@ use_preset_vocabulary: false
 三十一年	Gsan shi yi nian	152
 三十一年	san shi yi nian	152
 三十一日	Gsan Gxit Gyit Gnit	18
-三十一日	Gsan Gxit Gyit Wlet	18
 三十一日	Gsan Gxit Gyit ri	18
 三十一日	Gsan Gxit yi Gnit	18
 三十一日	Gsan Gxit yi ri	18
 三十一日	Gsan Wset Gyit Gnit	18
-三十一日	Gsan Wset Gyit Wlet	18
 三十一日	Gsan shi Gyit Gnit	18
 三十一日	Gsan shi Gyit ri	18
 三十一日	Gsan shi yi Gnit	18
@@ -25928,10 +25887,8 @@ use_preset_vocabulary: false
 三十三年	Gsan shi Gsan nian	129
 三十三年	san shi san nian	129
 三十三日	Gsan Gxit Gsan Gnit	10
-三十三日	Gsan Gxit Gsan Wlet	10
 三十三日	Gsan Gxit Gsan ri	10
 三十三日	Gsan Wset Gsan Gnit	10
-三十三日	Gsan Wset Gsan Wlet	10
 三十三日	Gsan shi Gsan Gnit	10
 三十三日	Gsan shi Gsan ri	10
 三十三日	san shi san ri	10
@@ -26248,12 +26205,10 @@ use_preset_vocabulary: false
 三十六招	Gsan shi liu zhao	7
 三十六招	san shi liu zhao	7
 三十六日	Gsan Gxit Gliuk Gnit	14
-三十六日	Gsan Gxit Gliuk Wlet	14
 三十六日	Gsan Gxit Gliuk ri	14
 三十六日	Gsan Gxit liu Gnit	14
 三十六日	Gsan Gxit liu ri	14
 三十六日	Gsan Wset Gliuk Gnit	14
-三十六日	Gsan Wset Gliuk Wlet	14
 三十六日	Gsan shi Gliuk Gnit	14
 三十六日	Gsan shi Gliuk ri	14
 三十六日	Gsan shi liu Gnit	14
@@ -26490,10 +26445,8 @@ use_preset_vocabulary: false
 三十斤	Gsan shi Gjin	29
 三十斤	san shi jin	29
 三十日	Gsan Gxit Gnit	13
-三十日	Gsan Gxit Wlet	13
 三十日	Gsan Gxit ri	13
 三十日	Gsan Wset Gnit	13
-三十日	Gsan Wset Wlet	13
 三十日	Gsan shi Gnit	13
 三十日	Gsan shi ri	13
 三十日	san shi ri	13
@@ -26927,7 +26880,6 @@ use_preset_vocabulary: false
 三四招	Gsan si zhao	11
 三四招	san si zhao	11
 三四日	Gsan Gsï Gnit	11
-三四日	Gsan Gsï Wlet	11
 三四日	Gsan Gsï ri	11
 三四日	Gsan si Gnit	11
 三四日	Gsan si ri	11
@@ -27509,7 +27461,6 @@ use_preset_vocabulary: false
 三方	san fang	194
 三无	Gsan Gwu	31
 三日	Gsan Gnit	735
-三日	Gsan Wlet	735
 三日	Gsan ri	735
 三日	san ri	735
 三明	Gsan Gmin	42
@@ -28154,12 +28105,10 @@ use_preset_vocabulary: false
 三百六十五天	Gsan bai liu shi wu tian	11
 三百六十五天	san bai liu shi wu tian	11
 三百六十五日	Gsan Gbak Gliuk Gxit Gng Gnit	11
-三百六十五日	Gsan Gbak Gliuk Gxit Gng Wlet	11
 三百六十五日	Gsan Gbak Gliuk Gxit Gng ri	11
 三百六十五日	Gsan Gbak Gliuk Gxit wu Gnit	11
 三百六十五日	Gsan Gbak Gliuk Gxit wu ri	11
 三百六十五日	Gsan Gbak Gliuk Wset Gng Gnit	11
-三百六十五日	Gsan Gbak Gliuk Wset Gng Wlet	11
 三百六十五日	Gsan Gbak Gliuk shi Gng Gnit	11
 三百六十五日	Gsan Gbak Gliuk shi Gng ri	11
 三百六十五日	Gsan Gbak Gliuk shi wu Gnit	11
@@ -28173,9 +28122,7 @@ use_preset_vocabulary: false
 三百六十五日	Gsan Gbak liu shi wu Gnit	11
 三百六十五日	Gsan Gbak liu shi wu ri	11
 三百六十五日	Gsan Wbêt Gliuk Gxit Gng Gnit	11
-三百六十五日	Gsan Wbêt Gliuk Gxit Gng Wlet	11
 三百六十五日	Gsan Wbêt Gliuk Wset Gng Gnit	11
-三百六十五日	Gsan Wbêt Gliuk Wset Gng Wlet	11
 三百六十五日	Gsan bai Gliuk Gxit Gng Gnit	11
 三百六十五日	Gsan bai Gliuk Gxit Gng ri	11
 三百六十五日	Gsan bai Gliuk Gxit wu Gnit	11
@@ -28214,10 +28161,8 @@ use_preset_vocabulary: false
 三百六十天	Gsan bai liu shi tian	5013
 三百六十天	san bai liu shi tian	5013
 三百六十日	Gsan Gbak Gliuk Gxit Gnit	13
-三百六十日	Gsan Gbak Gliuk Gxit Wlet	13
 三百六十日	Gsan Gbak Gliuk Gxit ri	13
 三百六十日	Gsan Gbak Gliuk Wset Gnit	13
-三百六十日	Gsan Gbak Gliuk Wset Wlet	13
 三百六十日	Gsan Gbak Gliuk shi Gnit	13
 三百六十日	Gsan Gbak Gliuk shi ri	13
 三百六十日	Gsan Gbak liu Gxit Gnit	13
@@ -28225,9 +28170,7 @@ use_preset_vocabulary: false
 三百六十日	Gsan Gbak liu shi Gnit	13
 三百六十日	Gsan Gbak liu shi ri	13
 三百六十日	Gsan Wbêt Gliuk Gxit Gnit	13
-三百六十日	Gsan Wbêt Gliuk Gxit Wlet	13
 三百六十日	Gsan Wbêt Gliuk Wset Gnit	13
-三百六十日	Gsan Wbêt Gliuk Wset Wlet	13
 三百六十日	Gsan bai Gliuk Gxit Gnit	13
 三百六十日	Gsan bai Gliuk Gxit ri	13
 三百六十日	Gsan bai Gliuk shi Gnit	13
@@ -28701,6 +28644,7 @@ use_preset_vocabulary: false
 三角网	Gsan jiao wang	15
 三角网	san jiao wang	15
 三角翼	Gsan Ggok Gyêt	24
+三角翼	Gsan Ggok Wyit	24
 三角翼	Gsan Ggok yi	24
 三角翼	Gsan jiao Gyêt	24
 三角翼	Gsan jiao yi	24
@@ -29597,9 +29541,9 @@ use_preset_vocabulary: false
 上周四	shang zhou Gsï	24
 上周四	shang zhou si	24
 上周日	Gsong Gjiu Glet	28
-上周日	Gsong Gjiu Wnit	28
+上周日	Gsong Gjiu Wniak	28
 上周日	Gsong Gzeu Glet	28
-上周日	Gsong Gzeu Wnit	28
+上周日	Gsong Gzeu Wniak	28
 上周日	Gsong Gzeu ri	28
 上周日	Gsong zhou Glet	28
 上周日	Gsong zhou ri	28
@@ -29958,7 +29902,7 @@ use_preset_vocabulary: false
 上市	shang Gsï	3199
 上市	shang shi	3199
 上市日	Gsong Gsï Glet	33
-上市日	Gsong Gsï Wnit	33
+上市日	Gsong Gsï Wniak	33
 上市日	Gsong Gsï ri	33
 上市日	Gsong shi Glet	33
 上市日	Gsong shi ri	33
@@ -34227,7 +34171,7 @@ use_preset_vocabulary: false
 不可动摇	bu ke dong yao	35
 不可同日而语	Gbuk Gko Gtung Glet Geo Gyu	83
 不可同日而语	Gbuk Gko Gtung Glet er Gyu	83
-不可同日而语	Gbuk Gko Gtung Wnit Geo Gyu	83
+不可同日而语	Gbuk Gko Gtung Wniak Geo Gyu	83
 不可同日而语	Gbuk Gko Gtung ri Geo Gyu	83
 不可同日而语	Gbuk Gko Gtung ri er Gyu	83
 不可同日而语	Gbuk Gko tong Glet Geo Gyu	83
@@ -34482,7 +34426,7 @@ use_preset_vocabulary: false
 不可等闲视之	bu ke deng xian shi Gzï	8
 不可等闲视之	bu ke deng xian shi zhi	8
 不可终日	Gbuk Gko Gzung Glet	7
-不可终日	Gbuk Gko Gzung Wnit	7
+不可终日	Gbuk Gko Gzung Wniak	7
 不可终日	Gbuk Gko Gzung ri	7
 不可终日	Gbuk Gko zhong Glet	7
 不可终日	Gbuk Gko zhong ri	7
@@ -37822,6 +37766,7 @@ use_preset_vocabulary: false
 不翼而飞	Gbuk Gyêt Geo fei	31
 不翼而飞	Gbuk Gyêt er Gfui	31
 不翼而飞	Gbuk Gyêt er fei	31
+不翼而飞	Gbuk Wyit Geo Gfui	31
 不翼而飞	Gbuk yi Geo Gfui	31
 不翼而飞	Gbuk yi Geo fei	31
 不翼而飞	Gbuk yi er Gfui	31
@@ -39081,7 +39026,7 @@ use_preset_vocabulary: false
 与日俱增	Gyu Glet Gjyu zeng	90
 与日俱增	Gyu Glet ju Gzên	90
 与日俱增	Gyu Glet ju zeng	90
-与日俱增	Gyu Wnit Gjyu Gzên	90
+与日俱增	Gyu Wniak Gjyu Gzên	90
 与日俱增	Gyu ri Gjyu Gzên	90
 与日俱增	Gyu ri Gjyu zeng	90
 与日俱增	Gyu ri ju Gzên	90
@@ -40912,8 +40857,8 @@ use_preset_vocabulary: false
 世风日下	Gsï Gfung Glet Gha	8
 世风日下	Gsï Gfung Glet Wga	8
 世风日下	Gsï Gfung Glet xia	8
-世风日下	Gsï Gfung Wnit Gha	8
-世风日下	Gsï Gfung Wnit Wga	8
+世风日下	Gsï Gfung Wniak Gha	8
+世风日下	Gsï Gfung Wniak Wga	8
 世风日下	Gsï Gfung ri Gha	8
 世风日下	Gsï Gfung ri xia	8
 世风日下	Gsï feng Glet Gha	8
@@ -40922,8 +40867,8 @@ use_preset_vocabulary: false
 世风日下	Gsï feng ri xia	8
 世风日下	Gxi Gfung Glet Gha	8
 世风日下	Gxi Gfung Glet Wga	8
-世风日下	Gxi Gfung Wnit Gha	8
-世风日下	Gxi Gfung Wnit Wga	8
+世风日下	Gxi Gfung Wniak Gha	8
+世风日下	Gxi Gfung Wniak Wga	8
 世风日下	shi Gfung Glet Gha	8
 世风日下	shi Gfung Glet xia	8
 世风日下	shi Gfung ri Gha	8
@@ -44040,7 +43985,7 @@ use_preset_vocabulary: false
 两三招	liang Gsan zhao	10
 两三招	liang san zhao	10
 两三日	Gliong Gsan Glet	22
-两三日	Gliong Gsan Wnit	22
+两三日	Gliong Gsan Wniak	22
 两三日	Gliong Gsan ri	22
 两三日	liang Gsan Glet	22
 两三日	liang Gsan ri	22
@@ -44923,13 +44868,12 @@ use_preset_vocabulary: false
 两旁	liang Gpong	969
 两旁	liang pang	969
 两日	Gliong Gnit	379
-两日	Gliong Wlet	379
 两日	Gliong ri	379
 两日	liang Gnit	379
 两日	liang ri	379
 两日游	Gliong Glet Gyiu	7
 两日游	Gliong Glet you	7
-两日游	Gliong Wnit Gyiu	7
+两日游	Gliong Wniak Gyiu	7
 两日游	Gliong ri Gyiu	7
 两日游	Gliong ri you	7
 两日游	liang Glet Gyiu	7
@@ -45437,6 +45381,7 @@ use_preset_vocabulary: false
 两组	liang Gzu	337
 两组	liang zu	337
 两翼	Gliong Gyêt	472
+两翼	Gliong Wyit	472
 两翼	Gliong yi	472
 两翼	liang Gyêt	472
 两翼	liang yi	472
@@ -51070,7 +51015,7 @@ use_preset_vocabulary: false
 中国旅行社总社	zhong guo lv xing she zong she	12
 中国日报	Gzung Gguêt Glet Gbau	177
 中国日报	Gzung Gguêt Glet bao	177
-中国日报	Gzung Gguêt Wnit Gbau	177
+中国日报	Gzung Gguêt Wniak Gbau	177
 中国日报	Gzung Gguêt ri Gbau	177
 中国日报	Gzung Gguêt ri bao	177
 中国日报	Gzung guo Glet Gbau	177
@@ -54496,7 +54441,7 @@ use_preset_vocabulary: false
 中旗	zhong Gqi	15
 中旗	zhong qi	15
 中日	Gzung Glet	1005
-中日	Gzung Wnit	1005
+中日	Gzung Wniak	1005
 中日	Gzung ri	1005
 中日	zhong Glet	1005
 中日	zhong ri	1005
@@ -54508,7 +54453,7 @@ use_preset_vocabulary: false
 中日友好医院	Gzung Glet you Ghau Gyi yuan	24
 中日友好医院	Gzung Glet you hao Gyi Gyuon	24
 中日友好医院	Gzung Glet you hao Gyi yuan	24
-中日友好医院	Gzung Wnit Gyiu Ghau Gyi Gyuon	24
+中日友好医院	Gzung Wniak Gyiu Ghau Gyi Gyuon	24
 中日友好医院	Gzung ri Gyiu Ghau Gyi Gyuon	24
 中日友好医院	Gzung ri Gyiu Ghau Gyi yuan	24
 中日友好医院	Gzung ri Gyiu hao Gyi Gyuon	24
@@ -58547,7 +58492,7 @@ use_preset_vocabulary: false
 丽人	Gli ren	148
 丽人	li ren	148
 丽日	Gli Glet	14
-丽日	Gli Wnit	14
+丽日	Gli Wniak	14
 丽日	Gli ri	14
 丽日	li ri	14
 丽水	Gli Gsui	54
@@ -59911,7 +59856,7 @@ use_preset_vocabulary: false
 乌方	Gwu fang	7
 乌方	wu fang	7
 乌日图	Gwu Glet Gtu	256
-乌日图	Gwu Wnit Gtu	256
+乌日图	Gwu Wniak Gtu	256
 乌日图	Gwu ri Gtu	256
 乌日图	wu ri tu	256
 乌旺阿	Gwu Gwong Gnga	10
@@ -62067,7 +62012,6 @@ use_preset_vocabulary: false
 九族	Gjiu zu	35
 九族	jiu zu	35
 九日	Gjiu Gnit	132
-九日	Gjiu Wlet	132
 九日	Gjiu ri	132
 九日	jiu ri	132
 九旬	Gjiu Gxyun	9
@@ -65024,7 +64968,6 @@ use_preset_vocabulary: false
 二三成	er Gsan cheng	11
 二三成	er san cheng	11
 二三日	Geo Gsan Gnit	9
-二三日	Geo Gsan Wlet	9
 二三日	Geo Gsan ri	9
 二三日	er Gsan Gnit	9
 二三日	er Gsan ri	9
@@ -65562,12 +65505,10 @@ use_preset_vocabulary: false
 二十一年	er shi yi Gniên	248
 二十一年	er shi yi nian	248
 二十一日	Geo Gxit Gyit Gnit	7
-二十一日	Geo Gxit Gyit Wlet	7
 二十一日	Geo Gxit Gyit ri	7
 二十一日	Geo Gxit yi Gnit	7
 二十一日	Geo Gxit yi ri	7
 二十一日	Geo Wset Gyit Gnit	7
-二十一日	Geo Wset Gyit Wlet	7
 二十一日	Geo shi Gyit Gnit	7
 二十一日	Geo shi Gyit ri	7
 二十一日	Geo shi yi Gnit	7
@@ -65703,12 +65644,10 @@ use_preset_vocabulary: false
 二十七年	er shi qi Gniên	580
 二十七年	er shi qi nian	580
 二十七日	Geo Gxit Gqit Gnit	334
-二十七日	Geo Gxit Gqit Wlet	334
 二十七日	Geo Gxit Gqit ri	334
 二十七日	Geo Gxit qi Gnit	334
 二十七日	Geo Gxit qi ri	334
 二十七日	Geo Wset Gqit Gnit	334
-二十七日	Geo Wset Gqit Wlet	334
 二十七日	Geo shi Gqit Gnit	334
 二十七日	Geo shi Gqit ri	334
 二十七日	Geo shi qi Gnit	334
@@ -65839,10 +65778,8 @@ use_preset_vocabulary: false
 二十三年	er shi Gsan nian	242
 二十三年	er shi san nian	242
 二十三日	Geo Gxit Gsan Gnit	85
-二十三日	Geo Gxit Gsan Wlet	85
 二十三日	Geo Gxit Gsan ri	85
 二十三日	Geo Wset Gsan Gnit	85
-二十三日	Geo Wset Gsan Wlet	85
 二十三日	Geo shi Gsan Gnit	85
 二十三日	Geo shi Gsan ri	85
 二十三日	er Gxit Gsan Gnit	85
@@ -65933,10 +65870,8 @@ use_preset_vocabulary: false
 二十九年	er shi Gjiu nian	178
 二十九年	er shi jiu nian	178
 二十九日	Geo Gxit Gjiu Gnit	69
-二十九日	Geo Gxit Gjiu Wlet	69
 二十九日	Geo Gxit Gjiu ri	69
 二十九日	Geo Wset Gjiu Gnit	69
-二十九日	Geo Wset Gjiu Wlet	69
 二十九日	Geo shi Gjiu Gnit	69
 二十九日	Geo shi Gjiu ri	69
 二十九日	er Gxit Gjiu Gnit	69
@@ -66054,12 +65989,10 @@ use_preset_vocabulary: false
 二十二年	er shi er Gniên	291
 二十二年	er shi er nian	291
 二十二日	Geo Gxit Geo Gnit	73
-二十二日	Geo Gxit Geo Wlet	73
 二十二日	Geo Gxit Geo ri	73
 二十二日	Geo Gxit er Gnit	73
 二十二日	Geo Gxit er ri	73
 二十二日	Geo Wset Geo Gnit	73
-二十二日	Geo Wset Geo Wlet	73
 二十二日	Geo shi Geo Gnit	73
 二十二日	Geo shi Geo ri	73
 二十二日	Geo shi er Gnit	73
@@ -66190,12 +66123,10 @@ use_preset_vocabulary: false
 二十五年	er shi wu Gniên	249
 二十五年	er shi wu nian	249
 二十五日	Geo Gxit Gng Gnit	12
-二十五日	Geo Gxit Gng Wlet	12
 二十五日	Geo Gxit Gng ri	12
 二十五日	Geo Gxit wu Gnit	12
 二十五日	Geo Gxit wu ri	12
 二十五日	Geo Wset Gng Gnit	12
-二十五日	Geo Wset Gng Wlet	12
 二十五日	Geo shi Gng Gnit	12
 二十五日	Geo shi Gng ri	12
 二十五日	Geo shi wu Gnit	12
@@ -66325,10 +66256,10 @@ use_preset_vocabulary: false
 二十余招	er shi Gyu zhao	41
 二十余招	er shi yu zhao	41
 二十余日	Geo Gxit Gyu Glet	23
-二十余日	Geo Gxit Gyu Wnit	23
+二十余日	Geo Gxit Gyu Wniak	23
 二十余日	Geo Gxit Gyu ri	23
 二十余日	Geo Wset Gyu Glet	23
-二十余日	Geo Wset Gyu Wnit	23
+二十余日	Geo Wset Gyu Wniak	23
 二十余日	Geo shi Gyu Glet	23
 二十余日	Geo shi Gyu ri	23
 二十余日	er Gxit Gyu Glet	23
@@ -66478,12 +66409,10 @@ use_preset_vocabulary: false
 二十八年	er shi ba Gniên	208
 二十八年	er shi ba nian	208
 二十八日	Geo Gxit Gbat Gnit	5095
-二十八日	Geo Gxit Gbat Wlet	5095
 二十八日	Geo Gxit Gbat ri	5095
 二十八日	Geo Gxit ba Gnit	5095
 二十八日	Geo Gxit ba ri	5095
 二十八日	Geo Wset Gbat Gnit	5095
-二十八日	Geo Wset Gbat Wlet	5095
 二十八日	Geo shi Gbat Gnit	5095
 二十八日	Geo shi Gbat ri	5095
 二十八日	Geo shi ba Gnit	5095
@@ -66595,12 +66524,10 @@ use_preset_vocabulary: false
 二十六年	er shi liu Gniên	362
 二十六年	er shi liu nian	362
 二十六日	Geo Gxit Gliuk Gnit	77
-二十六日	Geo Gxit Gliuk Wlet	77
 二十六日	Geo Gxit Gliuk ri	77
 二十六日	Geo Gxit liu Gnit	77
 二十六日	Geo Gxit liu ri	77
 二十六日	Geo Wset Gliuk Gnit	77
-二十六日	Geo Wset Gliuk Wlet	77
 二十六日	Geo shi Gliuk Gnit	77
 二十六日	Geo shi Gliuk ri	77
 二十六日	Geo shi liu Gnit	77
@@ -66678,10 +66605,8 @@ use_preset_vocabulary: false
 二十几年	er shi Gji nian	34
 二十几年	er shi ji nian	34
 二十几日	Geo Gxit Gji Gnit	7
-二十几日	Geo Gxit Gji Wlet	7
 二十几日	Geo Gxit Gji ri	7
 二十几日	Geo Wset Gji Gnit	7
-二十几日	Geo Wset Gji Wlet	7
 二十几日	Geo shi Gji Gnit	7
 二十几日	Geo shi Gji ri	7
 二十几日	er Gxit Gji Gnit	7
@@ -66950,12 +66875,10 @@ use_preset_vocabulary: false
 二十四把	er shi si Gba	7
 二十四把	er shi si ba	7
 二十四日	Geo Gxit Gsï Gnit	71
-二十四日	Geo Gxit Gsï Wlet	71
 二十四日	Geo Gxit Gsï ri	71
 二十四日	Geo Gxit si Gnit	71
 二十四日	Geo Gxit si ri	71
 二十四日	Geo Wset Gsï Gnit	71
-二十四日	Geo Wset Gsï Wlet	71
 二十四日	Geo shi Gsï Gnit	71
 二十四日	Geo shi Gsï ri	71
 二十四日	Geo shi si Gnit	71
@@ -67138,12 +67061,10 @@ use_preset_vocabulary: false
 二十多年	er shi duo Gniên	321
 二十多年	er shi duo nian	321
 二十多日	Geo Gxit Gdo Gnit	44
-二十多日	Geo Gxit Gdo Wlet	44
 二十多日	Geo Gxit Gdo ri	44
 二十多日	Geo Gxit duo Gnit	44
 二十多日	Geo Gxit duo ri	44
 二十多日	Geo Wset Gdo Gnit	44
-二十多日	Geo Wset Gdo Wlet	44
 二十多日	Geo shi Gdo Gnit	44
 二十多日	Geo shi Gdo ri	44
 二十多日	Geo shi duo Gnit	44
@@ -67225,10 +67146,8 @@ use_preset_vocabulary: false
 二十斤	er shi Gjin	36
 二十斤	er shi jin	36
 二十日	Geo Gxit Gnit	77
-二十日	Geo Gxit Wlet	77
 二十日	Geo Gxit ri	77
 二十日	Geo Wset Gnit	77
-二十日	Geo Wset Wlet	77
 二十日	Geo shi Gnit	77
 二十日	Geo shi ri	77
 二十日	er Gxit Gnit	77
@@ -67716,7 +67635,6 @@ use_preset_vocabulary: false
 二斤	er Gjin	47
 二斤	er jin	47
 二日	Geo Gnit	114
-二日	Geo Wlet	114
 二日	Geo ri	114
 二日	er Gnit	114
 二日	er ri	114
@@ -70327,7 +70245,7 @@ use_preset_vocabulary: false
 五七年	wu qi Gniên	15
 五七年	wu qi nian	15
 五七日	Gng Gqit Glet	15
-五七日	Gng Gqit Wnit	15
+五七日	Gng Gqit Wniak	15
 五七日	Gng Gqit ri	15
 五七日	Gng qi Glet	15
 五七日	Gng qi ri	15
@@ -70784,7 +70702,6 @@ use_preset_vocabulary: false
 五六斤	wu liu Gjin	7
 五六斤	wu liu jin	7
 五六日	Gng Gliuk Gnit	9
-五六日	Gng Gliuk Wlet	9
 五六日	Gng Gliuk ri	9
 五六日	Gng liu Gnit	9
 五六日	Gng liu ri	9
@@ -71128,12 +71045,10 @@ use_preset_vocabulary: false
 五十二年	wu shi er Gniên	15
 五十二年	wu shi er nian	15
 五十二日	Gng Gxit Geo Gnit	19
-五十二日	Gng Gxit Geo Wlet	19
 五十二日	Gng Gxit Geo ri	19
 五十二日	Gng Gxit er Gnit	19
 五十二日	Gng Gxit er ri	19
 五十二日	Gng Wset Geo Gnit	19
-五十二日	Gng Wset Geo Wlet	19
 五十二日	Gng shi Geo Gnit	19
 五十二日	Gng shi Geo ri	19
 五十二日	Gng shi er Gnit	19
@@ -71222,10 +71137,10 @@ use_preset_vocabulary: false
 五十余年	wu shi Gyu nian	7
 五十余年	wu shi yu nian	7
 五十余日	Gng Gxit Gyu Glet	7
-五十余日	Gng Gxit Gyu Wnit	7
+五十余日	Gng Gxit Gyu Wniak	7
 五十余日	Gng Gxit Gyu ri	7
 五十余日	Gng Wset Gyu Glet	7
-五十余日	Gng Wset Gyu Wnit	7
+五十余日	Gng Wset Gyu Wniak	7
 五十余日	Gng shi Gyu Glet	7
 五十余日	Gng shi Gyu ri	7
 五十余日	wu Gxit Gyu Glet	7
@@ -71580,10 +71495,8 @@ use_preset_vocabulary: false
 五十斤	wu shi Gjin	30
 五十斤	wu shi jin	30
 五十日	Gng Gxit Gnit	11
-五十日	Gng Gxit Wlet	11
 五十日	Gng Gxit ri	11
 五十日	Gng Wset Gnit	11
-五十日	Gng Wset Wlet	11
 五十日	Gng shi Gnit	11
 五十日	Gng shi ri	11
 五十日	wu Gxit Gnit	11
@@ -72249,7 +72162,6 @@ use_preset_vocabulary: false
 五方面	wu fang Gmiên	10
 五方面	wu fang mian	10
 五日	Gng Gnit	195
-五日	Gng Wlet	195
 五日	Gng ri	195
 五日	wu Gnit	195
 五日	wu ri	195
@@ -75338,7 +75250,7 @@ use_preset_vocabulary: false
 交易所	jiao Gyi suo	15613
 交易所	jiao yi suo	15613
 交易日	Ggau Gyit Glet	466
-交易日	Ggau Gyit Wnit	466
+交易日	Ggau Gyit Wniak	466
 交易日	Ggau Gyit ri	466
 交易日	Ggau yi Glet	466
 交易日	Ggau yi ri	466
@@ -77276,7 +77188,7 @@ use_preset_vocabulary: false
 亲族	Gqin zu	58
 亲族	qin zu	58
 亲日派	Gqin Glet Gpai	199
-亲日派	Gqin Wnit Gpai	199
+亲日派	Gqin Wniak Gpai	199
 亲日派	Gqin ri Gpai	199
 亲日派	qin ri pai	199
 亲昵	Gqin Gnit	157
@@ -80713,12 +80625,12 @@ use_preset_vocabulary: false
 亿支	yi zhi	12
 亿斤	Gyi Gjin	13
 亿日	Gyi Glet	13
-亿日	Gyi Wnit	13
+亿日	Gyi Wniak	13
 亿日	Gyi ri	13
 亿日	yi ri	13
 亿日元	Gyi Glet Gyuên	172
 亿日元	Gyi Glet yuan	172
-亿日元	Gyi Wnit Gyuên	172
+亿日元	Gyi Wniak Gyuên	172
 亿日元	Gyi ri Gyuên	172
 亿日元	Gyi ri yuan	172
 亿日元	yi ri yuan	172
@@ -81394,7 +81306,7 @@ use_preset_vocabulary: false
 今文	jin wen	67
 今日	Gjin Gniak	200000
 今日	Gjin Gnit	186450
-今日	Gjin Wlet	186450
+今日	Gjin Wlet	200000
 今日	Gjin ri	200000
 今日	jin ri	200000
 今明	Gjin Gmin	17
@@ -87022,7 +86934,7 @@ use_preset_vocabulary: false
 休息室	Gxiu xi shi	117
 休息室	xiu xi shi	117
 休息日	Gxiu Gxit Glet	59
-休息日	Gxiu Gxit Wnit	59
+休息日	Gxiu Gxit Wniak	59
 休息日	Gxiu Gxit ri	59
 休息日	Gxiu xi Glet	59
 休息日	Gxiu xi ri	59
@@ -91713,7 +91625,7 @@ use_preset_vocabulary: false
 何方	he Gfong	273
 何方	he fang	273
 何日	Gho Glet	135
-何日	Gho Wnit	135
+何日	Gho Wniak	135
 何日	Gho ri	135
 何日	he Glet	135
 何日	he ri	135
@@ -92330,7 +92242,7 @@ use_preset_vocabulary: false
 余数	Gyu shu	25
 余数	yu shu	25
 余日	Gyu Glet	11
-余日	Gyu Wnit	11
+余日	Gyu Wniak	11
 余日	Gyu ri	11
 余日	yu ri	11
 余晖	Gyu Gfui	40
@@ -92339,7 +92251,10 @@ use_preset_vocabulary: false
 余晨波	Gyu Gcen Gbo	9
 余晨波	Gyu chen Gbo	9
 余晨波	yu chen bo	9
-余暇	Gyu Gxia	129
+余暇	Gyu Gha	129
+余暇	Gyu Wxia	129
+余暇	Gyu xia	129
+余暇	yu xia	129
 余有丁	Gyu Gyiu Gdiang	15
 余有丁	Gyu Gyiu Wdin	15
 余有丁	Gyu Gyiu ding	15
@@ -95373,7 +95288,9 @@ use_preset_vocabulary: false
 侧线	ce Gxiên	145
 侧线	ce xian	145
 侧翼	Gcêt Gyêt	109
+侧翼	Gcêt Wyit	109
 侧翼	Gzêt Gyêt	109
+侧翼	Gzêt Wyit	109
 侧翼	Gzêt yi	109
 侧翼	ce Gyêt	109
 侧翼	ce yi	109
@@ -100785,15 +100702,15 @@ use_preset_vocabulary: false
 值得一提的是	zhi de yi Gti de shi	178
 值得一提的是	zhi de yi ti de shi	178
 值日	Gzïk Glet	32
-值日	Gzïk Wnit	32
+值日	Gzïk Wniak	32
 值日	Gzïk ri	32
 值日	zhi Glet	32
 值日	zhi ri	32
 值日生	Gzïk Glet Gsên	8
 值日生	Gzïk Glet Wsang	8
 值日生	Gzïk Glet sheng	8
-值日生	Gzïk Wnit Gsên	8
-值日生	Gzïk Wnit Wsang	8
+值日生	Gzïk Wniak Gsên	8
+值日生	Gzïk Wniak Wsang	8
 值日生	Gzïk ri Gsên	8
 值日生	Gzïk ri sheng	8
 值日生	zhi Glet Gsên	8
@@ -101100,10 +101017,10 @@ use_preset_vocabulary: false
 假仁假义	jia ren jia Gyi	28
 假仁假义	jia ren jia yi	28
 假以时日	Gga Gyi Gsï Glet	22
-假以时日	Gga Gyi Gsï Wnit	22
+假以时日	Gga Gyi Gsï Wniak	22
 假以时日	Gga Gyi Gsï ri	22
 假以时日	Gga Gyi Gxi Glet	22
-假以时日	Gga Gyi Gxi Wnit	22
+假以时日	Gga Gyi Gxi Wniak	22
 假以时日	Gga Gyi shi Glet	22
 假以时日	Gga Gyi shi ri	22
 假以时日	jia Gyi Gsï Glet	22
@@ -101271,15 +101188,15 @@ use_preset_vocabulary: false
 假撇清	jia pie Gqin	7
 假撇清	jia pie qing	7
 假日	Gga Glet	338
-假日	Gga Wnit	338
+假日	Gga Wniak	338
 假日	Gga ri	338
 假日	jia Glet	338
 假日	jia ri	338
 假日办	Gga Glet Gban	122
 假日办	Gga Glet Gpan	122
 假日办	Gga Glet ban	122
-假日办	Gga Wnit Gban	122
-假日办	Gga Wnit Gpan	122
+假日办	Gga Wniak Gban	122
+假日办	Gga Wniak Gpan	122
 假日办	Gga ri Gpan	122
 假日办	Gga ri ban	122
 假日办	jia Glet Gpan	122
@@ -105169,7 +105086,7 @@ use_preset_vocabulary: false
 光大银行	guang da Gyin hang	39
 光大银行	guang da yin hang	39
 光天化日	Gguong Gtiên Gfa Glet	95
-光天化日	Gguong Gtiên Gfa Wnit	95
+光天化日	Gguong Gtiên Gfa Wniak	95
 光天化日	Gguong Gtiên Gfa ri	95
 光天化日	Gguong Gtiên hua Glet	95
 光天化日	Gguong Gtiên hua ri	95
@@ -105317,11 +105234,11 @@ use_preset_vocabulary: false
 光明	guang ming	1219
 光明日报	Gguong Gmin Glet Gbau	86
 光明日报	Gguong Gmin Glet bao	86
-光明日报	Gguong Gmin Wnit Gbau	86
+光明日报	Gguong Gmin Wniak Gbau	86
 光明日报	Gguong Gmin ri Gbau	86
 光明日报	Gguong Gmin ri bao	86
 光明日报	Gguong Wmiang Glet Gbau	86
-光明日报	Gguong Wmiang Wnit Gbau	86
+光明日报	Gguong Wmiang Wniak Gbau	86
 光明日报	Gguong ming Glet Gbau	86
 光明日报	Gguong ming Glet bao	86
 光明日报	Gguong ming ri Gbau	86
@@ -106125,7 +106042,7 @@ use_preset_vocabulary: false
 克勤克俭	ke Gqin ke jian	7
 克勤克俭	ke qin ke jian	7
 克卢日	Gkiêt Glu Glet	9
-克卢日	Gkiêt Glu Wnit	9
+克卢日	Gkiêt Glu Wniak	9
 克卢日	Gkiêt Glu ri	9
 克卢日	ke Glu Glet	9
 克卢日	ke Glu ri	9
@@ -106261,6 +106178,7 @@ use_preset_vocabulary: false
 克己奉公	ke Gji feng gong	13
 克己奉公	ke ji feng gong	13
 克德浑	Gkiêt Gdêt Gfen	12
+克德浑	Gkiêt Gdêt Wwun	12
 克德浑	Gkiêt Gdêt hun	12
 克德浑	Gkiêt de Gfen	12
 克德浑	Gkiêt de hun	12
@@ -108241,6 +108159,12 @@ use_preset_vocabulary: false
 入殓	Gluk lian	47
 入殓	ru Gtiên	47
 入殓	ru lian	47
+入沕古子	Glet Gmi Ggu Gzï	100000
+入沕古子	Glet Gmi Ggu zi	100000
+入沕古子	Gluk Gmi Ggu Gzï	100000
+入沕古子	ru Gmi Ggu Gzï	100000
+入沕古子	ru Gmi Ggu zi	100000
+入沕古子	ru mi gu zi	100000
 入法	Glet Gfat	12
 入法	Gluk Gfat	12
 入法	Gluk fa	12
@@ -108681,8 +108605,8 @@ use_preset_vocabulary: false
 全国假日办	Gqyuon Gguêt Gga Glet Gban	41
 全国假日办	Gqyuon Gguêt Gga Glet Gpan	41
 全国假日办	Gqyuon Gguêt Gga Glet ban	41
-全国假日办	Gqyuon Gguêt Gga Wnit Gban	41
-全国假日办	Gqyuon Gguêt Gga Wnit Gpan	41
+全国假日办	Gqyuon Gguêt Gga Wniak Gban	41
+全国假日办	Gqyuon Gguêt Gga Wniak Gpan	41
 全国假日办	Gqyuon Gguêt Gga ri Gpan	41
 全国假日办	Gqyuon Gguêt Gga ri ban	41
 全国假日办	Gqyuon Gguêt jia Glet Gpan	41
@@ -109202,13 +109126,13 @@ use_preset_vocabulary: false
 全无心肝	quan Gwu Gxin gan	8
 全无心肝	quan wu xin gan	8
 全日	Gqyuon Glet	55
-全日	Gqyuon Wnit	55
+全日	Gqyuon Wniak	55
 全日	Gqyuon ri	55
 全日	quan Glet	55
 全日	quan ri	55
 全日制	Gqyuon Glet Gzï	168
 全日制	Gqyuon Glet zhi	168
-全日制	Gqyuon Wnit Gzï	168
+全日制	Gqyuon Wniak Gzï	168
 全日制	Gqyuon ri Gzï	168
 全日制	Gqyuon ri zhi	168
 全日制	quan Glet Gzï	168
@@ -110855,7 +110779,6 @@ use_preset_vocabulary: false
 八旗子弟	ba Gqi zi di	31
 八旗子弟	ba qi zi di	31
 八日	Gbat Gnit	128
-八日	Gbat Wlet	128
 八日	Gbat ri	128
 八日	ba Gnit	128
 八日	ba ri	128
@@ -111882,7 +111805,7 @@ use_preset_vocabulary: false
 公告	gong Ggau	111919
 公告	gong gao	111919
 公告日	Ggung Ggau Glet	27
-公告日	Ggung Ggau Wnit	27
+公告日	Ggung Ggau Wniak	27
 公告日	Ggung Ggau ri	27
 公告日	Ggung gao Glet	27
 公告日	Ggung gao ri	27
@@ -113217,7 +113140,6 @@ use_preset_vocabulary: false
 六七招	liu qi Gzêu	8
 六七招	liu qi zhao	8
 六七日	Gliuk Gqit Gnit	9
-六七日	Gliuk Gqit Wlet	9
 六七日	Gliuk Gqit ri	9
 六七日	Gliuk qi Gnit	9
 六七日	Gliuk qi ri	9
@@ -113601,12 +113523,10 @@ use_preset_vocabulary: false
 六十六岁	liu shi liu Gsui	11
 六十六岁	liu shi liu sui	11
 六十六日	Gliuk Gxit Gliuk Gnit	20
-六十六日	Gliuk Gxit Gliuk Wlet	20
 六十六日	Gliuk Gxit Gliuk ri	20
 六十六日	Gliuk Gxit liu Gnit	20
 六十六日	Gliuk Gxit liu ri	20
 六十六日	Gliuk Wset Gliuk Gnit	20
-六十六日	Gliuk Wset Gliuk Wlet	20
 六十六日	Gliuk shi Gliuk Gnit	20
 六十六日	Gliuk shi Gliuk ri	20
 六十六日	Gliuk shi liu Gnit	20
@@ -113712,12 +113632,10 @@ use_preset_vocabulary: false
 六十四岁	liu shi si Gsui	9
 六十四岁	liu shi si sui	9
 六十四日	Gliuk Gxit Gsï Gnit	17
-六十四日	Gliuk Gxit Gsï Wlet	17
 六十四日	Gliuk Gxit Gsï ri	17
 六十四日	Gliuk Gxit si Gnit	17
 六十四日	Gliuk Gxit si ri	17
 六十四日	Gliuk Wset Gsï Gnit	17
-六十四日	Gliuk Wset Gsï Wlet	17
 六十四日	Gliuk shi Gsï Gnit	17
 六十四日	Gliuk shi Gsï ri	17
 六十四日	Gliuk shi si Gnit	17
@@ -113814,10 +113732,8 @@ use_preset_vocabulary: false
 六十斤	liu shi Gjin	16
 六十斤	liu shi jin	16
 六十日	Gliuk Gxit Gnit	8
-六十日	Gliuk Gxit Wlet	8
 六十日	Gliuk Gxit ri	8
 六十日	Gliuk Wset Gnit	8
-六十日	Gliuk Wset Wlet	8
 六十日	Gliuk shi Gnit	8
 六十日	Gliuk shi ri	8
 六十日	liu Gxit Gnit	8
@@ -114140,7 +114056,6 @@ use_preset_vocabulary: false
 六方	liu Gfong	95
 六方	liu fang	95
 六日	Gliuk Gnit	97
-六日	Gliuk Wlet	97
 六日	Gliuk ri	97
 六日	liu Gnit	97
 六日	liu ri	97
@@ -114564,9 +114479,7 @@ use_preset_vocabulary: false
 兰山区	Glan shan Gqyu	7
 兰山区	Glan shan qu	7
 兰山区	lan shan qu	7
-兰屿	Glan Gxyu	20
-兰屿	Glan yu	20
-兰屿	lan yu	20
+兰屿	Glan Gyu	20
 兰州	Glan Gjiu	25727
 兰州	Glan Gzeu	25727
 兰州	Glan zhou	25727
@@ -117428,12 +117341,12 @@ use_preset_vocabulary: false
 养兵	yang Gbin	39
 养兵	yang bing	39
 养兵千日	Gyong Gbin Gqiên Glet	11
-养兵千日	Gyong Gbin Gqiên Wnit	11
+养兵千日	Gyong Gbin Gqiên Wniak	11
 养兵千日	Gyong Gbin Gqiên ri	11
 养兵千日	Gyong Gbin qian Glet	11
 养兵千日	Gyong Gbin qian ri	11
 养兵千日	Gyong Wbiang Gqiên Glet	11
-养兵千日	Gyong Wbiang Gqiên Wnit	11
+养兵千日	Gyong Wbiang Gqiên Wniak	11
 养兵千日	Gyong bing Gqiên Glet	11
 养兵千日	Gyong bing Gqiên ri	11
 养兵千日	Gyong bing qian Glet	11
@@ -120860,15 +120773,18 @@ use_preset_vocabulary: false
 军校	Gjyun xiao	376
 军校	jun Ghau	376
 军校	jun xiao	376
+军械	Gjyun Ggai	408
 军械	Gjyun Gkai	408
 军械	Gjyun xie	408
 军械	jun Gkai	408
 军械	jun xie	408
+军械库	Gjyun Ggai Gku	9
 军械库	Gjyun Gkai Gku	9
 军械库	Gjyun xie Gku	9
 军械库	jun Gkai Gku	9
 军械库	jun xie Gku	9
 军械库	jun xie ku	9
+军械部	Gjyun Ggai Gpu	14
 军械部	Gjyun Gkai Gpu	14
 军械部	Gjyun Gkai bu	14
 军械部	Gjyun xie Gpu	14
@@ -122482,7 +122398,6 @@ use_preset_vocabulary: false
 冬小麦	dong xiao Gmêt	66
 冬小麦	dong xiao mai	66
 冬日	Gdung Gnit	133
-冬日	Gdung Wlet	133
 冬日	Gdung ri	133
 冬日	dong Gnit	133
 冬日	dong ri	133
@@ -123804,6 +123719,7 @@ use_preset_vocabulary: false
 冲绳岛	chong sheng dao	27
 冲翼艇	Gcung Gyêt Gtin	8
 冲翼艇	Gcung Gyêt ting	8
+冲翼艇	Gcung Wyit Gtin	8
 冲翼艇	Gcung yi Gtin	8
 冲翼艇	Gcung yi ting	8
 冲翼艇	chong Gyêt Gtin	8
@@ -126575,9 +126491,9 @@ use_preset_vocabulary: false
 几十年	Gji shi nian	1361
 几十年	ji shi nian	1361
 几十年如一日	Gji Gxit Gniên Geo Gyit Glet	27
-几十年如一日	Gji Gxit Gniên Geo Gyit Wnit	27
+几十年如一日	Gji Gxit Gniên Geo Gyit Wniak	27
 几十年如一日	Gji Gxit Gniên Glu Gyit Glet	27
-几十年如一日	Gji Gxit Gniên Glu Gyit Wnit	27
+几十年如一日	Gji Gxit Gniên Glu Gyit Wniak	27
 几十年如一日	Gji Gxit Gniên Glu Gyit ri	27
 几十年如一日	Gji Gxit Gniên Glu yi Glet	27
 几十年如一日	Gji Gxit Gniên Glu yi ri	27
@@ -126594,9 +126510,9 @@ use_preset_vocabulary: false
 几十年如一日	Gji Gxit nian ru yi Glet	27
 几十年如一日	Gji Gxit nian ru yi ri	27
 几十年如一日	Gji Wset Gniên Geo Gyit Glet	27
-几十年如一日	Gji Wset Gniên Geo Gyit Wnit	27
+几十年如一日	Gji Wset Gniên Geo Gyit Wniak	27
 几十年如一日	Gji Wset Gniên Glu Gyit Glet	27
-几十年如一日	Gji Wset Gniên Glu Gyit Wnit	27
+几十年如一日	Gji Wset Gniên Glu Gyit Wniak	27
 几十年如一日	Gji shi Gniên Glu Gyit Glet	27
 几十年如一日	Gji shi Gniên Glu Gyit ri	27
 几十年如一日	Gji shi Gniên Glu yi Glet	27
@@ -126645,10 +126561,8 @@ use_preset_vocabulary: false
 几十斤	Gji shi Gjin	285
 几十斤	ji shi jin	285
 几十日	Gji Gxit Gnit	20
-几十日	Gji Gxit Wlet	20
 几十日	Gji Gxit ri	20
 几十日	Gji Wset Gnit	20
-几十日	Gji Wset Wlet	20
 几十日	Gji shi Gnit	20
 几十日	Gji shi ri	20
 几十日	ji shi ri	20
@@ -127033,7 +126947,6 @@ use_preset_vocabulary: false
 几方	Gji fang	7
 几方	ji fang	7
 几日	Gji Gnit	702
-几日	Gji Wlet	702
 几日	Gji ri	702
 几日	ji ri	702
 几时	Gji Gsï	490
@@ -128937,7 +128850,7 @@ use_preset_vocabulary: false
 出头	chu Gtêu	320
 出头	chu tou	320
 出头之日	Gcuk Gtêu Gzï Glet	74
-出头之日	Gcuk Gtêu Gzï Wnit	74
+出头之日	Gcuk Gtêu Gzï Wniak	74
 出头之日	Gcuk Gtêu Gzï ri	74
 出头之日	Gcuk Gtêu zhi Glet	74
 出头之日	Gcuk Gtêu zhi ri	74
@@ -132324,13 +132237,13 @@ use_preset_vocabulary: false
 列斯	lie Gsï	82
 列斯	lie si	82
 列日	Gliêt Glet	16
-列日	Gliêt Wnit	16
+列日	Gliêt Wniak	16
 列日	Gliêt ri	16
 列日	lie Glet	16
 列日	lie ri	16
 列日涅夫	Gliêt Glet Gniêt Gfu	101
 列日涅夫	Gliêt Glet nie Gfu	101
-列日涅夫	Gliêt Wnit Gniêt Gfu	101
+列日涅夫	Gliêt Wniak Gniêt Gfu	101
 列日涅夫	Gliêt ri Gniêt Gfu	101
 列日涅夫	Gliêt ri nie Gfu	101
 列日涅夫	lie Glet Gniêt Gfu	101
@@ -135129,7 +135042,7 @@ use_preset_vocabulary: false
 到期	dao Gqi	334
 到期	dao qi	334
 到期日	Gdau Gqi Glet	12
-到期日	Gdau Gqi Wnit	12
+到期日	Gdau Gqi Wniak	12
 到期日	Gdau Gqi ri	12
 到期日	dao Gqi Glet	12
 到期日	dao Gqi ri	12
@@ -136726,7 +136639,6 @@ use_preset_vocabulary: false
 前无古人	qian Gwu Ggu ren	48
 前无古人	qian wu gu ren	48
 前日	Gqiên Gnit	100000
-前日	Gqiên Wlet	100000
 前日	Gqiên ri	100000
 前日	qian Gnit	100000
 前日	qian ri	100000
@@ -137762,6 +137674,7 @@ use_preset_vocabulary: false
 副精	Gfu jing	100000
 副精	fu jing	100000
 副翼	Gfu Gyêt	29
+副翼	Gfu Wyit	29
 副翼	Gfu yi	29
 副翼	fu yi	29
 副职	Gfu Gzïk	346
@@ -142202,6 +142115,7 @@ use_preset_vocabulary: false
 势能	shi neng	90
 勀	Gkiêt	4624
 勀	ke	4624
+勃	Gpet	120000
 勃	Gpok	120000
 勃	bo	120000
 勃兰特	Gpok Glan Gtêt	18
@@ -148255,6 +148169,7 @@ use_preset_vocabulary: false
 北汽	bei Gqi	22
 北汽	bei qi	22
 北沥	Gbok Glit	100000
+北沥	Gbok Wliak	100000
 北沥	Gbok li	100000
 北沥	bei Glit	100000
 北沥	bei li	100000
@@ -149976,14 +149891,10 @@ use_preset_vocabulary: false
 十万户	shi Gwan hu	9
 十万户	shi wan hu	9
 十万日	Gxit Gwan Gnit	13
-十万日	Gxit Gwan Wlet	13
 十万日	Gxit Gwan ri	13
 十万日	Gxit Wman Gnit	13
-十万日	Gxit Wman Wlet	13
 十万日	Wset Gwan Gnit	13
-十万日	Wset Gwan Wlet	13
 十万日	Wset Wman Gnit	13
-十万日	Wset Wman Wlet	13
 十万日	shi Gwan Gnit	13
 十万日	shi Gwan ri	13
 十万日	shi wan ri	13
@@ -150965,10 +150876,10 @@ use_preset_vocabulary: false
 十余招	shi Gyu zhao	113
 十余招	shi yu zhao	113
 十余日	Gxit Gyu Glet	46
-十余日	Gxit Gyu Wnit	46
+十余日	Gxit Gyu Wniak	46
 十余日	Gxit Gyu ri	46
 十余日	Wset Gyu Glet	46
-十余日	Wset Gyu Wnit	46
+十余日	Wset Gyu Wniak	46
 十余日	shi Gyu Glet	46
 十余日	shi Gyu ri	46
 十余日	shi yu ri	46
@@ -152675,12 +152586,12 @@ use_preset_vocabulary: false
 十数年	shi shu Gniên	33
 十数年	shi shu nian	33
 十数日	Gxit Gsu Glet	16
-十数日	Gxit Gsu Wnit	16
+十数日	Gxit Gsu Wniak	16
 十数日	Gxit Gsu ri	16
 十数日	Gxit shu Glet	16
 十数日	Gxit shu ri	16
 十数日	Wset Gsu Glet	16
-十数日	Wset Gsu Wnit	16
+十数日	Wset Gsu Wniak	16
 十数日	shi Gsu Glet	16
 十数日	shi Gsu ri	16
 十数日	shi shu Glet	16
@@ -152706,17 +152617,15 @@ use_preset_vocabulary: false
 十方	shi Gfong	25042
 十方	shi fang	25042
 十日	Gxit Gnit	546
-十日	Gxit Wlet	546
 十日	Gxit ri	546
 十日	Wset Gnit	546
-十日	Wset Wlet	546
 十日	shi Gnit	546
 十日	shi ri	546
 十日谈	Gset Glet Gtan	20
-十日谈	Gset Wnit Gtan	20
+十日谈	Gset Wniak Gtan	20
 十日谈	Gset ri Gtan	20
 十日谈	Wxit Glet Gtan	20
-十日谈	Wxit Wnit Gtan	20
+十日谈	Wxit Wniak Gtan	20
 十日谈	shi Glet Gtan	20
 十日谈	shi ri Gtan	20
 十日谈	shi ri tan	20
@@ -153811,7 +153720,7 @@ use_preset_vocabulary: false
 千方	qian Gfong	8
 千方	qian fang	8
 千日	Gqiên Glet	15
-千日	Gqiên Wnit	15
+千日	Gqiên Wniak	15
 千日	Gqiên ri	15
 千日	qian Glet	15
 千日	qian ri	15
@@ -155089,13 +154998,12 @@ use_preset_vocabulary: false
 半新不旧	ban Gxin bu jiu	23
 半新不旧	ban xin bu jiu	23
 半日	Gbon Gnit	25449
-半日	Gbon Wlet	25449
 半日	Gbon ri	25449
 半日	ban Gnit	25449
 半日	ban ri	25449
 半日潮	Gbon Glet Gcêu	21
 半日潮	Gbon Glet chao	21
-半日潮	Gbon Wnit Gcêu	21
+半日潮	Gbon Wniak Gcêu	21
 半日潮	Gbon ri Gcêu	21
 半日潮	Gbon ri chao	21
 半日潮	ban Glet Gcêu	21
@@ -156688,7 +156596,7 @@ use_preset_vocabulary: false
 华尔街	hua er jie	151
 华尔街日报	Gfa Geo Ggai Glet Gbau	82
 华尔街日报	Gfa Geo Ggai Glet bao	82
-华尔街日报	Gfa Geo Ggai Wnit Gbau	82
+华尔街日报	Gfa Geo Ggai Wniak Gbau	82
 华尔街日报	Gfa Geo Ggai ri Gbau	82
 华尔街日报	Gfa Geo Ggai ri bao	82
 华尔街日报	Gfa Geo jie Glet Gbau	82
@@ -158065,7 +157973,7 @@ use_preset_vocabulary: false
 单方面	Gdan fang mian	240
 单方面	dan fang mian	240
 单日	Gdan Glet	66
-单日	Gdan Wnit	66
+单日	Gdan Wniak	66
 单日	Gdan ri	66
 单日	dan ri	66
 单晶	Gdan Gjin	88
@@ -158224,6 +158132,7 @@ use_preset_vocabulary: false
 单缸	Gdan gang	11
 单缸	dan gang	11
 单翼	Gdan Gyêt	9
+单翼	Gdan Wyit	9
 单翼	Gdan yi	9
 单翼	dan yi	9
 单胞菌	Gdan Gbau Gqyun	23
@@ -162389,7 +162298,7 @@ use_preset_vocabulary: false
 卡斯蒂利亚	ka si di li ya	37
 卡日曲	Gka Glet Gqyu	7
 卡日曲	Gka Glet qu	7
-卡日曲	Gka Wnit Gqyu	7
+卡日曲	Gka Wniak Gqyu	7
 卡日曲	Gka ri Gqyu	7
 卡日曲	Gka ri qu	7
 卡日曲	ka ri qu	7
@@ -162678,7 +162587,7 @@ use_preset_vocabulary: false
 卢开万	Glu Gkai Wman	17
 卢日支	Glu Glet Gzï	9
 卢日支	Glu Glet zhi	9
-卢日支	Glu Wnit Gzï	9
+卢日支	Glu Wniak Gzï	9
 卢日支	Glu ri Gzï	9
 卢日支	Glu ri zhi	9
 卢日支	lu ri zhi	9
@@ -164239,7 +164148,7 @@ use_preset_vocabulary: false
 即或	ji Gfok	28
 即或	ji huo	28
 即日	Gjit Glet	437
-即日	Gjit Wnit	437
+即日	Gjit Wniak	437
 即日	Gjit ri	437
 即日	ji Glet	437
 即日	ji ri	437
@@ -164380,6 +164289,7 @@ use_preset_vocabulary: false
 卵细胞	luan Gxi bao	77
 卵细胞	luan xi bao	77
 卵翼	Glon Gyêt	11
+卵翼	Glon Wyit	11
 卵翼	Glon yi	11
 卵翼	luan Gyêt	11
 卵翼	luan yi	11
@@ -167869,7 +167779,7 @@ use_preset_vocabulary: false
 双份	shuang Gfen	40
 双份	shuang fen	40
 双休日	Gsong Gxiu Glet	71
-双休日	Gsong Gxiu Wnit	71
+双休日	Gsong Gxiu Wniak	71
 双休日	Gsong Gxiu ri	71
 双休日	shuang Gxiu Glet	71
 双休日	shuang Gxiu ri	71
@@ -168224,7 +168134,7 @@ use_preset_vocabulary: false
 双方	shuang Gfong	7289
 双方	shuang fang	7289
 双日	Gsong Glet	15
-双日	Gsong Wnit	15
+双日	Gsong Wniak	15
 双日	Gsong ri	15
 双日	shuang Glet	15
 双日	shuang ri	15
@@ -168524,6 +168434,7 @@ use_preset_vocabulary: false
 双翅目	shuang chi Gmuk	39
 双翅目	shuang chi mu	39
 双翼	Gsong Gyêt	57
+双翼	Gsong Wyit	57
 双翼	Gsong yi	57
 双翼	shuang Gyêt	57
 双翼	shuang yi	57
@@ -169171,7 +169082,7 @@ use_preset_vocabulary: false
 反方	Gfan fang	23
 反方	fan fang	23
 反日	Gfan Glet	62
-反日	Gfan Wnit	62
+反日	Gfan Wniak	62
 反日	Gfan ri	62
 反日	fan ri	62
 反映	Gfan Gyin	31618
@@ -176980,6 +176891,7 @@ use_preset_vocabulary: false
 右移	you Gyi	7
 右移	you yi	7
 右翼	Gyiu Gyêt	474
+右翼	Gyiu Wyit	474
 右翼	Gyiu yi	474
 右翼	you Gyêt	474
 右翼	you yi	474
@@ -181372,7 +181284,7 @@ use_preset_vocabulary: false
 吉新鹏	ji Gxin peng	261
 吉新鹏	ji xin peng	261
 吉日	Gjit Glet	83
-吉日	Gjit Wnit	83
+吉日	Gjit Wniak	83
 吉日	Gjit ri	83
 吉日	ji Glet	83
 吉日	ji ri	83
@@ -181380,7 +181292,7 @@ use_preset_vocabulary: false
 吉日良辰	Gjit Glet Gliong chen	9
 吉日良辰	Gjit Glet liang Gcen	9
 吉日良辰	Gjit Glet liang chen	9
-吉日良辰	Gjit Wnit Gliong Gcen	9
+吉日良辰	Gjit Wniak Gliong Gcen	9
 吉日良辰	Gjit ri Gliong Gcen	9
 吉日良辰	Gjit ri Gliong chen	9
 吉日良辰	Gjit ri liang Gcen	9
@@ -182496,13 +182408,12 @@ use_preset_vocabulary: false
 同族	tong Gcuk	73
 同族	tong zu	73
 同日	Gtung Gnit	250
-同日	Gtung Wlet	250
 同日	Gtung ri	250
 同日	tong Gnit	250
 同日	tong ri	250
 同日而语	Gtung Glet Geo Gyu	26
 同日而语	Gtung Glet er Gyu	26
-同日而语	Gtung Wnit Geo Gyu	26
+同日而语	Gtung Wniak Geo Gyu	26
 同日而语	Gtung ri Geo Gyu	26
 同日而语	Gtung ri er Gyu	26
 同日而语	tong Glet Geo Gyu	26
@@ -184485,7 +184396,6 @@ use_preset_vocabulary: false
 后无来者	hou Gwu lai zhe	29
 后无来者	hou wu lai zhe	29
 后日	Ghêu Gnit	100000
-后日	Ghêu Wlet	100000
 后日	Ghêu ri	100000
 后日	hou Gnit	100000
 后日	hou ri	100000
@@ -184997,6 +184907,7 @@ use_preset_vocabulary: false
 吐血	Gtu xie	158
 吐血	tu xie	158
 吐谷浑	Gtu Gguk Gfen	124
+吐谷浑	Gtu Gguk Wwun	124
 吐谷浑	Gtu Gguk hun	124
 吐谷浑	Gtu yu Gfen	124
 吐谷浑	Gtu yu hun	124
@@ -185205,7 +185116,7 @@ use_preset_vocabulary: false
 向斜	xiang Gxia	64
 向斜	xiang xie	64
 向日葵	Gxiong Glet Gkui	25196
-向日葵	Gxiong Wnit Gkui	25196
+向日葵	Gxiong Wniak Gkui	25196
 向日葵	Gxiong ri Gkui	25196
 向日葵	xiang Glet Gkui	25196
 向日葵	xiang ri Gkui	25196
@@ -186906,10 +186817,10 @@ use_preset_vocabulary: false
 听闻	Wtin Gwun	84
 听闻	ting Gwun	84
 听闻	ting wen	84
-听阈	Gtiang Gxyut	11
+听阈	Gtiang Gyut	11
 听阈	Gtiang yu	11
-听阈	Wtin Gxyut	11
-听阈	ting Gxyut	11
+听阈	Wtin Gyut	11
+听阈	ting Gyut	11
 听阈	ting yu	11
 听骨	Gtiang Gguk	15
 听骨	Gtiang gu	15
@@ -188862,6 +188773,7 @@ use_preset_vocabulary: false
 呕吐	ou tu	625
 呕心沥血	Gngiêu Gxin Glit Gxyuot	65
 呕心沥血	Gngiêu Gxin Glit xue	65
+呕心沥血	Gngiêu Gxin Wliak Gxyuot	65
 呕心沥血	Gngiêu Gxin li Gxyuot	65
 呕心沥血	Gngiêu Gxin li xue	65
 呕心沥血	ou Gxin Glit Gxyuot	65
@@ -189399,9 +189311,9 @@ use_preset_vocabulary: false
 周族	zhou Gcuk	9
 周族	zhou zu	9
 周日	Gjiu Glet	25337
-周日	Gjiu Wnit	25337
+周日	Gjiu Wniak	25337
 周日	Gzeu Glet	25337
-周日	Gzeu Wnit	25337
+周日	Gzeu Wniak	25337
 周日	Gzeu ri	25337
 周日	zhou Glet	25337
 周日	zhou ri	25337
@@ -194181,7 +194093,6 @@ use_preset_vocabulary: false
 哪怕	na Gpa	191038
 哪怕	na pa	191038
 哪日	Gla Gnit	150000
-哪日	Gla Wlet	150000
 哪日	Gla ri	150000
 哪日	na Gnit	150000
 哪日	na ri	150000
@@ -199848,6 +199759,7 @@ use_preset_vocabulary: false
 器材厂	Gqi Gcai Gcong	267
 器材厂	Gqi Gcai chang	267
 器材厂	qi cai chang	267
+器械	Gqi Ggai	744
 器械	Gqi Gkai	744
 器械	Gqi xie	744
 器械	qi xie	744
@@ -200518,7 +200430,7 @@ use_preset_vocabulary: false
 四五年	si wu Gniên	42
 四五年	si wu nian	42
 四五日	Gsï Gng Glet	15
-四五日	Gsï Gng Wnit	15
+四五日	Gsï Gng Wniak	15
 四五日	Gsï Gng ri	15
 四五日	Gsï wu Glet	15
 四五日	Gsï wu ri	15
@@ -200950,10 +200862,8 @@ use_preset_vocabulary: false
 四十三年	si shi Gsan nian	62
 四十三年	si shi san nian	62
 四十三日	Gsï Gxit Gsan Gnit	19
-四十三日	Gsï Gxit Gsan Wlet	19
 四十三日	Gsï Gxit Gsan ri	19
 四十三日	Gsï Wset Gsan Gnit	19
-四十三日	Gsï Wset Gsan Wlet	19
 四十三日	Gsï shi Gsan Gnit	19
 四十三日	Gsï shi Gsan ri	19
 四十三日	si Gxit Gsan Gnit	19
@@ -201024,10 +200934,8 @@ use_preset_vocabulary: false
 四十九年	si shi Gjiu nian	11
 四十九年	si shi jiu nian	11
 四十九日	Gsï Gxit Gjiu Gnit	9
-四十九日	Gsï Gxit Gjiu Wlet	9
 四十九日	Gsï Gxit Gjiu ri	9
 四十九日	Gsï Wset Gjiu Gnit	9
-四十九日	Gsï Wset Gjiu Wlet	9
 四十九日	Gsï shi Gjiu Gnit	9
 四十九日	Gsï shi Gjiu ri	9
 四十九日	si Gxit Gjiu Gnit	9
@@ -201224,12 +201132,10 @@ use_preset_vocabulary: false
 四十五度	si shi wu Gtu	10
 四十五度	si shi wu du	10
 四十五日	Gsï Gxit Gng Gnit	19
-四十五日	Gsï Gxit Gng Wlet	19
 四十五日	Gsï Gxit Gng ri	19
 四十五日	Gsï Gxit wu Gnit	19
 四十五日	Gsï Gxit wu ri	19
 四十五日	Gsï Wset Gng Gnit	19
-四十五日	Gsï Wset Gng Wlet	19
 四十五日	Gsï shi Gng Gnit	19
 四十五日	Gsï shi Gng ri	19
 四十五日	Gsï shi wu Gnit	19
@@ -201652,10 +201558,8 @@ use_preset_vocabulary: false
 四十斤	si shi Gjin	9
 四十斤	si shi jin	9
 四十日	Gsï Gxit Gnit	9
-四十日	Gsï Gxit Wlet	9
 四十日	Gsï Gxit ri	9
 四十日	Gsï Wset Gnit	9
-四十日	Gsï Wset Wlet	9
 四十日	Gsï shi Gnit	9
 四十日	Gsï shi ri	9
 四十日	si Gxit Gnit	9
@@ -202421,7 +202325,6 @@ use_preset_vocabulary: false
 四旁	si Gpong	12
 四旁	si pang	12
 四日	Gsï Gnit	139
-四日	Gsï Wlet	139
 四日	Gsï ri	139
 四日	si Gnit	139
 四日	si ri	139
@@ -207383,7 +207286,7 @@ use_preset_vocabulary: false
 国庆	guo Gqin	131
 国庆	guo qing	131
 国庆日	Gguêt Gqin Glet	140
-国庆日	Gguêt Gqin Wnit	140
+国庆日	Gguêt Gqin Wniak	140
 国庆日	Gguêt Gqin ri	140
 国庆日	Gguêt qing Glet	140
 国庆日	Gguêt qing ri	140
@@ -207490,7 +207393,7 @@ use_preset_vocabulary: false
 国旗班	guo Gqi Gban	159
 国旗班	guo qi ban	159
 国无宁日	Gguêt Gwu Glin Glet	9
-国无宁日	Gguêt Gwu Glin Wnit	9
+国无宁日	Gguêt Gwu Glin Wniak	9
 国无宁日	Gguêt Gwu Glin ri	9
 国无宁日	Gguêt Gwu ning Glet	9
 国无宁日	Gguêt Gwu ning ri	9
@@ -208480,8 +208383,8 @@ use_preset_vocabulary: false
 国际日期变更线	Gguêt Gji Glet Gqi bian Ggiên xian	26
 国际日期变更线	Gguêt Gji Glet Gqi bian geng Gxiên	26
 国际日期变更线	Gguêt Gji Glet Gqi bian geng xian	26
-国际日期变更线	Gguêt Gji Wnit Gqi Gbiên Ggiên Gxiên	26
-国际日期变更线	Gguêt Gji Wnit Gqi Gbiên Wgang Gxiên	26
+国际日期变更线	Gguêt Gji Wniak Gqi Gbiên Ggiên Gxiên	26
+国际日期变更线	Gguêt Gji Wniak Gqi Gbiên Wgang Gxiên	26
 国际日期变更线	Gguêt Gji ri Gqi Gbiên Ggiên Gxiên	26
 国际日期变更线	Gguêt Gji ri Gqi Gbiên Ggiên xian	26
 国际日期变更线	Gguêt Gji ri Gqi Gbiên geng Gxiên	26
@@ -209472,6 +209375,7 @@ use_preset_vocabulary: false
 圆梦	yuan Gmung	22
 圆梦	yuan meng	22
 圆浑	Gyuon Gfen	8
+圆浑	Gyuon Wwun	8
 圆浑	Gyuon hun	8
 圆浑	yuan Gfen	8
 圆浑	yuan hun	8
@@ -210729,7 +210633,7 @@ use_preset_vocabulary: false
 圣日耳曼	Gsen Glet Geo man	13
 圣日耳曼	Gsen Glet er Gmon	13
 圣日耳曼	Gsen Glet er man	13
-圣日耳曼	Gsen Wnit Geo Gmon	13
+圣日耳曼	Gsen Wniak Geo Gmon	13
 圣日耳曼	Gsen ri Geo Gmon	13
 圣日耳曼	Gsen ri Geo man	13
 圣日耳曼	Gsen ri er Gmon	13
@@ -212330,7 +212234,7 @@ use_preset_vocabulary: false
 地球化学	di Gqiu hua xue	276
 地球化学	di qiu hua xue	276
 地球日	Gti Gqiu Glet	40
-地球日	Gti Gqiu Wnit	40
+地球日	Gti Gqiu Wniak	40
 地球日	Gti Gqiu ri	40
 地球日	di Gqiu Glet	40
 地球日	di Gqiu ri	40
@@ -216090,15 +215994,19 @@ use_preset_vocabulary: false
 城陵矶	cheng ling Gji	33
 城陵矶	cheng ling ji	33
 城隍	Gcen Gwong	89
+城隍	Gcen Wfong	89
 城隍	Gcen huang	89
 城隍	Wsang Gwong	89
+城隍	Wsang Wfong	89
 城隍	cheng Gwong	89
 城隍	cheng huang	89
 城隍庙	Gcen Gwong Gmiêu	55068
 城隍庙	Gcen Gwong miao	55068
+城隍庙	Gcen Wfong Gmiêu	55068
 城隍庙	Gcen huang Gmiêu	55068
 城隍庙	Gcen huang miao	55068
 城隍庙	Wsang Gwong Gmiêu	55068
+城隍庙	Wsang Wfong Gmiêu	55068
 城隍庙	cheng Gwong Gmiêu	55068
 城隍庙	cheng Gwong miao	55068
 城隍庙	cheng huang Gmiêu	55068
@@ -216269,7 +216177,7 @@ use_preset_vocabulary: false
 基准	Gji zhun	130263
 基准	ji zhun	130263
 基准日	Gji Gzun Glet	19
-基准日	Gji Gzun Wnit	19
+基准日	Gji Gzun Wniak	19
 基准日	Gji Gzun ri	19
 基准日	Gji zhun Glet	19
 基准日	Gji zhun ri	19
@@ -222004,7 +221912,7 @@ use_preset_vocabulary: false
 夏族	xia Gcuk	14
 夏族	xia zu	14
 夏日	Gha Glet	212
-夏日	Gha Wnit	212
+夏日	Gha Wniak	212
 夏日	Gha ri	212
 夏日	xia Glet	212
 夏日	xia ri	212
@@ -222977,6 +222885,7 @@ use_preset_vocabulary: false
 外置	Gwai zhi	11
 外置	wai zhi	11
 外翼	Gwai Gyêt	20
+外翼	Gwai Wyit	20
 外翼	Gwai yi	20
 外翼	wai yi	20
 外耳	Gwai Geo	23
@@ -224677,7 +224586,6 @@ use_preset_vocabulary: false
 多方面	duo fang Gmiên	135
 多方面	duo fang mian	135
 多日	Gdo Gnit	252
-多日	Gdo Wlet	252
 多日	Gdo ri	252
 多日	duo Gnit	252
 多日	duo ri	252
@@ -225554,7 +225462,7 @@ use_preset_vocabulary: false
 夜中	ye Gzung	64
 夜中	ye zhong	64
 夜以继日	Gya Gyi Gji Glet	43
-夜以继日	Gya Gyi Gji Wnit	43
+夜以继日	Gya Gyi Gji Wniak	43
 夜以继日	Gya Gyi Gji ri	43
 夜以继日	ye Gyi Gji Glet	43
 夜以继日	ye Gyi Gji ri	43
@@ -227162,7 +227070,6 @@ use_preset_vocabulary: false
 大前提	da qian Gti	17
 大前提	da qian ti	17
 大前日	Gtai Gqiên Gnit	100000
-大前日	Gtai Gqiên Wlet	100000
 大前日	Gtai Gqiên ri	100000
 大前日	Gtai qian Gnit	100000
 大前日	Gtai qian ri	100000
@@ -227395,7 +227302,6 @@ use_preset_vocabulary: false
 大半年	da ban Gniên	131
 大半年	da ban nian	131
 大半日	Gtai Gbon Gnit	13
-大半日	Gtai Gbon Wlet	13
 大半日	Gtai Gbon ri	13
 大半日	Gtai ban Gnit	13
 大半日	Gtai ban ri	13
@@ -227738,7 +227644,6 @@ use_preset_vocabulary: false
 大后方	da hou Gfong	49
 大后方	da hou fang	49
 大后日	Gtai Ghêu Gnit	100000
-大后日	Gtai Ghêu Wlet	100000
 大后日	Gtai Ghêu ri	100000
 大后日	Gtai hou Gnit	100000
 大后日	Gtai hou ri	100000
@@ -228904,13 +228809,10 @@ use_preset_vocabulary: false
 大山顶	da Gsan ding	11
 大山顶	da shan Gdin	11
 大山顶	da shan ding	11
-大屿山	Gtai Gxyu Gsan	29
-大屿山	Gtai Gxyu shan	29
-大屿山	Gtai yu Gsan	29
-大屿山	Gtai yu shan	29
-大屿山	da Gxyu Gsan	29
-大屿山	da Gxyu shan	29
-大屿山	da yu Gsan	29
+大屿山	Gtai Gyu Gsan	29
+大屿山	Gtai Gyu shan	29
+大屿山	da Gyu Gsan	29
+大屿山	da Gyu shan	29
 大屿山	da yu shan	29
 大岛	Gtai Gdau	202
 大岛	Gtai dao	202
@@ -229673,7 +229575,7 @@ use_preset_vocabulary: false
 大无畏	da Gwu wei	56
 大无畏	da wu wei	56
 大日本帝国	Gtai Glet Gben Gdi Gguêt	12880
-大日本帝国	Gtai Wnit Gben Gdi Gguêt	12880
+大日本帝国	Gtai Wniak Gben Gdi Gguêt	12880
 大日本帝国	da	12880
 大旨	Gtai Gzï	9
 大旨	Gtai zhi	9
@@ -235084,7 +234986,7 @@ use_preset_vocabulary: false
 天无绝人之路	tian Gwu jue ren zhi Glu	39
 天无绝人之路	tian wu jue ren zhi lu	39
 天日	Gtiên Glet	54
-天日	Gtiên Wnit	54
+天日	Gtiên Wniak	54
 天日	Gtiên ri	54
 天日	tian Glet	54
 天日	tian ri	54
@@ -236286,7 +236188,7 @@ use_preset_vocabulary: false
 天长地久	tian chang di Gjiu	39
 天长地久	tian chang di jiu	39
 天长日久	Gtiên Gcong Glet Gjiu	25042
-天长日久	Gtiên Gcong Wnit Gjiu	25042
+天长日久	Gtiên Gcong Wniak Gjiu	25042
 天长日久	Gtiên Gcong ri Gjiu	25042
 天长日久	Gtiên chang Glet Gjiu	25042
 天长日久	Gtiên chang ri Gjiu	25042
@@ -237203,7 +237105,7 @@ use_preset_vocabulary: false
 太阳旗	Gtai yang Gqi	17
 太阳旗	tai yang qi	17
 太阳日	Gtai Gyong Glet	14
-太阳日	Gtai Gyong Wnit	14
+太阳日	Gtai Gyong Wniak	14
 太阳日	Gtai Gyong ri	14
 太阳日	Gtai yang Glet	14
 太阳日	Gtai yang ri	14
@@ -242051,7 +241953,6 @@ use_preset_vocabulary: false
 好几支	hao Gji zhi	11
 好几支	hao ji zhi	11
 好几日	Ghau Gji Gnit	7
-好几日	Ghau Gji Wlet	7
 好几日	Ghau Gji ri	7
 好几日	hao Gji Gnit	7
 好几日	hao Gji ri	7
@@ -242438,11 +242339,17 @@ use_preset_vocabulary: false
 好搞笑	hao Ggau xiao	19236
 好搞笑	hao gao Gxiêu	19236
 好搞笑	hao gao xiao	19236
-好整以暇	Ghau Gzen Gyi Gxia	26
-好整以暇	Ghau Wzang Gyi Gxia	26
-好整以暇	Ghau zheng Gyi Gxia	26
-好整以暇	hao Gzen Gyi Gxia	26
-好整以暇	hao zheng Gyi Gxia	26
+好整以暇	Ghau Gzen Gyi Gha	26
+好整以暇	Ghau Gzen Gyi Wxia	26
+好整以暇	Ghau Gzen Gyi xia	26
+好整以暇	Ghau Wzang Gyi Gha	26
+好整以暇	Ghau Wzang Gyi Wxia	26
+好整以暇	Ghau zheng Gyi Gha	26
+好整以暇	Ghau zheng Gyi xia	26
+好整以暇	hao Gzen Gyi Gha	26
+好整以暇	hao Gzen Gyi xia	26
+好整以暇	hao zheng Gyi Gha	26
+好整以暇	hao zheng Gyi xia	26
 好整以暇	hao zheng yi xia	26
 好斗	Ghau Gdêu	75
 好斗	Ghau dou	75
@@ -242450,7 +242357,6 @@ use_preset_vocabulary: false
 好斗	hao dou	75
 好日子	Ghau Gnit Gzï	258
 好日子	Ghau Gnit zi	258
-好日子	Ghau Wlet Gzï	258
 好日子	Ghau ri Gzï	258
 好日子	Ghau ri zi	258
 好日子	hao Gnit Gzï	258
@@ -243242,12 +243148,12 @@ use_preset_vocabulary: false
 如数家珍	ru shu jia Gzen	53
 如数家珍	ru shu jia zhen	53
 如日中天	Geo Glet Gzung Gtiên	48
-如日中天	Geo Wnit Gzung Gtiên	48
+如日中天	Geo Wniak Gzung Gtiên	48
 如日中天	Glu Glet Gzung Gtiên	48
 如日中天	Glu Glet Gzung tian	48
 如日中天	Glu Glet zhong Gtiên	48
 如日中天	Glu Glet zhong tian	48
-如日中天	Glu Wnit Gzung Gtiên	48
+如日中天	Glu Wniak Gzung Gtiên	48
 如日中天	Glu ri Gzung Gtiên	48
 如日中天	Glu ri Gzung tian	48
 如日中天	Glu ri zhong Gtiên	48
@@ -243664,7 +243570,9 @@ use_preset_vocabulary: false
 如获至宝	ru huo zhi Gbau	31
 如获至宝	ru huo zhi bao	31
 如虎添翼	Geo Gfu Gtiên Gyêt	50
+如虎添翼	Geo Gfu Gtiên Wyit	50
 如虎添翼	Glu Gfu Gtiên Gyêt	50
+如虎添翼	Glu Gfu Gtiên Wyit	50
 如虎添翼	Glu Gfu Gtiên yi	50
 如虎添翼	Glu Gfu tian Gyêt	50
 如虎添翼	Glu Gfu tian yi	50
@@ -245369,7 +245277,7 @@ use_preset_vocabulary: false
 姜文	jiang wen	8
 姜日广	Gjiong Glet Gguong	31
 姜日广	Gjiong Glet guang	31
-姜日广	Gjiong Wnit Gguong	31
+姜日广	Gjiong Wniak Gguong	31
 姜日广	Gjiong ri Gguong	31
 姜日广	Gjiong ri guang	31
 姜日广	jiang Glet Gguong	31
@@ -252751,7 +252659,7 @@ use_preset_vocabulary: false
 安大略省	an da lve Gsên	48
 安大略省	an da lve sheng	48
 安奉日	Gngon Gfung Glet	28
-安奉日	Gngon Gfung Wnit	28
+安奉日	Gngon Gfung Wniak	28
 安奉日	Gngon Gfung ri	28
 安奉日	Gngon feng Glet	28
 安奉日	Gngon feng ri	28
@@ -253265,7 +253173,7 @@ use_preset_vocabulary: false
 安息	an Gxit	259
 安息	an xi	259
 安息日	Gngon Gxit Glet	32
-安息日	Gngon Gxit Wnit	32
+安息日	Gngon Gxit Wniak	32
 安息日	Gngon Gxit ri	32
 安息日	Gngon xi Glet	32
 安息日	Gngon xi ri	32
@@ -257043,10 +256951,10 @@ use_preset_vocabulary: false
 定数	ding Gsu	79
 定数	ding shu	79
 定日	Gtin Glet	21
-定日	Gtin Wnit	21
+定日	Gtin Wniak	21
 定日	Gtin ri	21
 定日	Wtiang Glet	21
-定日	Wtiang Wnit	21
+定日	Wtiang Wniak	21
 定日	ding Glet	21
 定日	ding ri	21
 定时	Gtin Gsï	292
@@ -259574,7 +259482,7 @@ use_preset_vocabulary: false
 宣传性	xuan chuan Gxin	10
 宣传性	xuan chuan xing	10
 宣传日	Gxyuon Gcon Glet	13
-宣传日	Gxyuon Gcon Wnit	13
+宣传日	Gxyuon Gcon Wniak	13
 宣传日	Gxyuon Gcon ri	13
 宣传日	Gxyuon chuan Glet	13
 宣传日	Gxyuon chuan ri	13
@@ -266994,7 +266902,10 @@ use_preset_vocabulary: false
 小心眼儿	xiao Gxin yan er	18
 小心眼儿	xiao xin yan er	18
 小心翼翼	Gxiêu Gxin Gyêt Gyêt	503
+小心翼翼	Gxiêu Gxin Gyêt Wyit	503
 小心翼翼	Gxiêu Gxin Gyêt yi	503
+小心翼翼	Gxiêu Gxin Wyit Gyêt	503
+小心翼翼	Gxiêu Gxin Wyit Wyit	503
 小心翼翼	Gxiêu Gxin yi Gyêt	503
 小心翼翼	Gxiêu Gxin yi yi	503
 小心翼翼	xiao Gxin Gyêt Gyêt	503
@@ -267219,7 +267130,7 @@ use_preset_vocabulary: false
 小旗	xiao qi	23
 小日子	Gxiêu Glet Gzï	10
 小日子	Gxiêu Glet zi	10
-小日子	Gxiêu Wnit Gzï	10
+小日子	Gxiêu Wniak Gzï	10
 小日子	Gxiêu ri Gzï	10
 小日子	Gxiêu ri zi	10
 小日子	xiao Glet Gzï	10
@@ -267994,6 +267905,7 @@ use_preset_vocabulary: false
 小群	xiao Gqyun	66
 小群	xiao qun	66
 小翼	Gxiêu Gyêt	10
+小翼	Gxiêu Wyit	10
 小翼	Gxiêu yi	10
 小翼	xiao Gyêt	10
 小翼	xiao yi	10
@@ -270595,7 +270507,7 @@ use_preset_vocabulary: false
 尼斯河	ni si he	8
 尼日利亚	Gni Glet Gli Gnga	435
 尼日利亚	Gni Glet Gli ya	435
-尼日利亚	Gni Wnit Gli Gnga	435
+尼日利亚	Gni Wniak Gli Gnga	435
 尼日利亚	Gni ri Gli Gnga	435
 尼日利亚	Gni ri Gli ya	435
 尼日利亚	ni ri li ya	435
@@ -270603,7 +270515,7 @@ use_preset_vocabulary: false
 尼日利亚政府	Gni Glet Gli Gnga zheng Gfu	9
 尼日利亚政府	Gni Glet Gli ya Gzen Gfu	9
 尼日利亚政府	Gni Glet Gli ya zheng Gfu	9
-尼日利亚政府	Gni Wnit Gli Gnga Gzen Gfu	9
+尼日利亚政府	Gni Wniak Gli Gnga Gzen Gfu	9
 尼日利亚政府	Gni ri Gli Gnga Gzen Gfu	9
 尼日利亚政府	Gni ri Gli Gnga zheng Gfu	9
 尼日利亚政府	Gni ri Gli ya Gzen Gfu	9
@@ -270611,7 +270523,7 @@ use_preset_vocabulary: false
 尼日利亚政府	ni ri li ya zheng fu	9
 尼日尔	Gni Glet Geo	248
 尼日尔	Gni Glet er	248
-尼日尔	Gni Wnit Geo	248
+尼日尔	Gni Wniak Geo	248
 尼日尔	Gni ri Geo	248
 尼日尔	Gni ri er	248
 尼日尔	ni ri er	248
@@ -270619,7 +270531,7 @@ use_preset_vocabulary: false
 尼日尔河	Gni Glet Geo he	105
 尼日尔河	Gni Glet er Gho	105
 尼日尔河	Gni Glet er he	105
-尼日尔河	Gni Wnit Geo Gho	105
+尼日尔河	Gni Wniak Geo Gho	105
 尼日尔河	Gni ri Geo Gho	105
 尼日尔河	Gni ri Geo he	105
 尼日尔河	Gni ri er Gho	105
@@ -271199,8 +271111,10 @@ use_preset_vocabulary: false
 尾羽	wei Gyu	93
 尾羽	wei yu	93
 尾翼	Gwi Gyêt	222
+尾翼	Gwi Wyit	222
 尾翼	Gwi yi	222
 尾翼	Wmi Gyêt	222
+尾翼	Wmi Wyit	222
 尾翼	wei Gyêt	222
 尾翼	wei yi	222
 尾蚴	Gwi Gyiu	27
@@ -274402,8 +274316,7 @@ use_preset_vocabulary: false
 屼	wu	5103
 屾	Gsen	5558
 屾	shen	5558
-屿	Gxyu	108351
-屿	yu	108351
+屿	Gyu	108351
 岁	Gsui	120000
 岁入	Gsui Glet	73
 岁入	Gsui Gluk	73
@@ -274649,9 +274562,8 @@ use_preset_vocabulary: false
 岛山	Gdau shan	22
 岛山	dao Gsan	22
 岛山	dao shan	22
-岛屿	Gdau Gxyu	26617
-岛屿	Gdau yu	26617
-岛屿	dao Gxyu	26617
+岛屿	Gdau Gyu	26617
+岛屿	dao Gyu	26617
 岛屿	dao yu	26617
 岛弧	Gdau Gfu	112
 岛弧	Gdau hu	112
@@ -277072,7 +276984,7 @@ use_preset_vocabulary: false
 工作文件	gong zuo wen Gqiên	9
 工作文件	gong zuo wen jian	9
 工作日	Ggung Gzok Glet	789
-工作日	Ggung Gzok Wnit	789
+工作日	Ggung Gzok Wniak	789
 工作日	Ggung Gzok ri	789
 工作日	Ggung zuo Glet	789
 工作日	Ggung zuo ri	789
@@ -278538,6 +278450,7 @@ use_preset_vocabulary: false
 左右派	zuo you Gpai	23
 左右派	zuo you pai	23
 左右翼	Gzo Gyiu Gyêt	22
+左右翼	Gzo Gyiu Wyit	22
 左右翼	Gzo Gyiu yi	22
 左右翼	Gzo you Gyêt	22
 左右翼	Gzo you yi	22
@@ -278891,6 +278804,7 @@ use_preset_vocabulary: false
 左美奈	zuo mei Glai	16
 左美奈	zuo mei nai	16
 左翼	Gzo Gyêt	640
+左翼	Gzo Wyit	640
 左翼	Gzo yi	640
 左翼	zuo Gyêt	640
 左翼	zuo yi	640
@@ -278902,6 +278816,7 @@ use_preset_vocabulary: false
 左翼文化运动	Gzo Gyêt wen Gfa Gyun dong	39
 左翼文化运动	Gzo Gyêt wen hua Gyun Gtung	39
 左翼文化运动	Gzo Gyêt wen hua Gyun dong	39
+左翼文化运动	Gzo Wyit Gwun Gfa Gyun Gtung	39
 左翼文化运动	Gzo yi Gwun Gfa Gyun Gtung	39
 左翼文化运动	Gzo yi Gwun Gfa Gyun dong	39
 左翼文化运动	Gzo yi Gwun hua Gyun Gtung	39
@@ -280165,9 +280080,9 @@ use_preset_vocabulary: false
 巴吉尔米	Gba ji er Gmi	14
 巴吉尔米	ba ji er mi	14
 巴吞鲁日	Gba Gtun Glu Glet	10
-巴吞鲁日	Gba Gtun Glu Wnit	10
+巴吞鲁日	Gba Gtun Glu Wniak	10
 巴吞鲁日	Gba Gtên Glu Glet	10
-巴吞鲁日	Gba Gtên Glu Wnit	10
+巴吞鲁日	Gba Gtên Glu Wniak	10
 巴吞鲁日	Gba Gtên Glu ri	10
 巴吞鲁日	Gba tun Glu Glet	10
 巴吞鲁日	Gba tun Glu ri	10
@@ -282115,7 +282030,7 @@ use_preset_vocabulary: false
 布鲁斯	Gbu Glu si	100
 布鲁斯	bu lu si	100
 布鲁日	Gbu Glu Glet	7
-布鲁日	Gbu Glu Wnit	7
+布鲁日	Gbu Glu Wniak	7
 布鲁日	Gbu Glu ri	7
 布鲁日	bu lu ri	7
 布鲁特	Gbu Glu Gtêt	15
@@ -282935,8 +282850,8 @@ use_preset_vocabulary: false
 帕日格	Gpa Glet Ggiêt	16
 帕日格	Gpa Glet Wgak	16
 帕日格	Gpa Glet ge	16
-帕日格	Gpa Wnit Ggiêt	16
-帕日格	Gpa Wnit Wgak	16
+帕日格	Gpa Wniak Ggiêt	16
+帕日格	Gpa Wniak Wgak	16
 帕日格	Gpa ri Ggiêt	16
 帕日格	Gpa ri ge	16
 帕日格	pa ri ge	16
@@ -286081,10 +285996,10 @@ use_preset_vocabulary: false
 平方英里	ping fang ying Gli	35
 平方英里	ping fang ying li	35
 平日	Gpin Glet	1952
-平日	Gpin Wnit	1952
+平日	Gpin Wniak	1952
 平日	Gpin ri	1952
 平日	Wpiang Glet	1952
-平日	Wpiang Wnit	1952
+平日	Wpiang Wniak	1952
 平日	ping Glet	1952
 平日	ping ri	1952
 平时	Gpin Gsï	3547
@@ -287196,7 +287111,7 @@ use_preset_vocabulary: false
 年月	nian Gnyuot	10917
 年月	nian yue	10917
 年月日	Gniên Gnyuot Glet	32
-年月日	Gniên Gnyuot Wnit	32
+年月日	Gniên Gnyuot Wniak	32
 年月日	Gniên Gnyuot ri	32
 年月日	Gniên yue Glet	32
 年月日	Gniên yue ri	32
@@ -287224,7 +287139,7 @@ use_preset_vocabulary: false
 年楚河	nian chu Gho	20
 年楚河	nian chu he	20
 年深日久	Gniên Gsen Glet Gjiu	45
-年深日久	Gniên Gsen Wnit Gjiu	45
+年深日久	Gniên Gsen Wniak Gjiu	45
 年深日久	Gniên Gsen ri Gjiu	45
 年深日久	Gniên shen Glet Gjiu	45
 年深日久	Gniên shen ri Gjiu	45
@@ -290810,15 +290725,24 @@ use_preset_vocabulary: false
 应招	Wngiên Gzêu	11
 应招	ying Gzêu	11
 应招	ying zhao	11
-应接不暇	Gyin Gjiêt Gbuk Gxia	47
-应接不暇	Gyin Gjiêt bu Gxia	47
-应接不暇	Gyin jie Gbuk Gxia	47
-应接不暇	Gyin jie bu Gxia	47
-应接不暇	Wngiên Gjiêt Gbuk Gxia	47
-应接不暇	ying Gjiêt Gbuk Gxia	47
-应接不暇	ying Gjiêt bu Gxia	47
-应接不暇	ying jie Gbuk Gxia	47
-应接不暇	ying jie bu Gxia	47
+应接不暇	Gyin Gjiêt Gbuk Gha	47
+应接不暇	Gyin Gjiêt Gbuk Wxia	47
+应接不暇	Gyin Gjiêt Gbuk xia	47
+应接不暇	Gyin Gjiêt bu Gha	47
+应接不暇	Gyin Gjiêt bu xia	47
+应接不暇	Gyin jie Gbuk Gha	47
+应接不暇	Gyin jie Gbuk xia	47
+应接不暇	Gyin jie bu Gha	47
+应接不暇	Gyin jie bu xia	47
+应接不暇	Wngiên Gjiêt Gbuk Gha	47
+应接不暇	Wngiên Gjiêt Gbuk Wxia	47
+应接不暇	ying Gjiêt Gbuk Gha	47
+应接不暇	ying Gjiêt Gbuk xia	47
+应接不暇	ying Gjiêt bu Gha	47
+应接不暇	ying Gjiêt bu xia	47
+应接不暇	ying jie Gbuk Gha	47
+应接不暇	ying jie Gbuk xia	47
+应接不暇	ying jie bu Gha	47
 应接不暇	ying jie bu xia	47
 应收	Gyin Gseu	101
 应收	Gyin Gxiu	101
@@ -291869,7 +291793,7 @@ use_preset_vocabulary: false
 度数	du Gsu	44
 度数	du shu	44
 度日	Gtu Glet	136
-度日	Gtu Wnit	136
+度日	Gtu Wniak	136
 度日	Gtu ri	136
 度日	du Glet	136
 度日	du ri	136
@@ -291878,8 +291802,8 @@ use_preset_vocabulary: false
 度日如年	Gtu Glet Glu nian	36
 度日如年	Gtu Glet ru Gniên	36
 度日如年	Gtu Glet ru nian	36
-度日如年	Gtu Wnit Geo Gniên	36
-度日如年	Gtu Wnit Glu Gniên	36
+度日如年	Gtu Wniak Geo Gniên	36
+度日如年	Gtu Wniak Glu Gniên	36
 度日如年	Gtu ri Glu Gniên	36
 度日如年	Gtu ri Glu nian	36
 度日如年	Gtu ri ru Gniên	36
@@ -292900,12 +292824,13 @@ use_preset_vocabulary: false
 廖自砺	liao Gcï Gli	30
 廖自砺	liao zi Gli	30
 廖自砺	liao zi li	30
-廖萦卫	Gliêu Gyang Gwi	40
-廖萦卫	Gliêu Gyang wei	40
+廖萦卫	Gliêu Gyin Gwi	40
+廖萦卫	Gliêu Gyin wei	40
+廖萦卫	Gliêu Wyang Gwi	40
 廖萦卫	Gliêu ying Gwi	40
 廖萦卫	Gliêu ying wei	40
-廖萦卫	liao Gyang Gwi	40
-廖萦卫	liao Gyang wei	40
+廖萦卫	liao Gyin Gwi	40
+廖萦卫	liao Gyin wei	40
 廖萦卫	liao ying Gwi	40
 廖萦卫	liao ying wei	40
 廖锡龙	Gliêu Gxik Glung	116
@@ -294028,7 +293953,7 @@ use_preset_vocabulary: false
 廿三	nian Gsan	17
 廿三	nian san	17
 廿九日	Gniên Gjiu Glet	7
-廿九日	Gniên Gjiu Wnit	7
+廿九日	Gniên Gjiu Wniak	7
 廿九日	Gniên Gjiu ri	7
 廿九日	nian Gjiu Glet	7
 廿九日	nian Gjiu ri	7
@@ -294046,7 +293971,7 @@ use_preset_vocabulary: false
 廿八	nian Gbat	29
 廿八	nian ba	29
 廿六日	Gniên Gliuk Glet	13
-廿六日	Gniên Gliuk Wnit	13
+廿六日	Gniên Gliuk Wniak	13
 廿六日	Gniên Gliuk ri	13
 廿六日	Gniên liu Glet	13
 廿六日	Gniên liu ri	13
@@ -294567,7 +294492,7 @@ use_preset_vocabulary: false
 开放性	Gkai fang xing	90
 开放性	kai fang xing	90
 开放日	Gkai Gfong Glet	64
-开放日	Gkai Gfong Wnit	64
+开放日	Gkai Gfong Wniak	64
 开放日	Gkai Gfong ri	64
 开放日	Gkai fang Glet	64
 开放日	Gkai fang ri	64
@@ -296874,6 +296799,7 @@ use_preset_vocabulary: false
 张冠李戴	zhang guan Gli Gdai	25
 张冠李戴	zhang guan li dai	25
 张凤翼	Gzong Gfung Gyêt	8
+张凤翼	Gzong Gfung Wyit	8
 张凤翼	Gzong Gfung yi	8
 张凤翼	Gzong feng Gyêt	8
 张凤翼	Gzong feng yi	8
@@ -297241,6 +297167,7 @@ use_preset_vocabulary: false
 张天禄	zhang tian Gluk	15
 张天禄	zhang tian lu	15
 张天翼	Gzong Gtiên Gyêt	18
+张天翼	Gzong Gtiên Wyit	18
 张天翼	Gzong Gtiên yi	18
 张天翼	Gzong tian Gyêt	18
 张天翼	Gzong tian yi	18
@@ -298743,6 +298670,7 @@ use_preset_vocabulary: false
 张翠山	zhang cui shan	915
 张翼德	Gzong Gyêt Gdêt	17
 张翼德	Gzong Gyêt de	17
+张翼德	Gzong Wyit Gdêt	17
 张翼德	Gzong yi Gdêt	17
 张翼德	Gzong yi de	17
 张翼德	zhang Gyêt Gdêt	17
@@ -301076,7 +301004,6 @@ use_preset_vocabulary: false
 当断不断	dang duan bu Gdon	12
 当断不断	dang duan bu duan	12
 当日	Gdong Gnit	2031
-当日	Gdong Wlet	2031
 当日	Gdong ri	2031
 当日	dang Gnit	2031
 当日	dang ri	2031
@@ -302849,7 +302776,7 @@ use_preset_vocabulary: false
 往往	wang Gwong	12443
 往往	wang wang	12443
 往日	Gwong Glet	719
-往日	Gwong Wnit	719
+往日	Gwong Wniak	719
 往日	Gwong ri	719
 往日	wang Glet	719
 往日	wang ri	719
@@ -308473,7 +308400,7 @@ use_preset_vocabulary: false
 忌惮	ji Gtan	308
 忌惮	ji dan	308
 忌日	Gqi Glet	28
-忌日	Gqi Wnit	28
+忌日	Gqi Wniak	28
 忌日	Gqi ri	28
 忌日	ji Glet	28
 忌日	ji ri	28
@@ -311107,14 +311034,22 @@ use_preset_vocabulary: false
 急不可耐	ji bu Gko nai	41
 急不可耐	ji bu ke Glai	41
 急不可耐	ji bu ke nai	41
-急不暇择	Gjit Gbuk Gxia Gzek	16
-急不暇择	Gjit Gbuk Gxia ze	16
-急不暇择	Gjit bu Gxia Gzek	16
-急不暇择	Gjit bu Gxia ze	16
-急不暇择	ji Gbuk Gxia Gzek	16
-急不暇择	ji Gbuk Gxia ze	16
-急不暇择	ji bu Gxia Gzek	16
-急不暇择	ji bu Gxia ze	16
+急不暇择	Gjit Gbuk Gha Gzek	16
+急不暇择	Gjit Gbuk Gha ze	16
+急不暇择	Gjit Gbuk Wxia Gzek	16
+急不暇择	Gjit Gbuk xia Gzek	16
+急不暇择	Gjit Gbuk xia ze	16
+急不暇择	Gjit bu Gha Gzek	16
+急不暇择	Gjit bu Gha ze	16
+急不暇择	Gjit bu xia Gzek	16
+急不暇择	Gjit bu xia ze	16
+急不暇择	ji Gbuk Gha Gzek	16
+急不暇择	ji Gbuk Gha ze	16
+急不暇择	ji Gbuk xia Gzek	16
+急不暇择	ji Gbuk xia ze	16
+急不暇择	ji bu Gha Gzek	16
+急不暇择	ji bu Gha ze	16
+急不暇择	ji bu xia Gzek	16
 急不暇择	ji bu xia ze	16
 急中生智	Gjit Gzung Gsên Gzï	50
 急中生智	Gjit Gzung Gsên zhi	50
@@ -317606,7 +317541,7 @@ use_preset_vocabulary: false
 惶惶	huang Gfong	42
 惶惶	huang huang	42
 惶惶不可终日	Gfong Gfong Gbuk Gko Gzung Glet	42
-惶惶不可终日	Gfong Gfong Gbuk Gko Gzung Wnit	42
+惶惶不可终日	Gfong Gfong Gbuk Gko Gzung Wniak	42
 惶惶不可终日	Gfong Gfong Gbuk Gko Gzung ri	42
 惶惶不可终日	Gfong Gfong Gbuk Gko zhong Glet	42
 惶惶不可终日	Gfong Gfong Gbuk Gko zhong ri	42
@@ -321371,10 +321306,10 @@ use_preset_vocabulary: false
 成方圆	cheng fang Gyuon	10
 成方圆	cheng fang yuan	10
 成日	Gcen Glet	46
-成日	Gcen Wnit	46
+成日	Gcen Wniak	46
 成日	Gcen ri	46
 成日	Wsang Glet	46
-成日	Wsang Wnit	46
+成日	Wsang Wniak	46
 成日	cheng Glet	46
 成日	cheng ri	46
 成昆线	Gcen Gkun Gxiên	8
@@ -323171,7 +323106,7 @@ use_preset_vocabulary: false
 截止	jie Gzï	2547
 截止	jie zhi	2547
 截止日	Gjiêk Gzï Glet	7
-截止日	Gjiêk Gzï Wnit	7
+截止日	Gjiêk Gzï Wniak	7
 截止日	Gjiêk Gzï ri	7
 截止日	Gjiêk zhi Glet	7
 截止日	Gjiêk zhi ri	7
@@ -325687,6 +325622,7 @@ use_preset_vocabulary: false
 扑空	pu Gkung	33
 扑空	pu kong	33
 扑翼机	Gpuk Gyêt Gji	9
+扑翼机	Gpuk Wyit Gji	9
 扑翼机	Gpuk yi Gji	9
 扑翼机	pu Gyêt Gji	9
 扑翼机	pu yi Gji	9
@@ -330703,7 +330639,7 @@ use_preset_vocabulary: false
 抗敌	kang Gtit	688
 抗敌	kang di	688
 抗日	Gkong Glet	5260
-抗日	Gkong Wnit	5260
+抗日	Gkong Wniak	5260
 抗日	Gkong ri	5260
 抗日	kang Glet	5260
 抗日	kang ri	5260
@@ -330723,7 +330659,7 @@ use_preset_vocabulary: false
 抗日军政大学	Gkong Glet jun zheng Gtai xue	42
 抗日军政大学	Gkong Glet jun zheng da Ghok	42
 抗日军政大学	Gkong Glet jun zheng da xue	42
-抗日军政大学	Gkong Wnit Gjyun Gzen Gtai Ghok	42
+抗日军政大学	Gkong Wniak Gjyun Gzen Gtai Ghok	42
 抗日军政大学	Gkong ri Gjyun Gzen Gtai Ghok	42
 抗日军政大学	Gkong ri Gjyun Gzen Gtai xue	42
 抗日军政大学	Gkong ri Gjyun Gzen da Ghok	42
@@ -330777,8 +330713,8 @@ use_preset_vocabulary: false
 抗日战争	Gkong Glet Gzên zheng	2153
 抗日战争	Gkong Glet zhan Gzên	2153
 抗日战争	Gkong Glet zhan zheng	2153
-抗日战争	Gkong Wnit Gzên Gzên	2153
-抗日战争	Gkong Wnit Gzên Wzang	2153
+抗日战争	Gkong Wniak Gzên Gzên	2153
+抗日战争	Gkong Wniak Gzên Wzang	2153
 抗日战争	Gkong ri Gzên Gzên	2153
 抗日战争	Gkong ri Gzên zheng	2153
 抗日战争	Gkong ri zhan Gzên	2153
@@ -330793,7 +330729,7 @@ use_preset_vocabulary: false
 抗日战争	kang ri zhan zheng	2153
 抗日救亡	Gkong Glet Gjiu Gwong	493
 抗日救亡	Gkong Glet Gjiu wang	493
-抗日救亡	Gkong Wnit Gjiu Gwong	493
+抗日救亡	Gkong Wniak Gjiu Gwong	493
 抗日救亡	Gkong ri Gjiu Gwong	493
 抗日救亡	Gkong ri Gjiu wang	493
 抗日救亡	kang Glet Gjiu Gwong	493
@@ -330805,7 +330741,7 @@ use_preset_vocabulary: false
 抗日救亡运动	Gkong Glet Gjiu Gwong Gyun dong	259
 抗日救亡运动	Gkong Glet Gjiu wang Gyun Gtung	259
 抗日救亡运动	Gkong Glet Gjiu wang Gyun dong	259
-抗日救亡运动	Gkong Wnit Gjiu Gwong Gyun Gtung	259
+抗日救亡运动	Gkong Wniak Gjiu Gwong Gyun Gtung	259
 抗日救亡运动	Gkong ri Gjiu Gwong Gyun Gtung	259
 抗日救亡运动	Gkong ri Gjiu Gwong Gyun dong	259
 抗日救亡运动	Gkong ri Gjiu wang Gyun Gtung	259
@@ -330820,7 +330756,7 @@ use_preset_vocabulary: false
 抗日救亡运动	kang ri Gjiu wang Gyun dong	259
 抗日救亡运动	kang ri jiu wang yun dong	259
 抗日民族统一战线	Gkong Glet Gmin Gcuk Gtung Gyit Gzên Gxiên	291
-抗日民族统一战线	Gkong Wnit Gmin Gcuk Gtung Gyit Gzên Gxiên	291
+抗日民族统一战线	Gkong Wniak Gmin Gcuk Gtung Gyit Gzên Gxiên	291
 抗日民族统一战线	kang ri min zu tong yi zhan xian	291
 抗日红军大学	Gkong Glet Gfung Gjyun Gtai Ghok	11
 抗日红军大学	Gkong Glet Gfung Gjyun Gtai xue	11
@@ -330838,7 +330774,7 @@ use_preset_vocabulary: false
 抗日红军大学	Gkong Glet hong jun Gtai xue	11
 抗日红军大学	Gkong Glet hong jun da Ghok	11
 抗日红军大学	Gkong Glet hong jun da xue	11
-抗日红军大学	Gkong Wnit Gfung Gjyun Gtai Ghok	11
+抗日红军大学	Gkong Wniak Gfung Gjyun Gtai Ghok	11
 抗日红军大学	Gkong ri Gfung Gjyun Gtai Ghok	11
 抗日红军大学	Gkong ri Gfung Gjyun Gtai xue	11
 抗日红军大学	Gkong ri Gfung Gjyun da Ghok	11
@@ -332726,10 +332662,12 @@ use_preset_vocabulary: false
 披红挂彩	Wpiê Gfung Ggua Gcai	8
 披红挂彩	pi hong gua cai	8
 披肝沥胆	Gpi Ggon Glit Gdan	14
+披肝沥胆	Gpi Ggon Wliak Gdan	14
 披肝沥胆	Gpi Ggon li Gdan	14
 披肝沥胆	Gpi gan Glit Gdan	14
 披肝沥胆	Gpi gan li Gdan	14
 披肝沥胆	Wpiê Ggon Glit Gdan	14
+披肝沥胆	Wpiê Ggon Wliak Gdan	14
 披肝沥胆	pi gan li dan	14
 披肩	Gpi Gjiên	71
 披肩	Gpi jian	71
@@ -336377,7 +336315,7 @@ use_preset_vocabulary: false
 拨乱反正	bo luan Gfan zheng	495
 拨乱反正	bo luan fan zheng	495
 拨云见日	Gbot Gyun Gjiên Glet	22
-拨云见日	Gbot Gyun Gjiên Wnit	22
+拨云见日	Gbot Gyun Gjiên Wniak	22
 拨云见日	Gbot Gyun Gjiên ri	22
 拨云见日	Gbot Gyun jian Glet	22
 拨云见日	Gbot Gyun jian ri	22
@@ -336506,7 +336444,7 @@ use_preset_vocabulary: false
 择婿	ze Gxyu	11
 择婿	ze xu	11
 择日	Gzek Glet	50
-择日	Gzek Wnit	50
+择日	Gzek Wniak	50
 择日	Gzek ri	50
 择日	ze Glet	50
 择日	ze ri	50
@@ -337148,6 +337086,7 @@ use_preset_vocabulary: false
 持枪	Gcï qiang	104
 持枪	chi Gqiong	104
 持枪	chi qiang	104
+持械	Gcï Ggai	13
 持械	Gcï Gkai	13
 持械	Gcï xie	13
 持械	chi Gkai	13
@@ -337814,8 +337753,8 @@ use_preset_vocabulary: false
 指日可下	Gzï Glet Gko xia	8
 指日可下	Gzï Glet ke Gha	8
 指日可下	Gzï Glet ke xia	8
-指日可下	Gzï Wnit Gko Gha	8
-指日可下	Gzï Wnit Gko Wga	8
+指日可下	Gzï Wniak Gko Gha	8
+指日可下	Gzï Wniak Gko Wga	8
 指日可下	Gzï ri Gko Gha	8
 指日可下	Gzï ri Gko xia	8
 指日可下	Gzï ri ke Gha	8
@@ -337832,7 +337771,7 @@ use_preset_vocabulary: false
 指日可待	Gzï Glet Gko dai	78
 指日可待	Gzï Glet ke Gtai	78
 指日可待	Gzï Glet ke dai	78
-指日可待	Gzï Wnit Gko Gtai	78
+指日可待	Gzï Wniak Gko Gtai	78
 指日可待	Gzï ri Gko Gtai	78
 指日可待	Gzï ri Gko dai	78
 指日可待	Gzï ri ke Gtai	78
@@ -339284,6 +339223,7 @@ use_preset_vocabulary: false
 振振有辞	zhen zhen you Gcï	12
 振振有辞	zhen zhen you ci	12
 振翼	Gzen Gyêt	8
+振翼	Gzen Wyit	8
 振翼	Gzen yi	8
 振翼	zhen Gyêt	8
 振翼	zhen yi	8
@@ -342008,7 +341948,7 @@ use_preset_vocabulary: false
 接待户	jie dai Gfu	29
 接待户	jie dai hu	29
 接待日	Gjiêt Gtai Glet	262
-接待日	Gjiêt Gtai Wnit	262
+接待日	Gjiêt Gtai Wniak	262
 接待日	Gjiêt Gtai ri	262
 接待日	Gjiêt dai Glet	262
 接待日	Gjiêt dai ri	262
@@ -344243,6 +344183,7 @@ use_preset_vocabulary: false
 搅拌机	jiao ban Gji	10
 搅拌机	jiao ban ji	10
 搅浑	Ggau Gfen	11
+搅浑	Ggau Wwun	11
 搅浑	Ggau hun	11
 搅浑	jiao Gfen	11
 搅浑	jiao hun	11
@@ -348464,7 +348405,6 @@ use_preset_vocabulary: false
 改掉	Ggai diao	25024
 改掉	gai diao	25024
 改日	Ggai Gnit	100107
-改日	Ggai Wlet	100107
 改日	Ggai ri	100107
 改日	gai ri	100107
 改朝换代	Ggai Gcêu Gwon Gtai	62
@@ -353424,10 +353364,10 @@ use_preset_vocabulary: false
 数十斤	shu shi Gjin	12
 数十斤	shu shi jin	12
 数十日	Gsu Gset Glet	17
-数十日	Gsu Gset Wnit	17
+数十日	Gsu Gset Wniak	17
 数十日	Gsu Gset ri	17
 数十日	Gsu Wxit Glet	17
-数十日	Gsu Wxit Wnit	17
+数十日	Gsu Wxit Wniak	17
 数十日	Gsu shi Glet	17
 数十日	Gsu shi ri	17
 数十日	shu Gset Glet	17
@@ -354282,7 +354222,7 @@ use_preset_vocabulary: false
 数斗	shu Gdêu	9
 数斗	shu dou	9
 数日	Gsu Glet	785
-数日	Gsu Wnit	785
+数日	Gsu Wniak	785
 数日	Gsu ri	785
 数日	shu Glet	785
 数日	shu ri	785
@@ -355288,19 +355228,17 @@ use_preset_vocabulary: false
 整整齐齐	zheng zheng Gqi Gqi	175
 整整齐齐	zheng zheng qi qi	175
 整日	Gzen Gnit	270
-整日	Gzen Wlet	270
 整日	Gzen ri	270
 整日	Wzang Gnit	270
-整日	Wzang Wlet	270
 整日	zheng Gnit	270
 整日	zheng ri	270
 整日价	Gzen Glet Gga	43
 整日价	Gzen Glet jia	43
-整日价	Gzen Wnit Gga	43
+整日价	Gzen Wniak Gga	43
 整日价	Gzen ri Gga	43
 整日价	Gzen ri jia	43
 整日价	Wzang Glet Gga	43
-整日价	Wzang Wnit Gga	43
+整日价	Wzang Wniak Gga	43
 整日价	zheng Glet Gga	43
 整日价	zheng Glet jia	43
 整日价	zheng ri Gga	43
@@ -360830,7 +360768,7 @@ use_preset_vocabulary: false
 新新人类	Gxin Gxin ren lei	9
 新新人类	xin xin ren lei	9
 新日	Gxin Glet	7
-新日	Gxin Wnit	7
+新日	Gxin Wniak	7
 新日	Gxin ri	7
 新日	xin ri	7
 新旧	Gxin Gqiu	211
@@ -363674,8 +363612,10 @@ use_preset_vocabulary: false
 旋涡	xuan Gwo	245
 旋涡	xuan wo	245
 旋翼	Gqyuon Gyêt	100
+旋翼	Gqyuon Wyit	100
 旋翼	Gqyuon yi	100
 旋翼	Wxyuon Gyêt	100
+旋翼	Wxyuon Wyit	100
 旋翼	xuan Gyêt	100
 旋翼	xuan yi	100
 旋耕	Gqyuon Ggang	8
@@ -365156,7 +365096,7 @@ use_preset_vocabulary: false
 无方	Gwu fang	32
 无方	wu fang	32
 无日	Gwu Glet	51
-无日	Gwu Wnit	51
+无日	Gwu Wniak	51
 无日	Gwu ri	51
 无日	wu ri	51
 无时无刻	Gwu Gsï Gwu Gkiêt	78
@@ -365169,7 +365109,10 @@ use_preset_vocabulary: false
 无明	Gwu Wmiang	14
 无明	Gwu ming	14
 无明	wu ming	14
-无暇	Gwu Gxia	263
+无暇	Gwu Gha	263
+无暇	Gwu Wxia	263
+无暇	Gwu xia	263
+无暇	wu xia	263
 无望	Gwu Gwong	213
 无望	Gwu Wmong	213
 无望	Gwu wang	213
@@ -366044,14 +365987,13 @@ use_preset_vocabulary: false
 日	ri	200000
 日上	Gnit Gsong	125000
 日上	Gnit shang	125000
-日上	Wlet Gsong	125000
 日上	ri Gsong	125000
 日上	ri shang	125000
 日上三竿	Glet Gsong Gsan Ggon	14
 日上三竿	Glet Gsong Gsan gan	14
 日上三竿	Glet shang Gsan Ggon	14
 日上三竿	Glet shang Gsan gan	14
-日上三竿	Wnit Gsong Gsan Ggon	14
+日上三竿	Wniak Gsong Gsan Ggon	14
 日上三竿	ri Gsong Gsan Ggon	14
 日上三竿	ri Gsong Gsan gan	14
 日上三竿	ri shang Gsan Ggon	14
@@ -366059,7 +366001,7 @@ use_preset_vocabulary: false
 日上三竿	ri shang san gan	14
 日丹诺	Glet Gdan Glok	25
 日丹诺	Glet Gdan nuo	25
-日丹诺	Wnit Gdan Glok	25
+日丹诺	Wniak Gdan Glok	25
 日丹诺	ri Gdan Glok	25
 日丹诺	ri Gdan nuo	25
 日丹诺	ri dan nuo	25
@@ -366067,7 +366009,7 @@ use_preset_vocabulary: false
 日久天长	Glet Gjiu Gtiên chang	20
 日久天长	Glet Gjiu tian Gcong	20
 日久天长	Glet Gjiu tian chang	20
-日久天长	Wnit Gjiu Gtiên Gcong	20
+日久天长	Wniak Gjiu Gtiên Gcong	20
 日久天长	ri Gjiu Gtiên Gcong	20
 日久天长	ri Gjiu Gtiên chang	20
 日久天长	ri Gjiu tian Gcong	20
@@ -366078,8 +366020,8 @@ use_preset_vocabulary: false
 日久见人心	Glet Gjiu Gjiên ren Gxin	13
 日久见人心	Glet Gjiu jian Gnin Gxin	13
 日久见人心	Glet Gjiu jian ren Gxin	13
-日久见人心	Wnit Gjiu Gjiên Gnin Gxin	13
-日久见人心	Wnit Gjiu Gjiên Wlen Gxin	13
+日久见人心	Wniak Gjiu Gjiên Gnin Gxin	13
+日久见人心	Wniak Gjiu Gjiên Wlen Gxin	13
 日久见人心	ri Gjiu Gjiên Gnin Gxin	13
 日久见人心	ri Gjiu Gjiên ren Gxin	13
 日久见人心	ri Gjiu jian Gnin Gxin	13
@@ -366087,44 +366029,44 @@ use_preset_vocabulary: false
 日久见人心	ri jiu jian ren xin	13
 日产	Glet Gcan	65
 日产	Glet chan	65
-日产	Wnit Gcan	65
+日产	Wniak Gcan	65
 日产	ri Gcan	65
 日产	ri chan	65
 日产量	Glet Gcan Gliong	44
 日产量	Glet Gcan liang	44
 日产量	Glet chan Gliong	44
 日产量	Glet chan liang	44
-日产量	Wnit Gcan Gliong	44
+日产量	Wniak Gcan Gliong	44
 日产量	ri Gcan Gliong	44
 日产量	ri Gcan liang	44
 日产量	ri chan Gliong	44
 日产量	ri chan liang	44
 日以继夜	Glet Gyi Gji Gya	22
 日以继夜	Glet Gyi Gji ye	22
-日以继夜	Wnit Gyi Gji Gya	22
+日以继夜	Wniak Gyi Gji Gya	22
 日以继夜	ri Gyi Gji Gya	22
 日以继夜	ri Gyi Gji ye	22
 日以继夜	ri yi ji ye	22
 日伪	Glet Gwi	94
 日伪	Glet wei	94
-日伪	Wnit Gwi	94
+日伪	Wniak Gwi	94
 日伪	ri Gwi	94
 日伪	ri wei	94
 日元	Glet Gyuên	544
 日元	Glet yuan	544
-日元	Wnit Gyuên	544
+日元	Wniak Gyuên	544
 日元	ri Gyuên	544
 日元	ri yuan	544
 日光	Glet Gguong	316
 日光	Glet guang	316
-日光	Wnit Gguong	316
+日光	Wniak Gguong	316
 日光	ri Gguong	316
 日光	ri guang	316
 日光浴	Glet Gguong Gniuk	43
 日光浴	Glet Gguong yu	43
 日光浴	Glet guang Gniuk	43
 日光浴	Glet guang yu	43
-日光浴	Wnit Gguong Gniuk	43
+日光浴	Wniak Gguong Gniuk	43
 日光浴	ri Gguong Gniuk	43
 日光浴	ri Gguong yu	43
 日光浴	ri guang Gniuk	43
@@ -366133,7 +366075,7 @@ use_preset_vocabulary: false
 日光灯	Glet Gguong deng	23
 日光灯	Glet guang Gdên	23
 日光灯	Glet guang deng	23
-日光灯	Wnit Gguong Gdên	23
+日光灯	Wniak Gguong Gdên	23
 日光灯	ri Gguong Gdên	23
 日光灯	ri Gguong deng	23
 日光灯	ri guang Gdên	23
@@ -366142,31 +366084,31 @@ use_preset_vocabulary: false
 日全食	Glet Gqyuon shi	42
 日全食	Glet quan Gsïk	42
 日全食	Glet quan shi	42
-日全食	Wnit Gqyuon Gsïk	42
+日全食	Wniak Gqyuon Gsïk	42
 日全食	ri Gqyuon Gsïk	42
 日全食	ri Gqyuon shi	42
 日全食	ri quan Gsïk	42
 日全食	ri quan shi	42
 日公	Glet Ggung	8
 日公	Glet gong	8
-日公	Wnit Ggung	8
+日公	Wniak Ggung	8
 日公	ri Ggung	8
 日公	ri gong	8
 日共	Glet Gkung	33
 日共	Glet Wqiung	33
 日共	Glet gong	33
-日共	Wnit Gkung	33
-日共	Wnit Wqiung	33
+日共	Wniak Gkung	33
+日共	Wniak Wqiung	33
 日共	ri Gkung	33
 日共	ri gong	33
 日兴	Glet Gxin	44
 日兴	Glet xing	44
-日兴	Wnit Gxin	44
+日兴	Wniak Gxin	44
 日兴	ri Gxin	44
 日兴	ri xing	44
 日内瓦	Glet Glui Gwa	444
 日内瓦	Glet nei Gwa	444
-日内瓦	Wnit Glui Gwa	444
+日内瓦	Wniak Glui Gwa	444
 日内瓦	ri Glui Gwa	444
 日内瓦	ri nei Gwa	444
 日内瓦	ri nei wa	444
@@ -366178,7 +366120,7 @@ use_preset_vocabulary: false
 日内瓦大学	Glet nei Gwa Gtai xue	25
 日内瓦大学	Glet nei Gwa da Ghok	25
 日内瓦大学	Glet nei Gwa da xue	25
-日内瓦大学	Wnit Glui Gwa Gtai Ghok	25
+日内瓦大学	Wniak Glui Gwa Gtai Ghok	25
 日内瓦大学	ri Glui Gwa Gtai Ghok	25
 日内瓦大学	ri Glui Gwa Gtai xue	25
 日内瓦大学	ri Glui Gwa da Ghok	25
@@ -366193,8 +366135,8 @@ use_preset_vocabulary: false
 日内瓦湖	Glet Glui Gwa hu	18
 日内瓦湖	Glet nei Gwa Gfu	18
 日内瓦湖	Glet nei Gwa hu	18
-日内瓦湖	Wnit Glui Gwa Gfu	18
-日内瓦湖	Wnit Glui Gwa Gwu	18
+日内瓦湖	Wniak Glui Gwa Gfu	18
+日内瓦湖	Wniak Glui Gwa Gwu	18
 日内瓦湖	ri Glui Gwa Gfu	18
 日内瓦湖	ri Glui Gwa hu	18
 日内瓦湖	ri nei Gwa Gfu	18
@@ -366202,17 +366144,17 @@ use_preset_vocabulary: false
 日内瓦湖	ri nei wa hu	18
 日冕	Glet Gmiên	37
 日冕	Glet mian	37
-日冕	Wnit Gmiên	37
+日冕	Wniak Gmiên	37
 日冕	ri Gmiên	37
 日冕	ri mian	37
 日军	Glet Gjyun	3377
 日军	Glet jun	3377
-日军	Wnit Gjyun	3377
+日军	Wniak Gjyun	3377
 日军	ri Gjyun	3377
 日军	ri jun	3377
 日出	Glet Gcuk	394
 日出	Glet chu	394
-日出	Wnit Gcuk	394
+日出	Wniak Gcuk	394
 日出	ri Gcuk	394
 日出	ri chu	394
 日出而作	Glet Gcuk Geo Gzok	14
@@ -366223,7 +366165,7 @@ use_preset_vocabulary: false
 日出而作	Glet chu Geo zuo	14
 日出而作	Glet chu er Gzok	14
 日出而作	Glet chu er zuo	14
-日出而作	Wnit Gcuk Geo Gzok	14
+日出而作	Wniak Gcuk Geo Gzok	14
 日出而作	ri Gcuk Geo Gzok	14
 日出而作	ri Gcuk Geo zuo	14
 日出而作	ri Gcuk er Gzok	14
@@ -366234,53 +366176,53 @@ use_preset_vocabulary: false
 日出而作	ri chu er zuo	14
 日刊	Glet Gkon	10
 日刊	Glet kan	10
-日刊	Wnit Gkon	10
+日刊	Wniak Gkon	10
 日刊	ri Gkon	10
 日刊	ri kan	10
 日前	Glet Gqiên	2144
 日前	Glet qian	2144
-日前	Wnit Gqiên	2144
+日前	Wniak Gqiên	2144
 日前	ri Gqiên	2144
 日前	ri qian	2144
 日剧	Glet Gjyu	8
 日剧	Glet ju	8
-日剧	Wnit Gjyu	8
+日剧	Wniak Gjyu	8
 日剧	ri Gjyu	8
 日剧	ri ju	8
 日化	Glet Gfa	43
 日化	Glet hua	43
-日化	Wnit Gfa	43
+日化	Wniak Gfa	43
 日化	ri Gfa	43
 日化	ri hua	43
 日升昌	Glet Gsen Gcong	15
 日升昌	Glet Gsen chang	15
 日升昌	Glet sheng Gcong	15
 日升昌	Glet sheng chang	15
-日升昌	Wnit Gsen Gcong	15
+日升昌	Wniak Gsen Gcong	15
 日升昌	ri Gsen Gcong	15
 日升昌	ri Gsen chang	15
 日升昌	ri sheng Gcong	15
 日升昌	ri sheng chang	15
 日历	Glet Glit	1125
 日历	Glet li	1125
-日历	Wnit Glit	1125
+日历	Wniak Glit	1125
 日历	ri Glit	1125
 日历	ri li	1125
 日后	Glet Ghêu	1384
 日后	Glet hou	1384
-日后	Wnit Ghêu	1384
+日后	Wniak Ghêu	1384
 日后	ri Ghêu	1384
 日后	ri hou	1384
 日商	Glet Gsong	21
 日商	Glet shang	21
-日商	Wnit Gsong	21
+日商	Wniak Gsong	21
 日商	ri Gsong	21
 日商	ri shang	21
 日喀则	Glet Gkiêt Gzêt	67
 日喀则	Glet Gkiêt ze	67
 日喀则	Glet ka Gzêt	67
 日喀则	Glet ka ze	67
-日喀则	Wnit Gkiêt Gzêt	67
+日喀则	Wniak Gkiêt Gzêt	67
 日喀则	ri Gkiêt Gzêt	67
 日喀则	ri Gkiêt ze	67
 日喀则	ri ka Gzêt	67
@@ -366301,7 +366243,7 @@ use_preset_vocabulary: false
 日喀则地区	Glet ka ze Gti qu	14
 日喀则地区	Glet ka ze di Gqyu	14
 日喀则地区	Glet ka ze di qu	14
-日喀则地区	Wnit Gkiêt Gzêt Gti Gqyu	14
+日喀则地区	Wniak Gkiêt Gzêt Gti Gqyu	14
 日喀则地区	ri Gkiêt Gzêt Gti Gqyu	14
 日喀则地区	ri Gkiêt Gzêt Gti qu	14
 日喀则地区	ri Gkiêt Gzêt di Gqyu	14
@@ -366326,7 +366268,7 @@ use_preset_vocabulary: false
 日喀则市	Glet ka Gzêt shi	14
 日喀则市	Glet ka ze Gsï	14
 日喀则市	Glet ka ze shi	14
-日喀则市	Wnit Gkiêt Gzêt Gsï	14
+日喀则市	Wniak Gkiêt Gzêt Gsï	14
 日喀则市	ri Gkiêt Gzêt Gsï	14
 日喀则市	ri Gkiêt Gzêt shi	14
 日喀则市	ri Gkiêt ze Gsï	14
@@ -366337,25 +366279,25 @@ use_preset_vocabulary: false
 日喀则市	ri ka ze shi	14
 日圆	Glet Gyuon	59
 日圆	Glet yuan	59
-日圆	Wnit Gyuon	59
+日圆	Wniak Gyuon	59
 日圆	ri Gyuon	59
 日圆	ri yuan	59
 日均	Glet Gjyun	172
 日均	Glet jun	172
-日均	Wnit Gjyun	172
+日均	Wniak Gjyun	172
 日均	ri Gjyun	172
 日均	ri jun	172
 日坛	Glet Gtan	8
-日坛	Wnit Gtan	8
+日坛	Wniak Gtan	8
 日坛	ri Gtan	8
 日坛	ri tan	8
 日增	Glet Gzên	67
 日增	Glet zeng	67
-日增	Wnit Gzên	67
+日增	Wniak Gzên	67
 日增	ri Gzên	67
 日增	ri zeng	67
 日复一日	Glet Gfuk Gyit Glet	109
-日复一日	Glet Gfuk Gyit Wnit	109
+日复一日	Glet Gfuk Gyit Wniak	109
 日复一日	Glet Gfuk Gyit ri	109
 日复一日	Glet Gfuk yi Glet	109
 日复一日	Glet Gfuk yi ri	109
@@ -366363,8 +366305,8 @@ use_preset_vocabulary: false
 日复一日	Glet fu Gyit ri	109
 日复一日	Glet fu yi Glet	109
 日复一日	Glet fu yi ri	109
-日复一日	Wnit Gfuk Gyit Glet	109
-日复一日	Wnit Gfuk Gyit Wnit	109
+日复一日	Wniak Gfuk Gyit Glet	109
+日复一日	Wniak Gfuk Gyit Wniak	109
 日复一日	ri Gfuk Gyit Glet	109
 日复一日	ri Gfuk Gyit ri	109
 日复一日	ri Gfuk yi Glet	109
@@ -366375,7 +366317,6 @@ use_preset_vocabulary: false
 日复一日	ri fu yi ri	109
 日夜	Gnit Gya	871
 日夜	Gnit ye	871
-日夜	Wlet Gya	871
 日夜	ri Gya	871
 日夜	ri ye	871
 日夜兼程	Glet Gya Ggan Gcen	46
@@ -366387,8 +366328,8 @@ use_preset_vocabulary: false
 日夜兼程	Glet ye Ggan cheng	46
 日夜兼程	Glet ye jian Gcen	46
 日夜兼程	Glet ye jian cheng	46
-日夜兼程	Wnit Gya Ggan Gcen	46
-日夜兼程	Wnit Gya Ggan Wcang	46
+日夜兼程	Wniak Gya Ggan Gcen	46
+日夜兼程	Wniak Gya Ggan Wcang	46
 日夜兼程	ri Gya Ggan Gcen	46
 日夜兼程	ri Gya Ggan cheng	46
 日夜兼程	ri Gya jian Gcen	46
@@ -366405,7 +366346,7 @@ use_preset_vocabulary: false
 日夜操劳	Glet ye Gcau lao	7
 日夜操劳	Glet ye cao Glau	7
 日夜操劳	Glet ye cao lao	7
-日夜操劳	Wnit Gya Gcau Glau	7
+日夜操劳	Wniak Gya Gcau Glau	7
 日夜操劳	ri Gya Gcau Glau	7
 日夜操劳	ri Gya Gcau lao	7
 日夜操劳	ri Gya cao Glau	7
@@ -366415,31 +366356,29 @@ use_preset_vocabulary: false
 日夜操劳	ri ye cao Glau	7
 日夜操劳	ri ye cao lao	7
 日夫	Glet Gfu	8
-日夫	Wnit Gfu	8
+日夫	Wniak Gfu	8
 日夫	ri Gfu	8
 日夫	ri fu	8
 日头	Gnit Gtêu	200000
 日头	Gnit tou	200000
-日头	Wlet Gtêu	200000
 日头	ri Gtêu	200000
 日头	ri tou	200000
 日子	Gnit Gzï	35113
 日子	Gnit zi	35113
-日子	Wlet Gzï	35113
 日子	ri Gzï	35113
 日子	ri zi	35113
 日宴庆	Glet Gyên Gqin	16
 日宴庆	Glet Gyên qing	16
 日宴庆	Glet yan Gqin	16
 日宴庆	Glet yan qing	16
-日宴庆	Wnit Gyên Gqin	16
+日宴庆	Wniak Gyên Gqin	16
 日宴庆	ri Gyên Gqin	16
 日宴庆	ri Gyên qing	16
 日宴庆	ri yan Gqin	16
 日宴庆	ri yan qing	16
 日寇	Glet Gkiêu	215
 日寇	Glet kou	215
-日寇	Wnit Gkiêu	215
+日寇	Wniak Gkiêu	215
 日寇	ri Gkiêu	215
 日寇	ri kou	215
 日射病	Glet Gsa Gpiang	7
@@ -366447,8 +366386,8 @@ use_preset_vocabulary: false
 日射病	Glet Gsa bing	7
 日射病	Glet she Gpiang	7
 日射病	Glet she bing	7
-日射病	Wnit Gsa Gpiang	7
-日射病	Wnit Gsa Wpin	7
+日射病	Wniak Gsa Gpiang	7
+日射病	Wniak Gsa Wpin	7
 日射病	ri Gsa Gpiang	7
 日射病	ri Gsa bing	7
 日射病	ri she Gpiang	7
@@ -366457,36 +366396,36 @@ use_preset_vocabulary: false
 日尔曼	Glet Geo man	29
 日尔曼	Glet er Gmon	29
 日尔曼	Glet er man	29
-日尔曼	Wnit Geo Gmon	29
+日尔曼	Wniak Geo Gmon	29
 日尔曼	ri Geo Gmon	29
 日尔曼	ri Geo man	29
 日尔曼	ri er Gmon	29
 日尔曼	ri er man	29
 日工	Glet Ggung	22
 日工	Glet gong	22
-日工	Wnit Ggung	22
+日工	Wniak Ggung	22
 日工	ri Ggung	22
 日工	ri gong	22
 日常	Glet Gcong	114737
 日常	Glet chang	114737
-日常	Wnit Gcong	114737
+日常	Wniak Gcong	114737
 日常	ri Gcong	114737
 日常	ri chang	114737
 日式	Glet Gsïk	35
 日式	Glet shi	35
-日式	Wnit Gsïk	35
+日式	Wniak Gsïk	35
 日式	ri Gsïk	35
 日式	ri shi	35
 日影	Glet Gyang	62
 日影	Glet Wyin	62
 日影	Glet ying	62
-日影	Wnit Gyang	62
-日影	Wnit Wyin	62
+日影	Wniak Gyang	62
+日影	Wniak Wyin	62
 日影	ri Gyang	62
 日影	ri ying	62
 日德兰	Glet Gdêt Glan	13
 日德兰	Glet de Glan	13
-日德兰	Wnit Gdêt Glan	13
+日德兰	Wniak Gdêt Glan	13
 日德兰	ri Gdêt Glan	13
 日德兰	ri de Glan	13
 日德兰	ri de lan	13
@@ -366498,7 +366437,7 @@ use_preset_vocabulary: false
 日德兰半岛	Glet de Glan Gbon dao	15
 日德兰半岛	Glet de Glan ban Gdau	15
 日德兰半岛	Glet de Glan ban dao	15
-日德兰半岛	Wnit Gdêt Glan Gbon Gdau	15
+日德兰半岛	Wniak Gdêt Glan Gbon Gdau	15
 日德兰半岛	ri Gdêt Glan Gbon Gdau	15
 日德兰半岛	ri Gdêt Glan Gbon dao	15
 日德兰半岛	ri Gdêt Glan ban Gdau	15
@@ -366510,13 +366449,13 @@ use_preset_vocabulary: false
 日德兰半岛	ri de lan ban dao	15
 日心说	Glet Gxin Gsot	29
 日心说	Glet Gxin shuo	29
-日心说	Wnit Gxin Gsot	29
+日心说	Wniak Gxin Gsot	29
 日心说	ri Gxin Gsot	29
 日心说	ri Gxin shuo	29
 日心说	ri xin shuo	29
 日志	Glet Gzï	200000
 日志	Glet zhi	200000
-日志	Wnit Gzï	200000
+日志	Wniak Gzï	200000
 日志	ri Gzï	200000
 日志	ri zhi	200000
 日思夜想	Glet Gsï Gya Gxiong	44
@@ -366527,7 +366466,7 @@ use_preset_vocabulary: false
 日思夜想	Glet si Gya xiang	44
 日思夜想	Glet si ye Gxiong	44
 日思夜想	Glet si ye xiang	44
-日思夜想	Wnit Gsï Gya Gxiong	44
+日思夜想	Wniak Gsï Gya Gxiong	44
 日思夜想	ri Gsï Gya Gxiong	44
 日思夜想	ri Gsï Gya xiang	44
 日思夜想	ri Gsï ye Gxiong	44
@@ -366538,71 +366477,65 @@ use_preset_vocabulary: false
 日思夜想	ri si ye xiang	44
 日惹	Glet Gya	14
 日惹	Glet re	14
-日惹	Wnit Gya	14
+日惹	Wniak Gya	14
 日惹	ri Gya	14
 日惹	ri re	14
 日戳	Glet Gcok	18
 日戳	Glet chuo	18
-日戳	Wnit Gcok	18
+日戳	Wniak Gcok	18
 日戳	ri Gcok	18
 日戳	ri chuo	18
 日报	Glet Gbau	26228
 日报	Glet bao	26228
-日报	Wnit Gbau	26228
+日报	Wniak Gbau	26228
 日报	ri Gbau	26228
 日报	ri bao	26228
 日报社	Glet Gbau Gsa	25
 日报社	Glet Gbau she	25
 日报社	Glet bao Gsa	25
 日报社	Glet bao she	25
-日报社	Wnit Gbau Gsa	25
+日报社	Wniak Gbau Gsa	25
 日报社	ri Gbau Gsa	25
 日报社	ri Gbau she	25
 日报社	ri bao Gsa	25
 日报社	ri bao she	25
 日数	Glet Gsu	116
 日数	Glet shu	116
-日数	Wnit Gsu	116
+日数	Wniak Gsu	116
 日数	ri Gsu	116
 日数	ri shu	116
 日文	Glet Gwun	68
 日文	Glet wen	68
-日文	Wnit Gwun	68
+日文	Wniak Gwun	68
 日文	ri Gwun	68
 日文	ri wen	68
 日斑	Glet Gban	8
-日斑	Wnit Gban	8
+日斑	Wniak Gban	8
 日斑	ri Gban	8
 日斑	ri ban	8
 日新月异	Glet Gxin Gnyuot Gyi	125
 日新月异	Glet Gxin yue Gyi	125
-日新月异	Wnit Gxin Gnyuot Gyi	125
+日新月异	Wniak Gxin Gnyuot Gyi	125
 日新月异	ri Gxin Gnyuot Gyi	125
 日新月异	ri Gxin yue Gyi	125
 日新月异	ri xin yue yi	125
 日方	Glet Gfong	452
 日方	Glet fang	452
-日方	Wnit Gfong	452
+日方	Wniak Gfong	452
 日方	ri Gfong	452
 日方	ri fang	452
 日日	Gnit Gnit	105000
-日日	Gnit Wlet	105000
 日日	Gnit ri	105000
-日日	Wlet Gnit	105000
-日日	Wlet Wlet	105000
 日日	ri Gnit	105000
 日日	ri ri	105000
 日日夜夜	Gnit Gnit Gya Gya	123
 日日夜夜	Gnit Gnit Gya ye	123
 日日夜夜	Gnit Gnit ye Gya	123
 日日夜夜	Gnit Gnit ye ye	123
-日日夜夜	Gnit Wlet Gya Gya	123
 日日夜夜	Gnit ri Gya Gya	123
 日日夜夜	Gnit ri Gya ye	123
 日日夜夜	Gnit ri ye Gya	123
 日日夜夜	Gnit ri ye ye	123
-日日夜夜	Wlet Gnit Gya Gya	123
-日日夜夜	Wlet Wlet Gya Gya	123
 日日夜夜	ri Gnit Gya Gya	123
 日日夜夜	ri Gnit Gya ye	123
 日日夜夜	ri Gnit ye Gya	123
@@ -366614,40 +366547,39 @@ use_preset_vocabulary: false
 日星	Glet Gxin	11
 日星	Glet Wxiang	11
 日星	Glet xing	11
-日星	Wnit Gxin	11
-日星	Wnit Wxiang	11
+日星	Wniak Gxin	11
+日星	Wniak Wxiang	11
 日星	ri Gxin	11
 日星	ri xing	11
 日晒	Glet Gsai	61
 日晒	Glet shai	61
-日晒	Wnit Gsai	61
+日晒	Wniak Gsai	61
 日晒	ri Gsai	61
 日晒	ri shai	61
 日晒雨淋	Gnit Gsai Gyu Glin	10
 日晒雨淋	Gnit shai Gyu Glin	10
-日晒雨淋	Wlet Gsai Gyu Glin	10
 日晒雨淋	ri Gsai Gyu Glin	10
 日晒雨淋	ri shai Gyu Glin	10
 日晒雨淋	ri shai yu lin	10
 日晷	Glet Ggui	38
-日晷	Wnit Ggui	38
+日晷	Wniak Ggui	38
 日晷	ri Ggui	38
 日晷	ri gui	38
 日暖	Glet Gluon	14
 日暖	Glet nuan	14
-日暖	Wnit Gluon	14
+日暖	Wniak Gluon	14
 日暖	ri Gluon	14
 日暖	ri nuan	14
 日月	Glet Gnyuot	1940
 日月	Glet yue	1940
-日月	Wnit Gnyuot	1940
+日月	Wniak Gnyuot	1940
 日月	ri Gnyuot	1940
 日月	ri yue	1940
 日月山	Glet Gnyuot Gsan	22
 日月山	Glet Gnyuot shan	22
 日月山	Glet yue Gsan	22
 日月山	Glet yue shan	22
-日月山	Wnit Gnyuot Gsan	22
+日月山	Wniak Gnyuot Gsan	22
 日月山	ri Gnyuot Gsan	22
 日月山	ri Gnyuot shan	22
 日月山	ri yue Gsan	22
@@ -366656,7 +366588,7 @@ use_preset_vocabulary: false
 日月无光	Glet Gnyuot Gwu guang	10
 日月无光	Glet yue Gwu Gguong	10
 日月无光	Glet yue Gwu guang	10
-日月无光	Wnit Gnyuot Gwu Gguong	10
+日月无光	Wniak Gnyuot Gwu Gguong	10
 日月无光	ri Gnyuot Gwu Gguong	10
 日月无光	ri Gnyuot Gwu guang	10
 日月无光	ri yue Gwu Gguong	10
@@ -366671,8 +366603,8 @@ use_preset_vocabulary: false
 日月星辰	Glet yue Gxin chen	71
 日月星辰	Glet yue xing Gcen	71
 日月星辰	Glet yue xing chen	71
-日月星辰	Wnit Gnyuot Gxin Gcen	71
-日月星辰	Wnit Gnyuot Wxiang Gcen	71
+日月星辰	Wniak Gnyuot Gxin Gcen	71
+日月星辰	Wniak Gnyuot Wxiang Gcen	71
 日月星辰	ri Gnyuot Gxin Gcen	71
 日月星辰	ri Gnyuot Gxin chen	71
 日月星辰	ri Gnyuot xing Gcen	71
@@ -366683,7 +366615,7 @@ use_preset_vocabulary: false
 日月星辰	ri yue xing chen	71
 日月潭	Glet Gnyuot Gtan	51
 日月潭	Glet yue Gtan	51
-日月潭	Wnit Gnyuot Gtan	51
+日月潭	Wniak Gnyuot Gtan	51
 日月潭	ri Gnyuot Gtan	51
 日月潭	ri yue Gtan	51
 日月潭	ri yue tan	51
@@ -366696,8 +366628,8 @@ use_preset_vocabulary: false
 日月神教	Glet yue Gsen jiao	61
 日月神教	Glet yue shen Ggau	61
 日月神教	Glet yue shen jiao	61
-日月神教	Wnit Gnyuot Gsen Ggau	61
-日月神教	Wnit Gnyuot Gxin Ggau	61
+日月神教	Wniak Gnyuot Gsen Ggau	61
+日月神教	Wniak Gnyuot Gxin Ggau	61
 日月神教	ri Gnyuot Gsen Ggau	61
 日月神教	ri Gnyuot Gsen jiao	61
 日月神教	ri Gnyuot shen Ggau	61
@@ -366710,17 +366642,17 @@ use_preset_vocabulary: false
 日月食	Glet Gnyuot shi	18
 日月食	Glet yue Gsïk	18
 日月食	Glet yue shi	18
-日月食	Wnit Gnyuot Gsïk	18
+日月食	Wniak Gnyuot Gsïk	18
 日月食	ri Gnyuot Gsïk	18
 日月食	ri Gnyuot shi	18
 日月食	ri yue Gsïk	18
 日月食	ri yue shi	18
 日期	Glet Gqi	53571
-日期	Wnit Gqi	53571
+日期	Wniak Gqi	53571
 日期	ri Gqi	53571
 日期	ri qi	53571
 日本	Glet Gben	175307
-日本	Wnit Gben	175307
+日本	Wniak Gben	175307
 日本	ri Gben	175307
 日本	ri ben	175307
 日本东京大学	Glet Gben Gdung Gjin Gtai Ghok	7
@@ -366739,7 +366671,7 @@ use_preset_vocabulary: false
 日本东京大学	Glet Gben dong jing Gtai xue	7
 日本东京大学	Glet Gben dong jing da Ghok	7
 日本东京大学	Glet Gben dong jing da xue	7
-日本东京大学	Wnit Gben Gdung Gjin Gtai Ghok	7
+日本东京大学	Wniak Gben Gdung Gjin Gtai Ghok	7
 日本东京大学	ri Gben Gdung Gjin Gtai Ghok	7
 日本东京大学	ri Gben Gdung Gjin Gtai xue	7
 日本东京大学	ri Gben Gdung Gjin da Ghok	7
@@ -366761,7 +366693,7 @@ use_preset_vocabulary: false
 日本公司	Glet Gben Ggung si	25
 日本公司	Glet Gben gong Gsï	25
 日本公司	Glet Gben gong si	25
-日本公司	Wnit Gben Ggung Gsï	25
+日本公司	Wniak Gben Ggung Gsï	25
 日本公司	ri Gben Ggung Gsï	25
 日本公司	ri Gben Ggung si	25
 日本公司	ri Gben gong Gsï	25
@@ -366776,8 +366708,8 @@ use_preset_vocabulary: false
 日本共产党	Glet Gben gong Gcan dang	18
 日本共产党	Glet Gben gong chan Gdong	18
 日本共产党	Glet Gben gong chan dang	18
-日本共产党	Wnit Gben Gkung Gcan Gdong	18
-日本共产党	Wnit Gben Wqiung Gcan Gdong	18
+日本共产党	Wniak Gben Gkung Gcan Gdong	18
+日本共产党	Wniak Gben Wqiung Gcan Gdong	18
 日本共产党	ri Gben Gkung Gcan Gdong	18
 日本共产党	ri Gben Gkung Gcan dang	18
 日本共产党	ri Gben Gkung chan Gdong	18
@@ -366796,8 +366728,8 @@ use_preset_vocabulary: false
 日本共同社	Glet Gben gong Gtung she	34
 日本共同社	Glet Gben gong tong Gsa	34
 日本共同社	Glet Gben gong tong she	34
-日本共同社	Wnit Gben Gkung Gtung Gsa	34
-日本共同社	Wnit Gben Wqiung Gtung Gsa	34
+日本共同社	Wniak Gben Gkung Gtung Gsa	34
+日本共同社	Wniak Gben Wqiung Gtung Gsa	34
 日本共同社	ri Gben Gkung Gtung Gsa	34
 日本共同社	ri Gben Gkung Gtung she	34
 日本共同社	ri Gben Gkung tong Gsa	34
@@ -366809,7 +366741,7 @@ use_preset_vocabulary: false
 日本共同社	ri ben gong tong she	34
 日本国	Glet Gben Gguêt	47
 日本国	Glet Gben guo	47
-日本国	Wnit Gben Gguêt	47
+日本国	Wniak Gben Gguêt	47
 日本国	ri Gben Gguêt	47
 日本国	ri Gben guo	47
 日本国	ri ben guo	47
@@ -366817,7 +366749,7 @@ use_preset_vocabulary: false
 日本国会	Glet Gben Gguêt hui	269
 日本国会	Glet Gben guo Gfui	269
 日本国会	Glet Gben guo hui	269
-日本国会	Wnit Gben Gguêt Gfui	269
+日本国会	Wniak Gben Gguêt Gfui	269
 日本国会	ri Gben Gguêt Gfui	269
 日本国会	ri Gben Gguêt hui	269
 日本国会	ri Gben guo Gfui	269
@@ -366826,8 +366758,8 @@ use_preset_vocabulary: false
 日本外务省	Glet Gben Gwai Gwu Gsên	51
 日本外务省	Glet Gben Gwai Gwu Wsang	51
 日本外务省	Glet Gben Gwai Gwu sheng	51
-日本外务省	Wnit Gben Gwai Gwu Gsên	51
-日本外务省	Wnit Gben Gwai Gwu Wsang	51
+日本外务省	Wniak Gben Gwai Gwu Gsên	51
+日本外务省	Wniak Gben Gwai Gwu Wsang	51
 日本外务省	ri Gben Gwai Gwu Gsên	51
 日本外务省	ri Gben Gwai Gwu sheng	51
 日本外务省	ri ben wai wu sheng	51
@@ -366835,7 +366767,7 @@ use_preset_vocabulary: false
 日本大学	Glet Gben Gtai xue	9
 日本大学	Glet Gben da Ghok	9
 日本大学	Glet Gben da xue	9
-日本大学	Wnit Gben Gtai Ghok	9
+日本大学	Wniak Gben Gtai Ghok	9
 日本大学	ri Gben Gtai Ghok	9
 日本大学	ri Gben Gtai xue	9
 日本大学	ri Gben da Ghok	9
@@ -366846,8 +366778,8 @@ use_preset_vocabulary: false
 日本央行	Glet Gben Gyong hang	30
 日本央行	Glet Gben yang Gxin	30
 日本央行	Glet Gben yang hang	30
-日本央行	Wnit Gben Gyong Gxin	30
-日本央行	Wnit Gben Gyong Whên	30
+日本央行	Wniak Gben Gyong Gxin	30
+日本央行	Wniak Gben Gyong Whên	30
 日本央行	ri Gben Gyong Gxin	30
 日本央行	ri Gben Gyong hang	30
 日本央行	ri Gben yang Gxin	30
@@ -366855,13 +366787,13 @@ use_preset_vocabulary: false
 日本央行	ri ben yang hang	30
 日本学	Glet Gben Ghok	8
 日本学	Glet Gben xue	8
-日本学	Wnit Gben Ghok	8
+日本学	Wniak Gben Ghok	8
 日本学	ri Gben Ghok	8
 日本学	ri Gben xue	8
 日本学	ri ben xue	8
 日本帝国	Glet Gben Gdi Gguêt	50040
 日本帝国	Glet Gben Gdi guo	50040
-日本帝国	Wnit Gben Gdi Gguêt	50040
+日本帝国	Wniak Gben Gdi Gguêt	50040
 日本帝国	ri Gben Gdi Gguêt	50040
 日本帝国	ri Gben Gdi guo	50040
 日本帝国	ri ben di guo	50040
@@ -366873,7 +366805,7 @@ use_preset_vocabulary: false
 日本广播协会	Glet Gben guang Gbo Gxiêt hui	18
 日本广播协会	Glet Gben guang Gbo xie Gfui	18
 日本广播协会	Glet Gben guang Gbo xie hui	18
-日本广播协会	Wnit Gben Gguong Gbo Gxiêt Gfui	18
+日本广播协会	Wniak Gben Gguong Gbo Gxiêt Gfui	18
 日本广播协会	ri Gben Gguong Gbo Gxiêt Gfui	18
 日本广播协会	ri Gben Gguong Gbo Gxiêt hui	18
 日本广播协会	ri Gben Gguong Gbo xie Gfui	18
@@ -366885,13 +366817,13 @@ use_preset_vocabulary: false
 日本广播协会	ri ben guang bo xie hui	18
 日本式	Glet Gben Gsïk	9
 日本式	Glet Gben shi	9
-日本式	Wnit Gben Gsïk	9
+日本式	Wniak Gben Gsïk	9
 日本式	ri Gben Gsïk	9
 日本式	ri Gben shi	9
 日本式	ri ben shi	9
 日本政府	Glet Gben Gzen Gfu	25358
 日本政府	Glet Gben zheng Gfu	25358
-日本政府	Wnit Gben Gzen Gfu	25358
+日本政府	Wniak Gben Gzen Gfu	25358
 日本政府	ri Gben Gzen Gfu	25358
 日本政府	ri Gben zheng Gfu	25358
 日本政府	ri ben zheng fu	25358
@@ -366904,8 +366836,8 @@ use_preset_vocabulary: false
 日本文部省	Glet Gben wen Gpu sheng	7
 日本文部省	Glet Gben wen bu Gsên	7
 日本文部省	Glet Gben wen bu sheng	7
-日本文部省	Wnit Gben Gwun Gpu Gsên	7
-日本文部省	Wnit Gben Gwun Gpu Wsang	7
+日本文部省	Wniak Gben Gwun Gpu Gsên	7
+日本文部省	Wniak Gben Gwun Gpu Wsang	7
 日本文部省	ri Gben Gwun Gpu Gsên	7
 日本文部省	ri Gben Gwun Gpu sheng	7
 日本文部省	ri Gben Gwun bu Gsên	7
@@ -366924,8 +366856,8 @@ use_preset_vocabulary: false
 日本时事社	Glet Gben shi Gsï she	7
 日本时事社	Glet Gben shi shi Gsa	7
 日本时事社	Glet Gben shi shi she	7
-日本时事社	Wnit Gben Gsï Gsï Gsa	7
-日本时事社	Wnit Gben Gxi Gsï Gsa	7
+日本时事社	Wniak Gben Gsï Gsï Gsa	7
+日本时事社	Wniak Gben Gxi Gsï Gsa	7
 日本时事社	ri Gben Gsï Gsï Gsa	7
 日本时事社	ri Gben Gsï Gsï she	7
 日本时事社	ri Gben Gsï shi Gsa	7
@@ -366936,7 +366868,7 @@ use_preset_vocabulary: false
 日本时事社	ri Gben shi shi she	7
 日本时事社	ri ben shi shi she	7
 日本海	Glet Gben Ghai	112
-日本海	Wnit Gben Ghai	112
+日本海	Wniak Gben Ghai	112
 日本海	ri Gben Ghai	112
 日本海	ri ben hai	112
 日本联合舰队	Glet Gben Gliên Ghot Ggan Gdui	30
@@ -366948,8 +366880,8 @@ use_preset_vocabulary: false
 日本联合舰队	Glet Gben lian Ghot jian Gdui	30
 日本联合舰队	Glet Gben lian he Ggan Gdui	30
 日本联合舰队	Glet Gben lian he jian Gdui	30
-日本联合舰队	Wnit Gben Gliên Ghot Ggan Gdui	30
-日本联合舰队	Wnit Gben Gliên Wgot Ggan Gdui	30
+日本联合舰队	Wniak Gben Gliên Ghot Ggan Gdui	30
+日本联合舰队	Wniak Gben Gliên Wgot Ggan Gdui	30
 日本联合舰队	ri Gben Gliên Ghot Ggan Gdui	30
 日本联合舰队	ri Gben Gliên Ghot jian Gdui	30
 日本联合舰队	ri Gben Gliên he Ggan Gdui	30
@@ -366963,7 +366895,7 @@ use_preset_vocabulary: false
 日本自卫队	Glet Gben Gcï wei Gdui	306
 日本自卫队	Glet Gben zi Gwi Gdui	306
 日本自卫队	Glet Gben zi wei Gdui	306
-日本自卫队	Wnit Gben Gcï Gwi Gdui	306
+日本自卫队	Wniak Gben Gcï Gwi Gdui	306
 日本自卫队	ri Gben Gcï Gwi Gdui	306
 日本自卫队	ri Gben Gcï wei Gdui	306
 日本自卫队	ri Gben zi Gwi Gdui	306
@@ -366973,7 +366905,7 @@ use_preset_vocabulary: false
 日本自民党	Glet Gben Gcï Gmin dang	14
 日本自民党	Glet Gben zi Gmin Gdong	14
 日本自民党	Glet Gben zi Gmin dang	14
-日本自民党	Wnit Gben Gcï Gmin Gdong	14
+日本自民党	Wniak Gben Gcï Gmin Gdong	14
 日本自民党	ri Gben Gcï Gmin Gdong	14
 日本自民党	ri Gben Gcï Gmin dang	14
 日本自民党	ri Gben zi Gmin Gdong	14
@@ -366995,7 +366927,7 @@ use_preset_vocabulary: false
 日本航空公司	Glet Gben hang kong Ggung si	11
 日本航空公司	Glet Gben hang kong gong Gsï	11
 日本航空公司	Glet Gben hang kong gong si	11
-日本航空公司	Wnit Gben Ghong Gkung Ggung Gsï	11
+日本航空公司	Wniak Gben Ghong Gkung Ggung Gsï	11
 日本航空公司	ri Gben Ghong Gkung Ggung Gsï	11
 日本航空公司	ri Gben Ghong Gkung Ggung si	11
 日本航空公司	ri Gben Ghong Gkung gong Gsï	11
@@ -367029,7 +366961,7 @@ use_preset_vocabulary: false
 日本航空自卫队	Glet Gben hang kong Gcï wei Gdui	51
 日本航空自卫队	Glet Gben hang kong zi Gwi Gdui	51
 日本航空自卫队	Glet Gben hang kong zi wei Gdui	51
-日本航空自卫队	Wnit Gben Ghong Gkung Gcï Gwi Gdui	51
+日本航空自卫队	Wniak Gben Ghong Gkung Gcï Gwi Gdui	51
 日本航空自卫队	ri Gben Ghong Gkung Gcï Gwi Gdui	51
 日本航空自卫队	ri Gben Ghong Gkung Gcï wei Gdui	51
 日本航空自卫队	ri Gben Ghong Gkung zi Gwi Gdui	51
@@ -367048,14 +366980,14 @@ use_preset_vocabulary: false
 日本航空自卫队	ri Gben hang kong zi wei Gdui	51
 日本航空自卫队	ri ben hang kong zi wei dui	51
 日本语	Glet Gben Gyu	40000
-日本语	Wnit Gben Gyu	40000
+日本语	Wniak Gben Gyu	40000
 日本语	ri Gben Gyu	40000
 日本语	ri ben yu	40000
 日本足协	Glet Gben Gzuk Gxiêt	16
 日本足协	Glet Gben Gzuk xie	16
 日本足协	Glet Gben zu Gxiêt	16
 日本足协	Glet Gben zu xie	16
-日本足协	Wnit Gben Gzuk Gxiêt	16
+日本足协	Wniak Gben Gzuk Gxiêt	16
 日本足协	ri Gben Gzuk Gxiêt	16
 日本足协	ri Gben Gzuk xie	16
 日本足协	ri Gben zu Gxiêt	16
@@ -367063,12 +366995,12 @@ use_preset_vocabulary: false
 日本足协	ri ben zu xie	16
 日本银行	Glet Gben Gyin Ghong	12
 日本银行	Glet Gben Gyin hang	12
-日本银行	Wnit Gben Gyin Ghong	12
+日本银行	Wniak Gben Gyin Ghong	12
 日本银行	ri Gben Gyin Ghong	12
 日本银行	ri Gben Gyin hang	12
 日本银行	ri ben yin hang	12
 日本队	Glet Gben Gdui	72
-日本队	Wnit Gben Gdui	72
+日本队	Wniak Gben Gdui	72
 日本队	ri Gben Gdui	72
 日本队	ri ben dui	72
 日本防卫厅	Glet Gben Gfong Gwi Gtin	137
@@ -367080,8 +367012,8 @@ use_preset_vocabulary: false
 日本防卫厅	Glet Gben fang Gwi ting	137
 日本防卫厅	Glet Gben fang wei Gtin	137
 日本防卫厅	Glet Gben fang wei ting	137
-日本防卫厅	Wnit Gben Gfong Gwi Gtin	137
-日本防卫厅	Wnit Gben Gfong Gwi Wtiang	137
+日本防卫厅	Wniak Gben Gfong Gwi Gtin	137
+日本防卫厅	Wniak Gben Gfong Gwi Wtiang	137
 日本防卫厅	ri Gben Gfong Gwi Gtin	137
 日本防卫厅	ri Gben Gfong Gwi ting	137
 日本防卫厅	ri Gben Gfong wei Gtin	137
@@ -367093,24 +367025,24 @@ use_preset_vocabulary: false
 日本防卫厅	ri ben fang wei ting	137
 日杂	Glet Gcat	7
 日杂	Glet za	7
-日杂	Wnit Gcat	7
+日杂	Wniak Gcat	7
 日杂	ri Gcat	7
 日杂	ri za	7
 日渐	Glet Gqiên	661
 日渐	Glet jian	661
-日渐	Wnit Gqiên	661
+日渐	Wniak Gqiên	661
 日渐	ri Gqiên	661
 日渐	ri jian	661
 日照	Glet Gzêu	621
 日照	Glet zhao	621
-日照	Wnit Gzêu	621
+日照	Wniak Gzêu	621
 日照	ri Gzêu	621
 日照	ri zhao	621
 日照市	Glet Gzêu Gsï	17
 日照市	Glet Gzêu shi	17
 日照市	Glet zhao Gsï	17
 日照市	Glet zhao shi	17
-日照市	Wnit Gzêu Gsï	17
+日照市	Wniak Gzêu Gsï	17
 日照市	ri Gzêu Gsï	17
 日照市	ri Gzêu shi	17
 日照市	ri zhao Gsï	17
@@ -367120,35 +367052,35 @@ use_preset_vocabulary: false
 日环食	Glet Gwan Gsïk	8
 日环食	Glet huan Gsïk	8
 日环食	Glet huan shi	8
-日环食	Wnit Gfan Gsïk	8
-日环食	Wnit Gwan Gsïk	8
+日环食	Wniak Gfan Gsïk	8
+日环食	Wniak Gwan Gsïk	8
 日环食	ri Gfan Gsïk	8
 日环食	ri Gfan shi	8
 日环食	ri huan Gsïk	8
 日环食	ri huan shi	8
 日珥	Glet Geo	30
 日珥	Glet er	30
-日珥	Wnit Geo	30
+日珥	Wniak Geo	30
 日珥	ri Geo	30
 日珥	ri er	30
 日班	Glet Gban	8
-日班	Wnit Gban	8
+日班	Wniak Gban	8
 日班	ri Gban	8
 日班	ri ban	8
 日理万机	Glet Gli Gwan Gji	38
 日理万机	Glet Gli Wman Gji	38
-日理万机	Wnit Gli Gwan Gji	38
-日理万机	Wnit Gli Wman Gji	38
+日理万机	Wniak Gli Gwan Gji	38
+日理万机	Wniak Gli Wman Gji	38
 日理万机	ri Gli Gwan Gji	38
 日理万机	ri li wan ji	38
 日瓦戈	Glet Gwa Gguo	7
 日瓦戈	Glet Gwa ge	7
-日瓦戈	Wnit Gwa Gguo	7
+日瓦戈	Wniak Gwa Gguo	7
 日瓦戈	ri Gwa Gguo	7
 日瓦戈	ri Gwa ge	7
 日瓦戈	ri wa ge	7
 日甚一日	Glet Gsen Gyit Glet	19
-日甚一日	Glet Gsen Gyit Wnit	19
+日甚一日	Glet Gsen Gyit Wniak	19
 日甚一日	Glet Gsen Gyit ri	19
 日甚一日	Glet Gsen yi Glet	19
 日甚一日	Glet Gsen yi ri	19
@@ -367156,8 +367088,8 @@ use_preset_vocabulary: false
 日甚一日	Glet shen Gyit ri	19
 日甚一日	Glet shen yi Glet	19
 日甚一日	Glet shen yi ri	19
-日甚一日	Wnit Gsen Gyit Glet	19
-日甚一日	Wnit Gsen Gyit Wnit	19
+日甚一日	Wniak Gsen Gyit Glet	19
+日甚一日	Wniak Gsen Gyit Wniak	19
 日甚一日	ri Gsen Gyit Glet	19
 日甚一日	ri Gsen Gyit ri	19
 日甚一日	ri Gsen yi Glet	19
@@ -367168,12 +367100,12 @@ use_preset_vocabulary: false
 日甚一日	ri shen yi ri	19
 日用	Glet Gyung	475
 日用	Glet yong	475
-日用	Wnit Gyung	475
+日用	Wniak Gyung	475
 日用	ri Gyung	475
 日用	ri yong	475
 日用品	Glet Gyung Gpin	140
 日用品	Glet yong Gpin	140
-日用品	Wnit Gyung Gpin	140
+日用品	Wniak Gyung Gpin	140
 日用品	ri Gyung Gpin	140
 日用品	ri yong Gpin	140
 日用品	ri yong pin	140
@@ -367181,40 +367113,40 @@ use_preset_vocabulary: false
 日用瓷	Glet Gyung ci	12
 日用瓷	Glet yong Gcï	12
 日用瓷	Glet yong ci	12
-日用瓷	Wnit Gyung Gcï	12
+日用瓷	Wniak Gyung Gcï	12
 日用瓷	ri Gyung Gcï	12
 日用瓷	ri Gyung ci	12
 日用瓷	ri yong Gcï	12
 日用瓷	ri yong ci	12
 日电	Glet Gtiên	17
 日电	Glet dian	17
-日电	Wnit Gtiên	17
+日电	Wniak Gtiên	17
 日电	ri Gtiên	17
 日电	ri dian	17
 日界线	Glet Ggai Gxiên	7
 日界线	Glet Ggai xian	7
 日界线	Glet jie Gxiên	7
 日界线	Glet jie xian	7
-日界线	Wnit Ggai Gxiên	7
+日界线	Wniak Ggai Gxiên	7
 日界线	ri Ggai Gxiên	7
 日界线	ri Ggai xian	7
 日界线	ri jie Gxiên	7
 日界线	ri jie xian	7
 日益	Glet Gyit	3196
 日益	Glet yi	3196
-日益	Wnit Gyit	3196
+日益	Wniak Gyit	3196
 日益	ri Gyit	3196
 日益	ri yi	3196
 日盛	Glet Gsen	63
 日盛	Glet sheng	63
-日盛	Wnit Gsen	63
+日盛	Wniak Gsen	63
 日盛	ri Gsen	63
 日盛	ri sheng	63
 日知录	Glet Gzï Gluk	7
 日知录	Glet Gzï lu	7
 日知录	Glet zhi Gluk	7
 日知录	Glet zhi lu	7
-日知录	Wnit Gzï Gluk	7
+日知录	Wniak Gzï Gluk	7
 日知录	ri Gzï Gluk	7
 日知录	ri Gzï lu	7
 日知录	ri zhi Gluk	7
@@ -367222,13 +367154,13 @@ use_preset_vocabulary: false
 日神	Glet Gsen	40
 日神	Glet Gxin	40
 日神	Glet shen	40
-日神	Wnit Gsen	40
-日神	Wnit Gxin	40
+日神	Wniak Gsen	40
+日神	Wniak Gxin	40
 日神	ri Gsen	40
 日神	ri shen	40
 日科夫	Glet Gkuo Gfu	30
 日科夫	Glet ke Gfu	30
-日科夫	Wnit Gkuo Gfu	30
+日科夫	Wniak Gkuo Gfu	30
 日科夫	ri Gkuo Gfu	30
 日科夫	ri ke Gfu	30
 日科夫	ri ke fu	30
@@ -367240,7 +367172,7 @@ use_preset_vocabulary: false
 日积月累	Glet ji Gnyuot lei	58
 日积月累	Glet ji yue Glui	58
 日积月累	Glet ji yue lei	58
-日积月累	Wnit Gjit Gnyuot Glui	58
+日积月累	Wniak Gjit Gnyuot Glui	58
 日积月累	ri Gjit Gnyuot Glui	58
 日积月累	ri Gjit Gnyuot lei	58
 日积月累	ri Gjit yue Glui	58
@@ -367252,8 +367184,8 @@ use_preset_vocabulary: false
 日程	Glet Gcen	322
 日程	Glet Wcang	322
 日程	Glet cheng	322
-日程	Wnit Gcen	322
-日程	Wnit Wcang	322
+日程	Wniak Gcen	322
+日程	Wniak Wcang	322
 日程	ri Gcen	322
 日程	ri cheng	322
 日程表	Glet Gcen Gbiêu	29
@@ -367261,15 +367193,15 @@ use_preset_vocabulary: false
 日程表	Glet Wcang Gbiêu	29
 日程表	Glet cheng Gbiêu	29
 日程表	Glet cheng biao	29
-日程表	Wnit Gcen Gbiêu	29
-日程表	Wnit Wcang Gbiêu	29
+日程表	Wniak Gcen Gbiêu	29
+日程表	Wniak Wcang Gbiêu	29
 日程表	ri Gcen Gbiêu	29
 日程表	ri Gcen biao	29
 日程表	ri cheng Gbiêu	29
 日程表	ri cheng biao	29
 日立	Glet Glit	88
 日立	Glet li	88
-日立	Wnit Glit	88
+日立	Wniak Glit	88
 日立	ri Glit	88
 日立	ri li	88
 日立公司	Glet Glit Ggung Gsï	8
@@ -367280,7 +367212,7 @@ use_preset_vocabulary: false
 日立公司	Glet li Ggung si	8
 日立公司	Glet li gong Gsï	8
 日立公司	Glet li gong si	8
-日立公司	Wnit Glit Ggung Gsï	8
+日立公司	Wniak Glit Ggung Gsï	8
 日立公司	ri Glit Ggung Gsï	8
 日立公司	ri Glit Ggung si	8
 日立公司	ri Glit gong Gsï	8
@@ -367291,15 +367223,15 @@ use_preset_vocabulary: false
 日立公司	ri li gong si	8
 日线图	Glet Gxiên Gtu	17
 日线图	Glet xian Gtu	17
-日线图	Wnit Gxiên Gtu	17
+日线图	Wniak Gxiên Gtu	17
 日线图	ri Gxiên Gtu	17
 日线图	ri xian Gtu	17
 日线图	ri xian tu	17
 日经	Glet Gjin	69
 日经	Glet Wjiang	69
 日经	Glet jing	69
-日经	Wnit Gjin	69
-日经	Wnit Wjiang	69
+日经	Wniak Gjin	69
+日经	Wniak Wjiang	69
 日经	ri Gjin	69
 日经	ri jing	69
 日经指数	Glet Gjin Gzï Gsu	7
@@ -367311,8 +367243,8 @@ use_preset_vocabulary: false
 日经指数	Glet jing Gzï shu	7
 日经指数	Glet jing zhi Gsu	7
 日经指数	Glet jing zhi shu	7
-日经指数	Wnit Gjin Gzï Gsu	7
-日经指数	Wnit Wjiang Gzï Gsu	7
+日经指数	Wniak Gjin Gzï Gsu	7
+日经指数	Wniak Wjiang Gzï Gsu	7
 日经指数	ri Gjin Gzï Gsu	7
 日经指数	ri Gjin Gzï shu	7
 日经指数	ri Gjin zhi Gsu	7
@@ -367325,7 +367257,7 @@ use_preset_vocabulary: false
 日耳曼	Glet Geo man	208
 日耳曼	Glet er Gmon	208
 日耳曼	Glet er man	208
-日耳曼	Wnit Geo Gmon	208
+日耳曼	Wniak Geo Gmon	208
 日耳曼	ri Geo Gmon	208
 日耳曼	ri Geo man	208
 日耳曼	ri er Gmon	208
@@ -367339,8 +367271,8 @@ use_preset_vocabulary: false
 日耳曼人	Glet er Gmon ren	106
 日耳曼人	Glet er man Gnin	106
 日耳曼人	Glet er man ren	106
-日耳曼人	Wnit Geo Gmon Gnin	106
-日耳曼人	Wnit Geo Gmon Wlen	106
+日耳曼人	Wniak Geo Gmon Gnin	106
+日耳曼人	Wniak Geo Gmon Wlen	106
 日耳曼人	ri Geo Gmon Gnin	106
 日耳曼人	ri Geo Gmon ren	106
 日耳曼人	ri Geo man Gnin	106
@@ -367353,7 +367285,7 @@ use_preset_vocabulary: false
 日耳曼语	Glet Geo man Gyu	17
 日耳曼语	Glet er Gmon Gyu	17
 日耳曼语	Glet er man Gyu	17
-日耳曼语	Wnit Geo Gmon Gyu	17
+日耳曼语	Wniak Geo Gmon Gyu	17
 日耳曼语	ri Geo Gmon Gyu	17
 日耳曼语	ri Geo man Gyu	17
 日耳曼语	ri er Gmon Gyu	17
@@ -367361,7 +367293,7 @@ use_preset_vocabulary: false
 日耳曼语	ri er man yu	17
 日臻	Glet Gzen	33
 日臻	Glet zhen	33
-日臻	Wnit Gzen	33
+日臻	Wniak Gzen	33
 日臻	ri Gzen	33
 日臻	ri zhen	33
 日臻完善	Glet Gzen Gwon Gsên	27
@@ -367373,8 +367305,8 @@ use_preset_vocabulary: false
 日臻完善	Glet zhen Gwon shan	27
 日臻完善	Glet zhen wan Gsên	27
 日臻完善	Glet zhen wan shan	27
-日臻完善	Wnit Gzen Gwon Gsên	27
-日臻完善	Wnit Gzen Wyuon Gsên	27
+日臻完善	Wniak Gzen Gwon Gsên	27
+日臻完善	Wniak Gzen Wyuon Gsên	27
 日臻完善	ri Gzen Gwon Gsên	27
 日臻完善	ri Gzen Gwon shan	27
 日臻完善	ri Gzen wan Gsên	27
@@ -367392,8 +367324,8 @@ use_preset_vocabulary: false
 日臻成熟	Glet zhen Gcen shu	13
 日臻成熟	Glet zhen cheng Gsuk	13
 日臻成熟	Glet zhen cheng shu	13
-日臻成熟	Wnit Gzen Gcen Gsuk	13
-日臻成熟	Wnit Gzen Wsang Gsuk	13
+日臻成熟	Wniak Gzen Gcen Gsuk	13
+日臻成熟	Wniak Gzen Wsang Gsuk	13
 日臻成熟	ri Gzen Gcen Gsuk	13
 日臻成熟	ri Gzen Gcen shu	13
 日臻成熟	ri Gzen cheng Gsuk	13
@@ -367404,12 +367336,12 @@ use_preset_vocabulary: false
 日臻成熟	ri zhen cheng shu	13
 日航	Glet Ghong	5013
 日航	Glet hang	5013
-日航	Wnit Ghong	5013
+日航	Wniak Ghong	5013
 日航	ri Ghong	5013
 日航	ri hang	5013
 日落	Glet Glok	268
 日落	Glet luo	268
-日落	Wnit Glok	268
+日落	Wniak Glok	268
 日落	ri Glok	268
 日落	ri luo	268
 日落而息	Glet Glok Geo Gxit	8
@@ -367420,7 +367352,7 @@ use_preset_vocabulary: false
 日落而息	Glet luo Geo xi	8
 日落而息	Glet luo er Gxit	8
 日落而息	Glet luo er xi	8
-日落而息	Wnit Glok Geo Gxit	8
+日落而息	Wniak Glok Geo Gxit	8
 日落而息	ri Glok Geo Gxit	8
 日落而息	ri Glok Geo xi	8
 日落而息	ri Glok er Gxit	8
@@ -367433,7 +367365,7 @@ use_preset_vocabulary: false
 日落西山	Glet Glok Gxi shan	23
 日落西山	Glet luo Gxi Gsan	23
 日落西山	Glet luo Gxi shan	23
-日落西山	Wnit Glok Gxi Gsan	23
+日落西山	Wniak Glok Gxi Gsan	23
 日落西山	ri Glok Gxi Gsan	23
 日落西山	ri Glok Gxi shan	23
 日落西山	ri luo Gxi Gsan	23
@@ -367443,7 +367375,7 @@ use_preset_vocabulary: false
 日薄西山	Glet Gpok Gxi shan	10
 日薄西山	Glet bo Gxi Gsan	10
 日薄西山	Glet bo Gxi shan	10
-日薄西山	Wnit Gpok Gxi Gsan	10
+日薄西山	Wniak Gpok Gxi Gsan	10
 日薄西山	ri Gpok Gxi Gsan	10
 日薄西山	ri Gpok Gxi shan	10
 日薄西山	ri bo Gxi Gsan	10
@@ -367451,7 +367383,7 @@ use_preset_vocabulary: false
 日薄西山	ri bo xi shan	10
 日蚀	Glet Gsïk	33
 日蚀	Glet shi	33
-日蚀	Wnit Gsïk	33
+日蚀	Wniak Gsïk	33
 日蚀	ri Gsïk	33
 日蚀	ri shi	33
 日行千里	Glet Gxin Gqiên Gli	16
@@ -367459,8 +367391,8 @@ use_preset_vocabulary: false
 日行千里	Glet Whên Gqiên Gli	16
 日行千里	Glet xing Gqiên Gli	16
 日行千里	Glet xing qian Gli	16
-日行千里	Wnit Gxin Gqiên Gli	16
-日行千里	Wnit Whên Gqiên Gli	16
+日行千里	Wniak Gxin Gqiên Gli	16
+日行千里	Wniak Whên Gqiên Gli	16
 日行千里	ri Gxin Gqiên Gli	16
 日行千里	ri Gxin qian Gli	16
 日行千里	ri xing Gqiên Gli	16
@@ -367468,49 +367400,48 @@ use_preset_vocabulary: false
 日行千里	ri xing qian li	16
 日见	Glet Gjiên	153
 日见	Glet jian	153
-日见	Wnit Gjiên	153
+日见	Wniak Gjiên	153
 日见	ri Gjiên	153
 日见	ri jian	153
 日记	Glet Gji	639
-日记	Wnit Gji	639
+日记	Wniak Gji	639
 日记	ri Gji	639
 日记	ri ji	639
 日记本	Glet Gji Gben	22
-日记本	Wnit Gji Gben	22
+日记本	Wniak Gji Gben	22
 日记本	ri Gji Gben	22
 日记本	ri ji ben	22
 日语	Glet Gyu	200000
-日语	Wnit Gyu	200000
+日语	Wniak Gyu	200000
 日语	ri Gyu	200000
 日语	ri yu	200000
 日货	Glet Gfo	28
 日货	Glet huo	28
-日货	Wnit Gfo	28
+日货	Wniak Gfo	28
 日货	ri Gfo	28
 日货	ri huo	28
 日资	Glet Gzï	31
 日资	Glet zi	31
-日资	Wnit Gzï	31
+日资	Wniak Gzï	31
 日资	ri Gzï	31
 日资	ri zi	31
 日趋	Glet Gqyu	926
 日趋	Glet qu	926
-日趋	Wnit Gqyu	926
+日趋	Wniak Gqyu	926
 日趋	ri Gqyu	926
 日趋	ri qu	926
 日间	Gnit Ggan	143
 日间	Gnit jian	143
-日间	Wlet Ggan	143
 日间	ri Ggan	143
 日间	ri jian	143
 日隆	Glet Glung	155
 日隆	Glet long	155
-日隆	Wnit Glung	155
+日隆	Wniak Glung	155
 日隆	ri Glung	155
 日隆	ri long	155
 日食	Glet Gsïk	110
 日食	Glet shi	110
-日食	Wnit Gsïk	110
+日食	Wniak Gsïk	110
 日食	ri Gsïk	110
 日食	ri shi	110
 旦	Gdan	145000
@@ -367694,7 +367625,6 @@ use_preset_vocabulary: false
 旧教	jiu Ggau	9
 旧教	jiu jiao	9
 旧日	Gqiu Gnit	167
-旧日	Gqiu Wlet	167
 旧日	Gqiu ri	167
 旧日	jiu Gnit	167
 旧日	jiu ri	167
@@ -367936,7 +367866,7 @@ use_preset_vocabulary: false
 早教	zao Ggau	39
 早教	zao jiao	39
 早日	Gzau Glet	565
-早日	Gzau Wnit	565
+早日	Gzau Wniak	565
 早日	Gzau ri	565
 早日	zao Glet	565
 早日	zao ri	565
@@ -368015,7 +367945,7 @@ use_preset_vocabulary: false
 早知	zao Gzï	489
 早知	zao zhi	489
 早知今日	Gzau Gzï Gjin Glet	13
-早知今日	Gzau Gzï Gjin Wnit	13
+早知今日	Gzau Gzï Gjin Wniak	13
 早知今日	Gzau Gzï Gjin ri	13
 早知今日	Gzau zhi Gjin Glet	13
 早知今日	Gzau zhi Gjin ri	13
@@ -368123,7 +368053,7 @@ use_preset_vocabulary: false
 旭东	xu Gdung	11
 旭东	xu dong	11
 旭日	Gxiuk Glet	175
-旭日	Gxiuk Wnit	175
+旭日	Gxiuk Wniak	175
 旭日	Gxiuk ri	175
 旭日	xu Glet	175
 旭日	xu ri	175
@@ -368131,7 +368061,7 @@ use_preset_vocabulary: false
 旭日东升	Gxiuk Glet Gdung sheng	12
 旭日东升	Gxiuk Glet dong Gsen	12
 旭日东升	Gxiuk Glet dong sheng	12
-旭日东升	Gxiuk Wnit Gdung Gsen	12
+旭日东升	Gxiuk Wniak Gdung Gsen	12
 旭日东升	Gxiuk ri Gdung Gsen	12
 旭日东升	Gxiuk ri Gdung sheng	12
 旭日东升	Gxiuk ri dong Gsen	12
@@ -368718,10 +368648,10 @@ use_preset_vocabulary: false
 时断时续	shi duan shi Gxyuk	32
 时断时续	shi duan shi xu	32
 时日	Gsï Glet	377
-时日	Gsï Wnit	377
+时日	Gsï Wniak	377
 时日	Gsï ri	377
 时日	Gxi Glet	377
-时日	Gxi Wnit	377
+时日	Gxi Wniak	377
 时日	shi Glet	377
 时日	shi ri	377
 时时	Gsï Gsï	649
@@ -368888,12 +368818,12 @@ use_preset_vocabulary: false
 时而	shi Geo	515
 时而	shi er	515
 时至今日	Gsï Gzï Gjin Glet	212
-时至今日	Gsï Gzï Gjin Wnit	212
+时至今日	Gsï Gzï Gjin Wniak	212
 时至今日	Gsï Gzï Gjin ri	212
 时至今日	Gsï zhi Gjin Glet	212
 时至今日	Gsï zhi Gjin ri	212
 时至今日	Gxi Gzï Gjin Glet	212
-时至今日	Gxi Gzï Gjin Wnit	212
+时至今日	Gxi Gzï Gjin Wniak	212
 时至今日	shi Gzï Gjin Glet	212
 时至今日	shi Gzï Gjin ri	212
 时至今日	shi zhi Gjin Glet	212
@@ -369118,7 +369048,7 @@ use_preset_vocabulary: false
 旷开田	kuang kai tian	170
 旷日持久	Gkuong Glet Gcï Gjiu	74
 旷日持久	Gkuong Glet chi Gjiu	74
-旷日持久	Gkuong Wnit Gcï Gjiu	74
+旷日持久	Gkuong Wniak Gcï Gjiu	74
 旷日持久	Gkuong ri Gcï Gjiu	74
 旷日持久	Gkuong ri chi Gjiu	74
 旷日持久	kuang Glet Gcï Gjiu	74
@@ -370308,10 +370238,8 @@ use_preset_vocabulary: false
 明斯特	ming si Gtêt	8
 明斯特	ming si te	8
 明日	Gmiang Gnit	200000
-明日	Gmiang Wlet	200000
 明日	Gmiang ri	200000
 明日	Wmin Gnit	200000
-明日	Wmin Wlet	200000
 明日	ming Gnit	200000
 明日	ming ri	200000
 明日黄花	Gmin Gnit Gwong Gfa	8
@@ -370319,16 +370247,12 @@ use_preset_vocabulary: false
 明日黄花	Gmin Gnit Wfong Gfa	8
 明日黄花	Gmin Gnit huang Gfa	8
 明日黄花	Gmin Gnit huang hua	8
-明日黄花	Gmin Wlet Gwong Gfa	8
-明日黄花	Gmin Wlet Wfong Gfa	8
 明日黄花	Gmin ri Gwong Gfa	8
 明日黄花	Gmin ri Gwong hua	8
 明日黄花	Gmin ri huang Gfa	8
 明日黄花	Gmin ri huang hua	8
 明日黄花	Wmiang Gnit Gwong Gfa	8
 明日黄花	Wmiang Gnit Wfong Gfa	8
-明日黄花	Wmiang Wlet Gwong Gfa	8
-明日黄花	Wmiang Wlet Wfong Gfa	8
 明日黄花	ming Gnit Gwong Gfa	8
 明日黄花	ming Gnit Gwong hua	8
 明日黄花	ming Gnit huang Gfa	8
@@ -371506,7 +371430,7 @@ use_preset_vocabulary: false
 昔年	xi Gniên	132
 昔年	xi nian	132
 昔日	Gxit Glet	1373
-昔日	Gxit Wnit	1373
+昔日	Gxit Wniak	1373
 昔日	Gxit ri	1373
 昔日	xi Glet	1373
 昔日	xi ri	1373
@@ -371750,10 +371674,10 @@ use_preset_vocabulary: false
 星期天	xing Gqi tian	304
 星期天	xing qi tian	304
 星期日	Gxin Gqi Glet	170
-星期日	Gxin Gqi Wnit	170
+星期日	Gxin Gqi Wniak	170
 星期日	Gxin Gqi ri	170
 星期日	Wxiang Gqi Glet	170
-星期日	Wxiang Gqi Wnit	170
+星期日	Wxiang Gqi Wniak	170
 星期日	xing Gqi Glet	170
 星期日	xing Gqi ri	170
 星期日	xing qi ri	170
@@ -372174,7 +372098,7 @@ use_preset_vocabulary: false
 春播	chun Gbo	58
 春播	chun bo	58
 春日	Gcun Glet	60
-春日	Gcun Wnit	60
+春日	Gcun Wniak	60
 春日	Gcun ri	60
 春日	chun Glet	60
 春日	chun ri	60
@@ -372466,7 +372390,6 @@ use_preset_vocabulary: false
 昨天	zuo Gtiên	29707
 昨天	zuo tian	29707
 昨日	Gcok Gnit	175000
-昨日	Gcok Wlet	175000
 昨日	Gcok ri	175000
 昨日	zuo Gnit	175000
 昨日	zuo ri	175000
@@ -374900,7 +374823,9 @@ use_preset_vocabulary: false
 暅	Gxyuon	13540
 暅	geng	13540
 暆	Gyi	4331
+暇	Gha	108856
 暇	Gxia	108856
+暇	xia	108856
 暋	Gmin	5169
 暌	Gkui	4660
 暍	Ghot	4465
@@ -375174,7 +375099,7 @@ use_preset_vocabulary: false
 暗探	an Gton	27
 暗探	an tan	27
 暗无天日	Gngon Gwu Gtiên Glet	37
-暗无天日	Gngon Gwu Gtiên Wnit	37
+暗无天日	Gngon Gwu Gtiên Wniak	37
 暗无天日	Gngon Gwu Gtiên ri	37
 暗无天日	Gngon Gwu tian Glet	37
 暗无天日	Gngon Gwu tian ri	37
@@ -379308,7 +379233,7 @@ use_preset_vocabulary: false
 有望	you Gwong	25802
 有望	you wang	25802
 有朝一日	Gyiu Gzêu Gyit Glet	180
-有朝一日	Gyiu Gzêu Gyit Wnit	180
+有朝一日	Gyiu Gzêu Gyit Wniak	180
 有朝一日	Gyiu Gzêu Gyit ri	180
 有朝一日	Gyiu Gzêu yi Glet	180
 有朝一日	Gyiu Gzêu yi ri	180
@@ -380891,7 +380816,7 @@ use_preset_vocabulary: false
 朔方	shuo Gfong	73
 朔方	shuo fang	73
 朔日	Gsok Glet	15
-朔日	Gsok Wnit	15
+朔日	Gsok Wniak	15
 朔日	Gsok ri	15
 朔日	shuo Glet	15
 朔日	shuo ri	15
@@ -381523,7 +381448,7 @@ use_preset_vocabulary: false
 朝政	chao Gzen	687
 朝政	chao zheng	687
 朝日	Gzêu Glet	105
-朝日	Gzêu Wnit	105
+朝日	Gzêu Wniak	105
 朝日	Gzêu ri	105
 朝日	zhao Glet	105
 朝日	zhao ri	105
@@ -383015,7 +382940,7 @@ use_preset_vocabulary: false
 末座	mo Gco	19
 末座	mo zuo	19
 末日	Gmot Glet	173
-末日	Gmot Wnit	173
+末日	Gmot Wniak	173
 末日	Gmot ri	173
 末日	mo Glet	173
 末日	mo ri	173
@@ -383317,7 +383242,7 @@ use_preset_vocabulary: false
 本族语	Gben zu Gyu	12
 本族语	ben zu yu	12
 本日	Gben Glet	43
-本日	Gben Wnit	43
+本日	Gben Wniak	43
 本日	Gben ri	43
 本日	ben ri	43
 本月	Gben Gnyuot	1510
@@ -384915,24 +384840,29 @@ use_preset_vocabulary: false
 机架	Gji Gga	26
 机架	Gji jia	26
 机架	ji jia	26
+机械	Gji Ggai	32077
 机械	Gji Gkai	32077
 机械	Gji xie	32077
 机械	ji xie	32077
+机械功	Gji Ggai Ggung	24
 机械功	Gji Gkai Ggung	24
 机械功	Gji Gkai gong	24
 机械功	Gji xie Ggung	24
 机械功	Gji xie gong	24
 机械功	ji xie gong	24
+机械化	Gji Ggai Gfa	841
 机械化	Gji Gkai Gfa	841
 机械化	Gji Gkai hua	841
 机械化	Gji xie Gfa	841
 机械化	Gji xie hua	841
 机械化	ji xie hua	841
+机械厂	Gji Ggai Gcong	356
 机械厂	Gji Gkai Gcong	356
 机械厂	Gji Gkai chang	356
 机械厂	Gji xie Gcong	356
 机械厂	Gji xie chang	356
 机械厂	ji xie chang	356
+机械唯物主义	Gji Ggai Gwi Gwut Gzu Gyi	19
 机械唯物主义	Gji Gkai Gwi Gwut Gzu Gyi	19
 机械唯物主义	Gji Gkai Gwi Gwut zhu Gyi	19
 机械唯物主义	Gji Gkai Gwi wu Gzu Gyi	19
@@ -384950,11 +384880,13 @@ use_preset_vocabulary: false
 机械唯物主义	Gji xie wei wu Gzu Gyi	19
 机械唯物主义	Gji xie wei wu zhu Gyi	19
 机械唯物主义	ji xie wei wu zhu yi	19
+机械学	Gji Ggai Ghok	17
 机械学	Gji Gkai Ghok	17
 机械学	Gji Gkai xue	17
 机械学	Gji xie Ghok	17
 机械学	Gji xie xue	17
 机械学	ji xie xue	17
+机械工业部	Gji Ggai Ggung Gyêk Gpu	33
 机械工业部	Gji Gkai Ggung Gyêk Gpu	33
 机械工业部	Gji Gkai Ggung Gyêk bu	33
 机械工业部	Gji Gkai Ggung ye Gpu	33
@@ -384972,22 +384904,28 @@ use_preset_vocabulary: false
 机械工业部	Gji xie gong ye Gpu	33
 机械工业部	Gji xie gong ye bu	33
 机械工业部	ji xie gong ye bu	33
+机械师	Gji Ggai Gsï	36
 机械师	Gji Gkai Gsï	36
 机械师	Gji Gkai shi	36
 机械师	Gji xie Gsï	36
 机械师	Gji xie shi	36
 机械师	ji xie shi	36
+机械式	Gji Ggai Gsïk	86
 机械式	Gji Gkai Gsïk	86
 机械式	Gji Gkai shi	86
 机械式	Gji xie Gsïk	86
 机械式	Gji xie shi	86
 机械式	ji xie shi	86
+机械性	Gji Ggai Gxin	48
+机械性	Gji Ggai Wxiang	48
 机械性	Gji Gkai Gxin	48
 机械性	Gji Gkai Wxiang	48
 机械性	Gji Gkai xing	48
 机械性	Gji xie Gxin	48
 机械性	Gji xie xing	48
 机械性	ji xie xing	48
+机械性能	Gji Ggai Gxin Glên	33
+机械性能	Gji Ggai Wxiang Glên	33
 机械性能	Gji Gkai Gxin Glên	33
 机械性能	Gji Gkai Gxin neng	33
 机械性能	Gji Gkai Wxiang Glên	33
@@ -384998,12 +384936,15 @@ use_preset_vocabulary: false
 机械性能	Gji xie xing Glên	33
 机械性能	Gji xie xing neng	33
 机械性能	ji xie xing neng	33
+机械手	Gji Ggai Gseu	35
+机械手	Gji Ggai Gxiu	35
 机械手	Gji Gkai Gseu	35
 机械手	Gji Gkai Gxiu	35
 机械手	Gji Gkai shou	35
 机械手	Gji xie Gseu	35
 机械手	Gji xie shou	35
 机械手	ji xie shou	35
+机械效率	Gji Ggai Ghau Glyut	12
 机械效率	Gji Gkai Ghau Glyut	12
 机械效率	Gji Gkai Ghau lv	12
 机械效率	Gji Gkai xiao Glyut	12
@@ -385013,25 +384954,31 @@ use_preset_vocabulary: false
 机械效率	Gji xie xiao Glyut	12
 机械效率	Gji xie xiao lv	12
 机械效率	ji xie xiao lv	12
+机械波	Gji Ggai Gbo	10
 机械波	Gji Gkai Gbo	10
 机械波	Gji xie Gbo	10
 机械波	ji xie bo	10
+机械系	Gji Ggai Gxi	28
 机械系	Gji Gkai Gxi	28
 机械系	Gji xie Gxi	28
 机械系	ji xie xi	28
+机械能	Gji Ggai Glên	115
 机械能	Gji Gkai Glên	115
 机械能	Gji Gkai neng	115
 机械能	Gji xie Glên	115
 机械能	Gji xie neng	115
 机械能	ji xie neng	115
+机械表	Gji Ggai Gbiêu	11
 机械表	Gji Gkai Gbiêu	11
 机械表	Gji Gkai biao	11
 机械表	Gji xie Gbiêu	11
 机械表	Gji xie biao	11
 机械表	ji xie biao	11
+机械论	Gji Ggai Glun	23
 机械论	Gji Gkai Glun	23
 机械论	Gji xie Glun	23
 机械论	ji xie lun	23
+机械设备	Gji Ggai Gsêt Gpêi	8
 机械设备	Gji Gkai Gsêt Gpêi	8
 机械设备	Gji Gkai Gsêt bei	8
 机械设备	Gji Gkai she Gpêi	8
@@ -385041,6 +384988,7 @@ use_preset_vocabulary: false
 机械设备	Gji xie she Gpêi	8
 机械设备	Gji xie she bei	8
 机械设备	ji xie she bei	8
+机械运动	Gji Ggai Gyun Gtung	47
 机械运动	Gji Gkai Gyun Gtung	47
 机械运动	Gji Gkai Gyun dong	47
 机械运动	Gji xie Gyun Gtung	47
@@ -385100,6 +385048,7 @@ use_preset_vocabulary: false
 机群系统	Gji qun Gxi tong	13
 机群系统	ji qun xi tong	13
 机翼	Gji Gyêt	486
+机翼	Gji Wyit	486
 机翼	Gji yi	486
 机翼	ji yi	486
 机耕	Gji Ggang	13
@@ -388135,19 +388084,17 @@ use_preset_vocabulary: false
 来料加工	lai liao jia Ggung	29
 来料加工	lai liao jia gong	29
 来日	Glai Gnit	25171
-来日	Glai Wlet	25171
 来日	Glêi Gnit	25171
-来日	Glêi Wlet	25171
 来日	Glêi ri	25171
 来日	lai Gnit	25171
 来日	lai ri	25171
 来日大难	Glai Glet Gtai Glan	12
-来日大难	Glai Wnit Gtai Glan	12
+来日大难	Glai Wniak Gtai Glan	12
 来日大难	Glêi Glet Gtai Glan	12
 来日大难	Glêi Glet Gtai nan	12
 来日大难	Glêi Glet da Glan	12
 来日大难	Glêi Glet da nan	12
-来日大难	Glêi Wnit Gtai Glan	12
+来日大难	Glêi Wniak Gtai Glan	12
 来日大难	Glêi ri Gtai Glan	12
 来日大难	Glêi ri Gtai nan	12
 来日大难	Glêi ri da Glan	12
@@ -388161,12 +388108,12 @@ use_preset_vocabulary: false
 来日大难	lai ri da Glan	12
 来日大难	lai ri da nan	12
 来日方长	Glai Glet Gfong Gcong	20
-来日方长	Glai Wnit Gfong Gcong	20
+来日方长	Glai Wniak Gfong Gcong	20
 来日方长	Glêi Glet Gfong Gcong	20
 来日方长	Glêi Glet Gfong chang	20
 来日方长	Glêi Glet fang Gcong	20
 来日方长	Glêi Glet fang chang	20
-来日方长	Glêi Wnit Gfong Gcong	20
+来日方长	Glêi Wniak Gfong Gcong	20
 来日方长	Glêi ri Gfong Gcong	20
 来日方长	Glêi ri Gfong chang	20
 来日方长	Glêi ri fang Gcong	20
@@ -390834,7 +390781,7 @@ use_preset_vocabulary: false
 松散	song Gsan	291
 松散	song san	291
 松日	Gsung Glet	5030
-松日	Gsung Wnit	5030
+松日	Gsung Wniak	5030
 松日	Gsung ri	5030
 松日	song Glet	5030
 松日	song ri	5030
@@ -391356,6 +391303,7 @@ use_preset_vocabulary: false
 极右派	ji you Gpai	9
 极右派	ji you pai	9
 极右翼	Gjik Gyiu Gyêt	11
+极右翼	Gjik Gyiu Wyit	11
 极右翼	Gjik Gyiu yi	11
 极右翼	Gjik you Gyêt	11
 极右翼	Gjik you yi	11
@@ -392872,6 +392820,7 @@ use_preset_vocabulary: false
 枪栓	Gqiong shuan	38
 枪栓	qiang Gson	38
 枪栓	qiang shuan	38
+枪械	Gqiong Ggai	195
 枪械	Gqiong Gkai	195
 枪械	Gqiong xie	195
 枪械	qiang Gkai	195
@@ -393405,7 +393354,6 @@ use_preset_vocabulary: false
 某年	mou Gniên	68
 某年	mou nian	68
 某日	Gmêu Gnit	81
-某日	Gmêu Wlet	81
 某日	Gmêu ri	81
 某日	mou Gnit	81
 某日	mou ri	81
@@ -395240,7 +395188,7 @@ use_preset_vocabulary: false
 标准局	biao zhun Gjyuk	21
 标准局	biao zhun ju	21
 标准日本语	Gbiêu Gzun Glet Gben Gyu	40000
-标准日本语	Gbiêu Gzun Wnit Gben Gyu	40000
+标准日本语	Gbiêu Gzun Wniak Gben Gyu	40000
 标准日本语	Gbiêu Gzun ri Gben Gyu	40000
 标准日本语	Gbiêu zhun Glet Gben Gyu	40000
 标准日本语	Gbiêu zhun ri Gben Gyu	40000
@@ -395348,7 +395296,7 @@ use_preset_vocabulary: false
 标新立异	biao Gxin li Gyi	48
 标新立异	biao xin li yi	48
 标日	Gbiêu Glet	12319
-标日	Gbiêu Wnit	12319
+标日	Gbiêu Wniak	12319
 标日	Gbiêu ri	12319
 标日	biao Glet	12319
 标日	biao ri	12319
@@ -397441,12 +397389,12 @@ use_preset_vocabulary: false
 格斯尔	ge si Geo	7
 格斯尔	ge si er	7
 格朗日	Ggiêt Glong Glet	30
-格朗日	Ggiêt Glong Wnit	30
+格朗日	Ggiêt Glong Wniak	30
 格朗日	Ggiêt Glong ri	30
 格朗日	Ggiêt lang Glet	30
 格朗日	Ggiêt lang ri	30
 格朗日	Wgak Glong Glet	30
-格朗日	Wgak Glong Wnit	30
+格朗日	Wgak Glong Wniak	30
 格朗日	ge Glong Glet	30
 格朗日	ge Glong ri	30
 格朗日	ge lang Glet	30
@@ -400624,8 +400572,10 @@ use_preset_vocabulary: false
 梯级	Gti ji	107
 梯级	ti ji	107
 梯队	Gti Gdui	106
+械	Ggai	145000
 械	Gkai	145000
 械	xie	145000
+械斗	Ggai Gdêu	100000
 械斗	Gkai Gdêu	100000
 械斗	Gkai dou	100000
 械斗	xie Gdêu	100000
@@ -404848,7 +404798,7 @@ use_preset_vocabulary: false
 次方	ci Gfong	18
 次方	ci fang	18
 次日	Gcï Glet	1719
-次日	Gcï Wnit	1719
+次日	Gcï Wniak	1719
 次日	Gcï ri	1719
 次日	ci Glet	1719
 次日	ci ri	1719
@@ -407564,10 +407514,10 @@ use_preset_vocabulary: false
 正方形	zheng fang Gxin	81
 正方形	zheng fang xing	81
 正日	Gzen Glet	21
-正日	Gzen Wnit	21
+正日	Gzen Wniak	21
 正日	Gzen ri	21
 正日	Wzang Glet	21
-正日	Wzang Wnit	21
+正日	Wzang Wniak	21
 正日	zheng Glet	21
 正日	zheng ri	21
 正旦	Gzen Gdan	65
@@ -411711,9 +411661,9 @@ use_preset_vocabulary: false
 每周六	mei zhou Gliuk	12
 每周六	mei zhou liu	12
 每周日	Gmêi Gjiu Glet	7
-每周日	Gmêi Gjiu Wnit	7
+每周日	Gmêi Gjiu Wniak	7
 每周日	Gmêi Gzeu Glet	7
-每周日	Gmêi Gzeu Wnit	7
+每周日	Gmêi Gzeu Wniak	7
 每周日	Gmêi Gzeu ri	7
 每周日	Gmêi zhou Glet	7
 每周日	Gmêi zhou ri	7
@@ -411768,7 +411718,6 @@ use_preset_vocabulary: false
 每支	mei Gzï	34
 每支	mei zhi	34
 每日	Gmêi Gnit	66941
-每日	Gmêi Wlet	66941
 每日	Gmêi ri	66941
 每日	mei Gnit	66941
 每日	mei ri	66941
@@ -411928,7 +411877,7 @@ use_preset_vocabulary: false
 毒打	du da	74
 毒日头	Gtuk Glet Gtêu	14
 毒日头	Gtuk Glet tou	14
-毒日头	Gtuk Wnit Gtêu	14
+毒日头	Gtuk Wniak Gtêu	14
 毒日头	Gtuk ri Gtêu	14
 毒日头	Gtuk ri tou	14
 毒日头	du Glet Gtêu	14
@@ -412402,6 +412351,7 @@ use_preset_vocabulary: false
 比美	Gbi mei	15
 比美	bi mei	15
 比翼	Gbi Gyêt	10
+比翼	Gbi Wyit	10
 比翼	Gbi yi	10
 比翼	bi yi	10
 比肩	Gbi Gjiên	52
@@ -417339,11 +417289,13 @@ use_preset_vocabulary: false
 水网	shui Gwong	108
 水网	shui wang	108
 水翼	Gsui Gyêt	23
+水翼	Gsui Wyit	23
 水翼	Gsui yi	23
 水翼	shui Gyêt	23
 水翼	shui yi	23
 水翼船	Gsui Gyêt Gcon	24
 水翼船	Gsui Gyêt chuan	24
+水翼船	Gsui Wyit Gcon	24
 水翼船	Gsui yi Gcon	24
 水翼船	Gsui yi chuan	24
 水翼船	shui Gyêt Gcon	24
@@ -419916,10 +419868,8 @@ use_preset_vocabulary: false
 江心	Ggong Gxin	114
 江心	jiang Gxin	114
 江心	jiang xin	114
-江心屿	Ggong Gxin Gxyu	7
-江心屿	Ggong Gxin yu	7
-江心屿	jiang Gxin Gxyu	7
-江心屿	jiang Gxin yu	7
+江心屿	Ggong Gxin Gyu	7
+江心屿	jiang Gxin Gyu	7
 江心屿	jiang xin yu	7
 江心洲	Ggong Gxin Gjiu	15
 江心洲	Ggong Gxin Gzeu	15
@@ -420013,8 +419963,8 @@ use_preset_vocabulary: false
 江河日下	Ggong Gho Glet Gha	21
 江河日下	Ggong Gho Glet Wga	21
 江河日下	Ggong Gho Glet xia	21
-江河日下	Ggong Gho Wnit Gha	21
-江河日下	Ggong Gho Wnit Wga	21
+江河日下	Ggong Gho Wniak Gha	21
+江河日下	Ggong Gho Wniak Wga	21
 江河日下	Ggong Gho ri Gha	21
 江河日下	Ggong Gho ri xia	21
 江河日下	Ggong he Glet Gha	21
@@ -421099,8 +421049,10 @@ use_preset_vocabulary: false
 汪一鸣	wang yi Gmin	22
 汪一鸣	wang yi ming	22
 汪万翼	Gwong Gwan Gyêt	7
+汪万翼	Gwong Gwan Wyit	7
 汪万翼	Gwong Gwan yi	7
 汪万翼	Gwong Wman Gyêt	7
+汪万翼	Gwong Wman Wyit	7
 汪万翼	wang Gwan Gyêt	7
 汪万翼	wang Gwan yi	7
 汪万翼	wang wan yi	7
@@ -421927,9 +421879,9 @@ use_preset_vocabulary: false
 沃罗格	wo luo Ggiêt	10
 沃罗格	wo luo ge	10
 沃罗涅日	Gwot Glo Gniêt Glet	25
-沃罗涅日	Gwot Glo Gniêt Wnit	25
+沃罗涅日	Gwot Glo Gniêt Wniak	25
 沃罗涅日	Gwuk Glo Gniêt Glet	25
-沃罗涅日	Gwuk Glo Gniêt Wnit	25
+沃罗涅日	Gwuk Glo Gniêt Wniak	25
 沃罗涅日	Gwuk Glo Gniêt ri	25
 沃罗涅日	Gwuk Glo nie Glet	25
 沃罗涅日	Gwuk Glo nie ri	25
@@ -422738,6 +422690,7 @@ use_preset_vocabulary: false
 沔阳	Gmiên yang	1061
 沔阳	mian Gyong	1061
 沔阳	mian yang	1061
+沕	Gmi	30000
 沕	Gwut	30000
 沕	wu	30000
 沕死	Gwut Gsï	100000
@@ -423929,7 +423882,7 @@ use_preset_vocabulary: false
 没日没夜	Gmêt Glet Gmêt ye	34
 没日没夜	Gmêt Glet mei Gya	34
 没日没夜	Gmêt Glet mei ye	34
-没日没夜	Gmêt Wnit Gmêt Gya	34
+没日没夜	Gmêt Wniak Gmêt Gya	34
 没日没夜	Gmêt ri Gmêt Gya	34
 没日没夜	Gmêt ri Gmêt ye	34
 没日没夜	Gmêt ri mei Gya	34
@@ -424179,16 +424132,21 @@ use_preset_vocabulary: false
 沥	li	101334
 沥山	Gliak Gsan	100000
 沥山	Gliak shan	100000
+沥山	Wlit Gsan	100000
 沥山	li Gsan	100000
 沥山	li shan	100000
 沥青	Glit Gqin	243
 沥青	Glit Wqiang	243
 沥青	Glit qing	243
+沥青	Wliak Gqin	243
+沥青	Wliak Wqiang	243
 沥青	li Gqin	243
 沥青	li qing	243
 沥青路	Glit Gqin Glu	35
 沥青路	Glit Wqiang Glu	35
 沥青路	Glit qing Glu	35
+沥青路	Wliak Gqin Glu	35
+沥青路	Wliak Wqiang Glu	35
 沥青路	li Gqin Glu	35
 沥青路	li qing Glu	35
 沥青路	li qing lu	35
@@ -426603,7 +426561,7 @@ use_preset_vocabulary: false
 法制局	fa zhi ju	8
 法制日报	Gfat Gzï Glet Gbau	8
 法制日报	Gfat Gzï Glet bao	8
-法制日报	Gfat Gzï Wnit Gbau	8
+法制日报	Gfat Gzï Wniak Gbau	8
 法制日报	Gfat Gzï ri Gbau	8
 法制日报	Gfat Gzï ri bao	8
 法制日报	Gfat zhi Glet Gbau	8
@@ -431518,7 +431476,7 @@ use_preset_vocabulary: false
 派息	Gpai xi	73
 派息	pai xi	73
 派息日	Gpai Gxit Glet	11
-派息日	Gpai Gxit Wnit	11
+派息日	Gpai Gxit Wniak	11
 派息日	Gpai Gxit ri	11
 派息日	Gpai xi Glet	11
 派息日	Gpai xi ri	11
@@ -432810,35 +432768,43 @@ use_preset_vocabulary: false
 浐	Gsan	14560
 浐	chan	14560
 浑	Gfen	120000
+浑	Gwun	120000
 浑	hun	120000
 浑仪	Gfen Gyi	46
+浑仪	Wwun Gyi	46
 浑仪	hun Gyi	46
 浑仪	hun yi	46
 浑厚	Gfen Ghêu	504
 浑厚	Gfen hou	504
+浑厚	Wwun Ghêu	504
 浑厚	hun Ghêu	504
 浑厚	hun hou	504
 浑噩	Gfen Gngok	7
 浑噩	Gfen e	7
+浑噩	Wwun Gngok	7
 浑噩	hun Gngok	7
 浑噩	hun e	7
 浑圆	Gfen Gyuon	95
 浑圆	Gfen yuan	95
+浑圆	Wwun Gyuon	95
 浑圆	hun Gyuon	95
 浑圆	hun yuan	95
 浑天仪	Gfen Gtiên Gyi	31
 浑天仪	Gfen tian Gyi	31
+浑天仪	Wwun Gtiên Gyi	31
 浑天仪	hun Gtiên Gyi	31
 浑天仪	hun tian Gyi	31
 浑天仪	hun tian yi	31
 浑朴	Gfen Gpuk	14
 浑朴	Gfen piao	14
+浑朴	Wwun Gpuk	14
 浑朴	hun Gpuk	14
 浑朴	hun piao	14
 浑水摸鱼	Gfen Gsui Gmo Gniê	15
 浑水摸鱼	Gfen Gsui Gmo yu	15
 浑水摸鱼	Gfen shui Gmo Gniê	15
 浑水摸鱼	Gfen shui Gmo yu	15
+浑水摸鱼	Wwun Gsui Gmo Gniê	15
 浑水摸鱼	hun Gsui Gmo Gniê	15
 浑水摸鱼	hun Gsui Gmo yu	15
 浑水摸鱼	hun shui Gmo Gniê	15
@@ -432846,36 +432812,44 @@ use_preset_vocabulary: false
 浑水摸鱼	hun shui mo yu	15
 浑江	Gfen Ggong	20
 浑江	Gfen jiang	20
+浑江	Wwun Ggong	20
 浑江	hun Ggong	20
 浑江	hun jiang	20
 浑江市	Gfen Ggong Gsï	9
 浑江市	Gfen Ggong shi	9
 浑江市	Gfen jiang Gsï	9
 浑江市	Gfen jiang shi	9
+浑江市	Wwun Ggong Gsï	9
 浑江市	hun Ggong Gsï	9
 浑江市	hun Ggong shi	9
 浑江市	hun jiang Gsï	9
 浑江市	hun jiang shi	9
 浑沌	Gfen Gcon	18
 浑沌	Gfen dun	18
+浑沌	Wwun Gcon	18
 浑沌	hun Gcon	18
 浑沌	hun dun	18
 浑河	Gfen Gho	105
 浑河	Gfen he	105
+浑河	Wwun Gho	105
 浑河	hun Gho	105
 浑河	hun he	105
 浑浊	Gfen Gcok	191
 浑浊	Gfen zhuo	191
+浑浊	Wwun Gcok	191
 浑浊	hun Gcok	191
 浑浊	hun zhuo	191
 浑浑噩噩	Gfen Gfen Gngok Gngok	64
 浑浑噩噩	Gfen Gfen Gngok e	64
 浑浑噩噩	Gfen Gfen e Gngok	64
 浑浑噩噩	Gfen Gfen e e	64
+浑浑噩噩	Gfen Wwun Gngok Gngok	64
 浑浑噩噩	Gfen hun Gngok Gngok	64
 浑浑噩噩	Gfen hun Gngok e	64
 浑浑噩噩	Gfen hun e Gngok	64
 浑浑噩噩	Gfen hun e e	64
+浑浑噩噩	Wwun Gfen Gngok Gngok	64
+浑浑噩噩	Wwun Wwun Gngok Gngok	64
 浑浑噩噩	hun Gfen Gngok Gngok	64
 浑浑噩噩	hun Gfen Gngok e	64
 浑浑噩噩	hun Gfen e Gngok	64
@@ -432886,24 +432860,28 @@ use_preset_vocabulary: false
 浑浑噩噩	hun hun e e	64
 浑源	Gfen Gyuên	15
 浑源	Gfen yuan	15
+浑源	Wwun Gyuên	15
 浑源	hun Gyuên	15
 浑源	hun yuan	15
 浑源县	Gfen Gyuên Gxiên	11
 浑源县	Gfen Gyuên xian	11
 浑源县	Gfen yuan Gxiên	11
 浑源县	Gfen yuan xian	11
+浑源县	Wwun Gyuên Gxiên	11
 浑源县	hun Gyuên Gxiên	11
 浑源县	hun Gyuên xian	11
 浑源县	hun yuan Gxiên	11
 浑源县	hun yuan xian	11
 浑然	Gfen Glên	48
 浑然	Gfen ran	48
+浑然	Wwun Glên	48
 浑然	hun Glên	48
 浑然	hun ran	48
 浑然一体	Gfen Glên Gyit Gti	48
 浑然一体	Gfen Glên yi Gti	48
 浑然一体	Gfen ran Gyit Gti	48
 浑然一体	Gfen ran yi Gti	48
+浑然一体	Wwun Glên Gyit Gti	48
 浑然一体	hun Glên Gyit Gti	48
 浑然一体	hun Glên yi Gti	48
 浑然一体	hun ran Gyit Gti	48
@@ -432917,6 +432895,7 @@ use_preset_vocabulary: false
 浑然不知	Gfen ran Gbuk zhi	13
 浑然不知	Gfen ran bu Gzï	13
 浑然不知	Gfen ran bu zhi	13
+浑然不知	Wwun Glên Gbuk Gzï	13
 浑然不知	hun Glên Gbuk Gzï	13
 浑然不知	hun Glên Gbuk zhi	13
 浑然不知	hun Glên bu Gzï	13
@@ -432933,6 +432912,7 @@ use_preset_vocabulary: false
 浑然不觉	Gfen ran Gbuk jue	43
 浑然不觉	Gfen ran bu Gjyuêk	43
 浑然不觉	Gfen ran bu jue	43
+浑然不觉	Wwun Glên Gbuk Gjyuêk	43
 浑然不觉	hun Glên Gbuk Gjyuêk	43
 浑然不觉	hun Glên Gbuk jue	43
 浑然不觉	hun Glên bu Gjyuêk	43
@@ -432950,6 +432930,8 @@ use_preset_vocabulary: false
 浑然天成	Gfen ran Gtiên cheng	20
 浑然天成	Gfen ran tian Gcen	20
 浑然天成	Gfen ran tian cheng	20
+浑然天成	Wwun Glên Gtiên Gcen	20
+浑然天成	Wwun Glên Gtiên Wsang	20
 浑然天成	hun Glên Gtiên Gcen	20
 浑然天成	hun Glên Gtiên cheng	20
 浑然天成	hun Glên tian Gcen	20
@@ -432960,14 +432942,17 @@ use_preset_vocabulary: false
 浑然天成	hun ran tian cheng	20
 浑蛋	Gfen Gtan	14
 浑蛋	Gfen dan	14
+浑蛋	Wwun Gtan	14
 浑蛋	hun Gtan	14
 浑蛋	hun dan	14
 浑象	Gfen Gxiong	30
 浑象	Gfen xiang	30
+浑象	Wwun Gxiong	30
 浑象	hun Gxiong	30
 浑象	hun xiang	30
-浑身	Gfen Gsen	1496
-浑身	Gfen shen	1496
+浑身	Gwun Gsen	1496
+浑身	Gwun shen	1496
+浑身	Wfen Gsen	1496
 浑身	hun Gsen	1496
 浑身	hun shen	1496
 浑身解数	Gfen Gsen Ggai Gsu	38
@@ -432978,6 +432963,7 @@ use_preset_vocabulary: false
 浑身解数	Gfen shen Ggai shu	38
 浑身解数	Gfen shen xie Gsu	38
 浑身解数	Gfen shen xie shu	38
+浑身解数	Wwun Gsen Ggai Gsu	38
 浑身解数	hun Gsen Ggai Gsu	38
 浑身解数	hun Gsen Ggai shu	38
 浑身解数	hun Gsen xie Gsu	38
@@ -436899,11 +436885,15 @@ use_preset_vocabulary: false
 淅川	xi Gcon	33
 淅川	xi chuan	33
 淅沥	Gxit Glit	16
+淅沥	Gxit Wliak	16
 淅沥	Gxit li	16
 淅沥	xi Glit	16
 淅沥	xi li	16
 淅淅沥沥	Gxit Gxit Glit Glit	26
+淅淅沥沥	Gxit Gxit Glit Wliak	26
 淅淅沥沥	Gxit Gxit Glit li	26
+淅淅沥沥	Gxit Gxit Wliak Glit	26
+淅淅沥沥	Gxit Gxit Wliak Wliak	26
 淅淅沥沥	Gxit Gxit li Glit	26
 淅淅沥沥	Gxit Gxit li li	26
 淅淅沥沥	Gxit xi Glit Glit	26
@@ -438607,7 +438597,6 @@ use_preset_vocabulary: false
 混战	hun zhan	551
 混日子	Gfen Gnit Gzï	45
 混日子	Gfen Gnit zi	45
-混日子	Gfen Wlet Gzï	45
 混日子	Gfen ri Gzï	45
 混日子	Gfen ri zi	45
 混日子	hun Gnit Gzï	45
@@ -446748,10 +446737,10 @@ use_preset_vocabulary: false
 潜望镜	qian Gwong jing	185
 潜望镜	qian wang Gjiang	185
 潜望镜	qian wang jing	185
-潜水	Gqiên Gsui	25609
-潜水	Gqiên shui	25609
-潜水	qian Gsui	25609
-潜水	qian shui	25609
+潜水	Gqiên Gsui	100000
+潜水	Gqiên shui	100000
+潜水	qian Gsui	100000
+潜水	qian shui	100000
 潜水员	Gqiên Gsui Gyuon	47
 潜水员	Gqiên Gsui yuan	47
 潜水员	Gqiên shui Gyuon	47
@@ -451352,7 +451341,7 @@ use_preset_vocabulary: false
 烈性酒	lie xing Gjiu	25
 烈性酒	lie xing jiu	25
 烈日	Gliêt Glet	118
-烈日	Gliêt Wnit	118
+烈日	Gliêt Wniak	118
 烈日	Gliêt ri	118
 烈日	lie Glet	118
 烈日	lie ri	118
@@ -451360,7 +451349,7 @@ use_preset_vocabulary: false
 烈日当空	Gliêt Glet Gdong kong	10
 烈日当空	Gliêt Glet dang Gkung	10
 烈日当空	Gliêt Glet dang kong	10
-烈日当空	Gliêt Wnit Gdong Gkung	10
+烈日当空	Gliêt Wniak Gdong Gkung	10
 烈日当空	Gliêt ri Gdong Gkung	10
 烈日当空	Gliêt ri Gdong kong	10
 烈日当空	Gliêt ri dang Gkung	10
@@ -460798,7 +460787,7 @@ use_preset_vocabulary: false
 狗急跳墙	gou ji tiao Gqiong	27
 狗急跳墙	gou ji tiao qiang	27
 狗日	Ggiêu Glet	162
-狗日	Ggiêu Wnit	162
+狗日	Ggiêu Wniak	162
 狗日	Ggiêu ri	162
 狗日	gou Glet	162
 狗日	gou ri	162
@@ -473539,10 +473528,10 @@ use_preset_vocabulary: false
 生效	sheng Ghau	200000
 生效	sheng xiao	200000
 生日	Gsên Glet	6028
-生日	Gsên Wnit	6028
+生日	Gsên Wniak	6028
 生日	Gsên ri	6028
 生日	Wsang Glet	6028
-生日	Wsang Wnit	6028
+生日	Wsang Wniak	6028
 生日	sheng Glet	6028
 生日	sheng ri	6028
 生旦净	Gsên Gdan Gqin	7
@@ -476301,7 +476290,7 @@ use_preset_vocabulary: false
 甲子年	jia zi Gniên	8
 甲子年	jia zi nian	8
 甲子日	Ggat Gzï Glet	21
-甲子日	Ggat Gzï Wnit	21
+甲子日	Ggat Gzï Wniak	21
 甲子日	Ggat Gzï ri	21
 甲子日	Ggat zi Glet	21
 甲子日	Ggat zi ri	21
@@ -482997,7 +482986,7 @@ use_preset_vocabulary: false
 登记在册	deng Gji zai ce	201
 登记在册	deng ji zai ce	201
 登记日	Gdên Gji Glet	347
-登记日	Gdên Gji Wnit	347
+登记日	Gdên Gji Wniak	347
 登记日	Gdên Gji ri	347
 登记日	deng Gji Glet	347
 登记日	deng Gji ri	347
@@ -484118,23 +484107,23 @@ use_preset_vocabulary: false
 白旗	bai Gqi	304
 白旗	bai qi	304
 白日	Gpak Glet	192
-白日	Gpak Wnit	192
+白日	Gpak Wniak	192
 白日	Gpak ri	192
 白日	Wpêt Glet	192
-白日	Wpêt Wnit	192
+白日	Wpêt Wniak	192
 白日	bai Glet	192
 白日	bai ri	192
 白日做梦	Gpak Glet Gzu Gmung	18
 白日做梦	Gpak Glet Gzu meng	18
 白日做梦	Gpak Glet zuo Gmung	18
 白日做梦	Gpak Glet zuo meng	18
-白日做梦	Gpak Wnit Gzu Gmung	18
+白日做梦	Gpak Wniak Gzu Gmung	18
 白日做梦	Gpak ri Gzu Gmung	18
 白日做梦	Gpak ri Gzu meng	18
 白日做梦	Gpak ri zuo Gmung	18
 白日做梦	Gpak ri zuo meng	18
 白日做梦	Wpêt Glet Gzu Gmung	18
-白日做梦	Wpêt Wnit Gzu Gmung	18
+白日做梦	Wpêt Wniak Gzu Gmung	18
 白日做梦	bai Glet Gzu Gmung	18
 白日做梦	bai Glet Gzu meng	18
 白日做梦	bai Glet zuo Gmung	18
@@ -484145,11 +484134,11 @@ use_preset_vocabulary: false
 白日做梦	bai ri zuo meng	18
 白日梦	Gpak Glet Gmung	24
 白日梦	Gpak Glet meng	24
-白日梦	Gpak Wnit Gmung	24
+白日梦	Gpak Wniak Gmung	24
 白日梦	Gpak ri Gmung	24
 白日梦	Gpak ri meng	24
 白日梦	Wpêt Glet Gmung	24
-白日梦	Wpêt Wnit Gmung	24
+白日梦	Wpêt Wniak Gmung	24
 白日梦	bai Glet Gmung	24
 白日梦	bai Glet meng	24
 白日梦	bai ri Gmung	24
@@ -485171,20 +485160,20 @@ use_preset_vocabulary: false
 白虎通	bai hu Gtung	23
 白虎通	bai hu tong	23
 白虹贯日	Gpak Gfung Gguon Glet	42
-白虹贯日	Gpak Gfung Gguon Wnit	42
+白虹贯日	Gpak Gfung Gguon Wniak	42
 白虹贯日	Gpak Gfung Gguon ri	42
 白虹贯日	Gpak Gfung guan Glet	42
 白虹贯日	Gpak Gfung guan ri	42
 白虹贯日	Gpak Wgong Gguon Glet	42
-白虹贯日	Gpak Wgong Gguon Wnit	42
+白虹贯日	Gpak Wgong Gguon Wniak	42
 白虹贯日	Gpak hong Gguon Glet	42
 白虹贯日	Gpak hong Gguon ri	42
 白虹贯日	Gpak hong guan Glet	42
 白虹贯日	Gpak hong guan ri	42
 白虹贯日	Wpêt Gfung Gguon Glet	42
-白虹贯日	Wpêt Gfung Gguon Wnit	42
+白虹贯日	Wpêt Gfung Gguon Wniak	42
 白虹贯日	Wpêt Wgong Gguon Glet	42
-白虹贯日	Wpêt Wgong Gguon Wnit	42
+白虹贯日	Wpêt Wgong Gguon Wniak	42
 白虹贯日	bai Gfung Gguon Glet	42
 白虹贯日	bai Gfung Gguon ri	42
 白虹贯日	bai Gfung guan Glet	42
@@ -486164,10 +486153,10 @@ use_preset_vocabulary: false
 百余招	bai Gyu zhao	21
 百余招	bai yu zhao	21
 百余日	Gbak Gyu Glet	9
-百余日	Gbak Gyu Wnit	9
+百余日	Gbak Gyu Wniak	9
 百余日	Gbak Gyu ri	9
 百余日	Wbêt Gyu Glet	9
-百余日	Wbêt Gyu Wnit	9
+百余日	Wbêt Gyu Wniak	9
 百余日	bai Gyu Glet	9
 百余日	bai Gyu ri	9
 百余日	bai yu ri	9
@@ -487652,30 +487641,28 @@ use_preset_vocabulary: false
 百无聊赖	bai Gwu liao Glai	60
 百无聊赖	bai wu liao lai	60
 百日	Gbak Gnit	137
-百日	Gbak Wlet	137
 百日	Gbak ri	137
 百日	Wbêt Gnit	137
-百日	Wbêt Wlet	137
 百日	bai Gnit	137
 百日	bai ri	137
 百日咳	Gbak Glet Gkiêt	27
 百日咳	Gbak Glet ke	27
-百日咳	Gbak Wnit Gkiêt	27
+百日咳	Gbak Wniak Gkiêt	27
 百日咳	Gbak ri Gkiêt	27
 百日咳	Gbak ri ke	27
 百日咳	Wbêt Glet Gkiêt	27
-百日咳	Wbêt Wnit Gkiêt	27
+百日咳	Wbêt Wniak Gkiêt	27
 百日咳	bai Glet Gkiêt	27
 百日咳	bai Glet ke	27
 百日咳	bai ri Gkiêt	27
 百日咳	bai ri ke	27
 百日维新	Gbak Glet Gwi Gxin	26
 百日维新	Gbak Glet wei Gxin	26
-百日维新	Gbak Wnit Gwi Gxin	26
+百日维新	Gbak Wniak Gwi Gxin	26
 百日维新	Gbak ri Gwi Gxin	26
 百日维新	Gbak ri wei Gxin	26
 百日维新	Wbêt Glet Gwi Gxin	26
-百日维新	Wbêt Wnit Gwi Gxin	26
+百日维新	Wbêt Wniak Gwi Gxin	26
 百日维新	bai Glet Gwi Gxin	26
 百日维新	bai Glet wei Gxin	26
 百日维新	bai ri Gwi Gxin	26
@@ -488877,7 +488864,7 @@ use_preset_vocabulary: false
 皮影戏	pi ying xi	41
 皮损	Gpi Gsun	41
 皮日休	Gpi Glet Gxiu	275
-皮日休	Gpi Wnit Gxiu	275
+皮日休	Gpi Wniak Gxiu	275
 皮日休	Gpi ri Gxiu	275
 皮日休	pi ri xiu	275
 皮条	Gpi Gtiêu	22
@@ -490869,14 +490856,22 @@ use_preset_vocabulary: false
 目不斜视	mu bu Gxia shi	32
 目不斜视	mu bu xie Gsï	32
 目不斜视	mu bu xie shi	32
-目不暇接	Gmuk Gbuk Gxia Gjiêt	53
-目不暇接	Gmuk Gbuk Gxia jie	53
-目不暇接	Gmuk bu Gxia Gjiêt	53
-目不暇接	Gmuk bu Gxia jie	53
-目不暇接	mu Gbuk Gxia Gjiêt	53
-目不暇接	mu Gbuk Gxia jie	53
-目不暇接	mu bu Gxia Gjiêt	53
-目不暇接	mu bu Gxia jie	53
+目不暇接	Gmuk Gbuk Gha Gjiêt	53
+目不暇接	Gmuk Gbuk Gha jie	53
+目不暇接	Gmuk Gbuk Wxia Gjiêt	53
+目不暇接	Gmuk Gbuk xia Gjiêt	53
+目不暇接	Gmuk Gbuk xia jie	53
+目不暇接	Gmuk bu Gha Gjiêt	53
+目不暇接	Gmuk bu Gha jie	53
+目不暇接	Gmuk bu xia Gjiêt	53
+目不暇接	Gmuk bu xia jie	53
+目不暇接	mu Gbuk Gha Gjiêt	53
+目不暇接	mu Gbuk Gha jie	53
+目不暇接	mu Gbuk xia Gjiêt	53
+目不暇接	mu Gbuk xia jie	53
+目不暇接	mu bu Gha Gjiêt	53
+目不暇接	mu bu Gha jie	53
+目不暇接	mu bu xia Gjiêt	53
 目不暇接	mu bu xia jie	53
 目不识丁	Gmuk Gbuk Gsïk Gdin	22
 目不识丁	Gmuk Gbuk Gsïk Wdiang	22
@@ -497563,7 +497558,7 @@ use_preset_vocabulary: false
 短日照植物	Gdon Glet zhao Gzïk wu	7
 短日照植物	Gdon Glet zhao zhi Gwut	7
 短日照植物	Gdon Glet zhao zhi wu	7
-短日照植物	Gdon Wnit Gzêu Gzïk Gwut	7
+短日照植物	Gdon Wniak Gzêu Gzïk Gwut	7
 短日照植物	Gdon ri Gzêu Gzïk Gwut	7
 短日照植物	Gdon ri Gzêu Gzïk wu	7
 短日照植物	Gdon ri Gzêu zhi Gwut	7
@@ -504160,7 +504155,7 @@ use_preset_vocabulary: false
 祖拜尔	zu bai er	17
 祖日桓	Gzu Glet Gfon	5008
 祖日桓	Gzu Glet huan	5008
-祖日桓	Gzu Wnit Gfon	5008
+祖日桓	Gzu Wniak Gfon	5008
 祖日桓	Gzu ri Gfon	5008
 祖日桓	Gzu ri huan	5008
 祖日桓	zu ri huan	5008
@@ -508200,7 +508195,7 @@ use_preset_vocabulary: false
 秋收起义	Gqiu shou Gqi Gyi	103
 秋收起义	qiu shou qi yi	103
 秋日	Gqiu Glet	39
-秋日	Gqiu Wnit	39
+秋日	Gqiu Wniak	39
 秋日	Gqiu ri	39
 秋日	qiu ri	39
 秋景	Gqiu Gjin	13
@@ -510350,7 +510345,7 @@ use_preset_vocabulary: false
 秦惠王	qin hui wang	14
 秦日纲	Gqin Glet Ggong	11
 秦日纲	Gqin Glet gang	11
-秦日纲	Gqin Wnit Ggong	11
+秦日纲	Gqin Wniak Ggong	11
 秦日纲	Gqin ri Ggong	11
 秦日纲	Gqin ri gang	11
 秦日纲	qin ri gang	11
@@ -513717,8 +513712,10 @@ use_preset_vocabulary: false
 空智大师	kong zhi Gtai shi	25
 空智大师	kong zhi da Gsï	25
 空智大师	kong zhi da shi	25
-空暇	Gkung Gxia	8
-空暇	kong Gxia	8
+空暇	Gkung Gha	8
+空暇	Gkung Wxia	8
+空暇	Gkung xia	8
+空暇	kong Gha	8
 空暇	kong xia	8
 空架子	Gkung Gga Gzï	7
 空架子	Gkung Gga zi	7
@@ -517293,7 +517290,7 @@ use_preset_vocabulary: false
 笋瓜	Wxyun Ggua	11
 笍	Glui	4865
 笍	zhui	4865
-笏	Gfet	71606
+笏	Gwut	71606
 笏	hu	71606
 笐	Ggong	5300
 笐	Ghong	5085
@@ -520633,7 +520630,6 @@ use_preset_vocabulary: false
 第七招	di qi Gzêu	7
 第七招	di qi zhao	7
 第七日	Gti Gqit Gnit	25
-第七日	Gti Gqit Wlet	25
 第七日	Gti Gqit ri	25
 第七日	Gti qi Gnit	25
 第七日	Gti qi ri	25
@@ -521491,7 +521487,6 @@ use_preset_vocabulary: false
 第三方	di Gsan fang	134
 第三方	di san fang	134
 第三日	Gti Gsan Gnit	92
-第三日	Gti Gsan Wlet	92
 第三日	Gti Gsan ri	92
 第三日	di Gsan Gnit	92
 第三日	di Gsan ri	92
@@ -523476,7 +523471,6 @@ use_preset_vocabulary: false
 第二支	di er Gzï	18
 第二支	di er zhi	18
 第二日	Gti Geo Gnit	175117
-第二日	Gti Geo Wlet	175117
 第二日	Gti Geo ri	175117
 第二日	Gti er Gnit	175117
 第二日	Gti er ri	175117
@@ -524270,7 +524264,6 @@ use_preset_vocabulary: false
 第五招	di wu Gzêu	18
 第五招	di wu zhao	18
 第五日	Gti Gng Gnit	18
-第五日	Gti Gng Wlet	18
 第五日	Gti Gng ri	18
 第五日	Gti wu Gnit	18
 第五日	Gti wu ri	18
@@ -524502,7 +524495,6 @@ use_preset_vocabulary: false
 第八支	di ba Gzï	26
 第八支	di ba zhi	26
 第八日	Gti Gbat Gnit	8
-第八日	Gti Gbat Wlet	8
 第八日	Gti Gbat ri	8
 第八日	Gti ba Gnit	8
 第八日	Gti ba ri	8
@@ -524667,7 +524659,6 @@ use_preset_vocabulary: false
 第六招	di liu Gzêu	8
 第六招	di liu zhao	8
 第六日	Gti Gliuk Gnit	18
-第六日	Gti Gliuk Wlet	18
 第六日	Gti Gliuk ri	18
 第六日	Gti liu Gnit	18
 第六日	Gti liu ri	18
@@ -525876,10 +525867,8 @@ use_preset_vocabulary: false
 第十招	di shi Gzêu	8
 第十招	di shi zhao	8
 第十日	Gti Gxit Gnit	18
-第十日	Gti Gxit Wlet	18
 第十日	Gti Gxit ri	18
 第十日	Gti Wset Gnit	18
-第十日	Gti Wset Wlet	18
 第十日	Gti shi Gnit	18
 第十日	Gti shi ri	18
 第十日	di Gxit Gnit	18
@@ -526655,7 +526644,6 @@ use_preset_vocabulary: false
 第四招	di si Gzêu	30
 第四招	di si zhao	30
 第四日	Gti Gsï Gnit	64
-第四日	Gti Gsï Wlet	64
 第四日	Gti Gsï ri	64
 第四日	Gti si Gnit	64
 第四日	Gti si ri	64
@@ -527915,7 +527903,7 @@ use_preset_vocabulary: false
 签署	qian Gsu	2276
 签署	qian shu	2276
 签署日	Gqiên Gsu Glet	11
-签署日	Gqiên Gsu Wnit	11
+签署日	Gqiên Gsu Wniak	11
 签署日	Gqiên Gsu ri	11
 签署日	Gqiên shu Glet	11
 签署日	Gqiên shu ri	11
@@ -528040,6 +528028,7 @@ use_preset_vocabulary: false
 简单易行	jian Gdan Gyi Gxin	35
 简单易行	jian Gdan Gyi xing	35
 简单易行	jian dan yi xing	35
+简单机械	Ggan Gdan Gji Ggai	30
 简单机械	Ggan Gdan Gji Gkai	30
 简单机械	Ggan Gdan Gji xie	30
 简单机械	jian Gdan Gji Gkai	30
@@ -533004,7 +532993,7 @@ use_preset_vocabulary: false
 素数	Gsu shu	50149
 素数	su shu	50149
 素日	Gsu Glet	188
-素日	Gsu Wnit	188
+素日	Gsu Wniak	188
 素日	Gsu ri	188
 素日	su ri	188
 素昧平生	Gsu Gmi Gpin Gsên	15
@@ -535271,7 +535260,7 @@ use_preset_vocabulary: false
 红旗谱	hong Gqi Gpu	14
 红旗谱	hong qi pu	14
 红日	Gfung Glet	94
-红日	Gfung Wnit	94
+红日	Gfung Wniak	94
 红日	Gfung ri	94
 红日	hong Glet	94
 红日	hong ri	94
@@ -536157,6 +536146,7 @@ use_preset_vocabulary: false
 纣王	zhou Gwong	73
 纣王	zhou wang	73
 纤	Gqiên	120000
+纤	Gxiên	120000
 纤	xian	120000
 纤夫	Gqiên Gfu	296
 纤夫	qian Gfu	296
@@ -536201,8 +536191,8 @@ use_preset_vocabulary: false
 纤手	Gqiên Gseu	32
 纤手	Gqiên Gxiu	32
 纤手	Gqiên shou	32
-纤手	qian Gseu	32
-纤手	qian shou	32
+纤手	xian Gseu	32
+纤手	xian shou	32
 纤柔	Gqiên Glêu	7
 纤柔	Gqiên rou	7
 纤柔	xian Glêu	7
@@ -536227,7 +536217,7 @@ use_preset_vocabulary: false
 纤瘦	Gqiên shou	9
 纤瘦	xian Gsêu	9
 纤瘦	xian shou	9
-纤细	Gqiên Gxi	196
+纤细	Gxiên Gxi	196
 纤细	xian Gxi	196
 纤细	xian xi	196
 纤绳	Gqiên Gsen	10
@@ -536758,7 +536748,7 @@ use_preset_vocabulary: false
 纪念性	Gji nian xing	28
 纪念性	ji nian xing	28
 纪念日	Gji Gniên Glet	266
-纪念日	Gji Gniên Wnit	266
+纪念日	Gji Gniên Wniak	266
 纪念日	Gji Gniên ri	266
 纪念日	Gji nian Glet	266
 纪念日	Gji nian ri	266
@@ -539460,7 +539450,7 @@ use_preset_vocabulary: false
 终成	zhong Gcen	7
 终成	zhong cheng	7
 终日	Gzung Glet	259
-终日	Gzung Wnit	259
+终日	Gzung Wniak	259
 终日	Gzung ri	259
 终日	zhong Glet	259
 终日	zhong ri	259
@@ -545798,6 +545788,7 @@ use_preset_vocabulary: false
 缴枪	Gjiêu qiang	25
 缴枪	jiao Gqiong	25
 缴枪	jiao qiang	25
+缴械	Gjiêu Ggai	74
 缴械	Gjiêu Gkai	74
 缴械	Gjiêu xie	74
 缴械	jiao Gkai	74
@@ -547613,10 +547604,10 @@ use_preset_vocabulary: false
 罗格	luo Ggiêt	12
 罗格	luo ge	12
 罗格日	Glo Ggiêt Glet	7
-罗格日	Glo Ggiêt Wnit	7
+罗格日	Glo Ggiêt Wniak	7
 罗格日	Glo Ggiêt ri	7
 罗格日	Glo Wgak Glet	7
-罗格日	Glo Wgak Wnit	7
+罗格日	Glo Wgak Wniak	7
 罗格日	Glo ge Glet	7
 罗格日	Glo ge ri	7
 罗格日	luo Ggiêt Glet	7
@@ -552169,6 +552160,7 @@ use_preset_vocabulary: false
 羽翅	Gyu chi	10
 羽翅	yu chi	10
 羽翼	Gyu Gyêt	120
+羽翼	Gyu Wyit	120
 羽翼	Gyu yi	120
 羽翼	yu yi	120
 羽联	Gyu Gliên	7
@@ -552268,6 +552260,7 @@ use_preset_vocabulary: false
 翅果	chi Gguo	28
 翅果	chi guo	28
 翅翼	Gcï Gyêt	9
+翅翼	Gcï Wyit	9
 翅翼	Gcï yi	9
 翅翼	chi Gyêt	9
 翅翼	chi yi	9
@@ -552295,7 +552288,7 @@ use_preset_vocabulary: false
 翌年	yi Gniên	839
 翌年	yi nian	839
 翌日	Gyit Glet	54
-翌日	Gyit Wnit	54
+翌日	Gyit Wniak	54
 翌日	Gyit ri	54
 翌日	yi Glet	54
 翌日	yi ri	54
@@ -552774,32 +552767,41 @@ use_preset_vocabulary: false
 翻飞	Gfan Gfui	112
 翻飞	Gfan fei	112
 翻飞	fan fei	112
+翼	Gyit	126072
 翼	Gyêt	126072
 翼	yi	126072
 翼侧	Gyêt Gcêt	24
 翼侧	Gyêt Gzêt	24
 翼侧	Gyêt ce	24
+翼侧	Wyit Gcêt	24
+翼侧	Wyit Gzêt	24
 翼侧	yi Gzêt	24
 翼侧	yi ce	24
 翼型	Gyêt Gxin	18
 翼型	Gyêt xing	18
+翼型	Wyit Gxin	18
 翼型	yi Gxin	18
 翼型	yi xing	18
 翼城	Gyêt Gcen	45
 翼城	Gyêt Wsang	45
 翼城	Gyêt cheng	45
+翼城	Wyit Gcen	45
+翼城	Wyit Wsang	45
 翼城	yi Gcen	45
 翼城	yi cheng	45
 翼尖	Gyêt Gjiên	32
 翼尖	Gyêt jian	32
+翼尖	Wyit Gjiên	32
 翼尖	yi Gjiên	32
 翼尖	yi jian	32
 翼展	Gyêt Gzên	150
 翼展	Gyêt zhan	150
+翼展	Wyit Gzên	150
 翼展	yi Gzên	150
 翼展	yi zhan	150
 翼形	Gyêt Gxin	7
 翼形	Gyêt xing	7
+翼形	Wyit Gxin	7
 翼形	yi Gxin	7
 翼形	yi xing	7
 翼手目	Gyêt Gseu Gmuk	12
@@ -552807,27 +552809,34 @@ use_preset_vocabulary: false
 翼手目	Gyêt Gxiu Gmuk	12
 翼手目	Gyêt shou Gmuk	12
 翼手目	Gyêt shou mu	12
+翼手目	Wyit Gseu Gmuk	12
+翼手目	Wyit Gxiu Gmuk	12
 翼手目	yi Gseu Gmuk	12
 翼手目	yi Gseu mu	12
 翼手目	yi shou Gmuk	12
 翼手目	yi shou mu	12
 翼板	Gyêt Gban	16
+翼板	Wyit Gban	16
 翼板	yi Gban	16
 翼板	yi ban	16
 翼根	Gyêt Ggiên	27
 翼根	Gyêt gen	27
+翼根	Wyit Ggiên	27
 翼根	yi Ggiên	27
 翼根	yi gen	27
 翼状	Gyêt Gcong	15
 翼状	Gyêt zhuang	15
+翼状	Wyit Gcong	15
 翼状	yi Gcong	15
 翼状	yi zhuang	15
 翼胛	Gyêt Ggang	200000
 翼胛	Gyêt jia	200000
+翼胛	Wyit Ggang	200000
 翼胛	yi Ggang	200000
 翼胛	yi jia	200000
 翼膀	Gyêt Gbong	150000
 翼膀	Gyêt bang	150000
+翼膀	Wyit Gbong	150000
 翼膀	yi Gbong	150000
 翼膀	yi bang	150000
 翾	Gxyuon	5362
@@ -562556,8 +562565,10 @@ use_preset_vocabulary: false
 胡杨林	hu yang Glin	277
 胡杨林	hu yang lin	277
 胡林翼	Gfu Glin Gyêt	14
+胡林翼	Gfu Glin Wyit	14
 胡林翼	Gfu Glin yi	14
 胡林翼	Gwu Glin Gyêt	14
+胡林翼	Gwu Glin Wyit	14
 胡林翼	hu Glin Gyêt	14
 胡林翼	hu Glin yi	14
 胡林翼	hu lin yi	14
@@ -569983,10 +569994,15 @@ use_preset_vocabulary: false
 自限性	zi Gxiên xing	7
 自限性	zi xian Gxin	7
 自限性	zi xian xing	7
-自顾不暇	Gcï Ggu Gbuk Gxia	37
-自顾不暇	Gcï Ggu bu Gxia	37
-自顾不暇	zi Ggu Gbuk Gxia	37
-自顾不暇	zi Ggu bu Gxia	37
+自顾不暇	Gcï Ggu Gbuk Gha	37
+自顾不暇	Gcï Ggu Gbuk Wxia	37
+自顾不暇	Gcï Ggu Gbuk xia	37
+自顾不暇	Gcï Ggu bu Gha	37
+自顾不暇	Gcï Ggu bu xia	37
+自顾不暇	zi Ggu Gbuk Gha	37
+自顾不暇	zi Ggu Gbuk xia	37
+自顾不暇	zi Ggu bu Gha	37
+自顾不暇	zi Ggu bu xia	37
 自顾不暇	zi gu bu xia	37
 自顾自	Gcï Ggu Gcï	50
 自顾自	Gcï Ggu zi	50
@@ -573445,7 +573461,7 @@ use_preset_vocabulary: false
 节俭	jie Gqiên	171
 节俭	jie jian	171
 节假日	Gjiêt Gga Glet	208
-节假日	Gjiêt Gga Wnit	208
+节假日	Gjiêt Gga Wniak	208
 节假日	Gjiêt Gga ri	208
 节假日	Gjiêt jia Glet	208
 节假日	Gjiêt jia ri	208
@@ -573537,7 +573553,7 @@ use_preset_vocabulary: false
 节支	jie Gzï	11
 节支	jie zhi	11
 节日	Gjiêt Glet	2105
-节日	Gjiêt Wnit	2105
+节日	Gjiêt Wniak	2105
 节日	Gjiêt ri	2105
 节日	jie Glet	2105
 节日	jie ri	2105
@@ -584273,18 +584289,23 @@ use_preset_vocabulary: false
 营队	ying Gdui	10
 营队	ying dui	10
 萦	Gyang	20000
-萦	ying	20000
-萦回	Gyang Gfui	9
-萦回	Gyang hui	9
+萦	Gyin	100000
+萦	ying	100000
+萦回	Gyin Gfui	9
+萦回	Gyin hui	9
+萦回	Wyang Gfui	9
 萦回	ying Gfui	9
 萦回	ying hui	9
-萦怀	Gyang Gfai	18
-萦怀	Gyang Wwai	18
-萦怀	Gyang huai	18
+萦怀	Gyin Gfai	18
+萦怀	Gyin Wwai	18
+萦怀	Gyin huai	18
+萦怀	Wyang Gfai	18
+萦怀	Wyang Wwai	18
 萦怀	ying Gfai	18
 萦怀	ying huai	18
-萦绕	Gyang Glêu	91
-萦绕	Gyang rao	91
+萦绕	Gyin Glêu	91
+萦绕	Gyin rao	91
+萦绕	Wyang Glêu	91
 萦绕	ying Glêu	91
 萦绕	ying rao	91
 萧	Gxiêu	120000
@@ -585521,7 +585542,7 @@ use_preset_vocabulary: false
 落拓	luo Gtot	27
 落拓	luo tuo	27
 落日	Glok Glet	104
-落日	Glok Wnit	104
+落日	Glok Wniak	104
 落日	Glok ri	104
 落日	luo Glet	104
 落日	luo ri	104
@@ -586771,7 +586792,7 @@ use_preset_vocabulary: false
 蒋方舟	jiang fang Gzeu	25256
 蒋方舟	jiang fang zhou	25256
 蒋日记	Gjiong Glet Gji	8
-蒋日记	Gjiong Wnit Gji	8
+蒋日记	Gjiong Wniak Gji	8
 蒋日记	Gjiong ri Gji	8
 蒋日记	jiang Glet Gji	8
 蒋日记	jiang ri Gji	8
@@ -587644,7 +587665,7 @@ use_preset_vocabulary: false
 蒸腾	zheng teng	133
 蒸蒸日上	Gzen Gzen Glet Gsong	59
 蒸蒸日上	Gzen Gzen Glet shang	59
-蒸蒸日上	Gzen Gzen Wnit Gsong	59
+蒸蒸日上	Gzen Gzen Wniak Gsong	59
 蒸蒸日上	Gzen Gzen ri Gsong	59
 蒸蒸日上	Gzen Gzen ri shang	59
 蒸蒸日上	Gzen zheng Glet Gsong	59
@@ -588590,7 +588611,7 @@ use_preset_vocabulary: false
 蔼	ai	108194
 蔽	Gbi	132930
 蔽日	Gbi Glet	41
-蔽日	Gbi Wnit	41
+蔽日	Gbi Wniak	41
 蔽日	Gbi ri	41
 蔽日	bi ri	41
 蔾	Gli	5919
@@ -591838,9 +591859,9 @@ use_preset_vocabulary: false
 蜜蜂	Gmit feng	360
 蜜蜂	mi Gfung	360
 蜜蜂	mi feng	360
-蜜饯	Gmit Gjiên	109
+蜜饯	Gmit Gqiên	109
 蜜饯	Gmit jian	109
-蜜饯	mi Gjiên	109
+蜜饯	mi Gqiên	109
 蜜饯	mi jian	109
 蜝	Gqi	5428
 蜞	Gqi	4929
@@ -592066,6 +592087,7 @@ use_preset_vocabulary: false
 蝉头	chan Gtêu	125020
 蝉头	chan tou	125020
 蝉翼	Gsên Gyêt	38
+蝉翼	Gsên Wyit	38
 蝉翼	Gsên yi	38
 蝉翼	chan Gyêt	38
 蝉翼	chan yi	38
@@ -598418,6 +598440,7 @@ use_preset_vocabulary: false
 襟怀	Gjin huai	24
 襟怀	jin huai	24
 襟翼	Gjin Gyêt	54
+襟翼	Gjin Wyit	54
 襟翼	Gjin yi	54
 襟翼	jin yi	54
 襡	Gtuk	4769
@@ -602939,7 +602962,7 @@ use_preset_vocabulary: false
 解放报	jie fang bao	42
 解放日报	Ggai Gfong Glet Gbau	50
 解放日报	Ggai Gfong Glet bao	50
-解放日报	Ggai Gfong Wnit Gbau	50
+解放日报	Ggai Gfong Wniak Gbau	50
 解放日报	Ggai Gfong ri Gbau	50
 解放日报	Ggai Gfong ri bao	50
 解放日报	Ggai fang Glet Gbau	50
@@ -606010,8 +606033,8 @@ use_preset_vocabulary: false
 议事日程	Gyi Gsï Glet Gcen	109
 议事日程	Gyi Gsï Glet Wcang	109
 议事日程	Gyi Gsï Glet cheng	109
-议事日程	Gyi Gsï Wnit Gcen	109
-议事日程	Gyi Gsï Wnit Wcang	109
+议事日程	Gyi Gsï Wniak Gcen	109
+议事日程	Gyi Gsï Wniak Wcang	109
 议事日程	Gyi Gsï ri Gcen	109
 议事日程	Gyi Gsï ri cheng	109
 议事日程	Gyi shi Glet Gcen	109
@@ -607075,10 +607098,8 @@ use_preset_vocabulary: false
 许方圆	xu fang Gyuon	7
 许方圆	xu fang yuan	7
 许日	Ghê Gnit	754
-许日	Ghê Wlet	754
 许日	Ghê ri	754
 许日	Gê Gnit	754
-许日	Gê Wlet	754
 许日	xu Gnit	754
 许日	xu ri	754
 许时	Ghê Gsï	4465
@@ -633930,7 +633951,6 @@ use_preset_vocabulary: false
 过数	guo shu	23
 过日子	Gguo Gnit Gzï	351
 过日子	Gguo Gnit zi	351
-过日子	Gguo Wlet Gzï	351
 过日子	Gguo ri Gzï	351
 过日子	Gguo ri zi	351
 过日子	guo ri zi	351
@@ -635090,15 +635110,15 @@ use_preset_vocabulary: false
 近旁	jin Gpong	21
 近旁	jin pang	21
 近日	Gqin Glet	2033
-近日	Gqin Wnit	2033
+近日	Gqin Wniak	2033
 近日	Gqin ri	2033
 近日	jin Glet	2033
 近日	jin ri	2033
 近日来	Gqin Glet Glai	43
 近日来	Gqin Glet Glêi	43
 近日来	Gqin Glet lai	43
-近日来	Gqin Wnit Glai	43
-近日来	Gqin Wnit Glêi	43
+近日来	Gqin Wniak Glai	43
+近日来	Gqin Wniak Glêi	43
 近日来	Gqin ri Glêi	43
 近日来	Gqin ri lai	43
 近日来	jin Glet Glêi	43
@@ -635107,7 +635127,7 @@ use_preset_vocabulary: false
 近日来	jin ri lai	43
 近日点	Gqin Glet Gdiên	34
 近日点	Gqin Glet dian	34
-近日点	Gqin Wnit Gdiên	34
+近日点	Gqin Wniak Gdiên	34
 近日点	Gqin ri Gdiên	34
 近日点	Gqin ri dian	34
 近日点	jin Glet Gdiên	34
@@ -637297,15 +637317,15 @@ use_preset_vocabulary: false
 连斯奇	lian si Gqi	15
 连斯奇	lian si qi	15
 连日	Gliên Glet	336
-连日	Gliên Wnit	336
+连日	Gliên Wniak	336
 连日	Gliên ri	336
 连日	lian Glet	336
 连日	lian ri	336
 连日来	Gliên Glet Glai	124
 连日来	Gliên Glet Glêi	124
 连日来	Gliên Glet lai	124
-连日来	Gliên Wnit Glai	124
-连日来	Gliên Wnit Glêi	124
+连日来	Gliên Wniak Glai	124
+连日来	Gliên Wniak Glêi	124
 连日来	Gliên ri Glêi	124
 连日来	Gliên ri lai	124
 连日来	lian Glet Glêi	124
@@ -637316,7 +637336,7 @@ use_preset_vocabulary: false
 连日连夜	Gliên Glet Gliên ye	17
 连日连夜	Gliên Glet lian Gya	17
 连日连夜	Gliên Glet lian ye	17
-连日连夜	Gliên Wnit Gliên Gya	17
+连日连夜	Gliên Wniak Gliên Gya	17
 连日连夜	Gliên ri Gliên Gya	17
 连日连夜	Gliên ri Gliên ye	17
 连日连夜	Gliên ri lian Gya	17
@@ -640287,7 +640307,7 @@ use_preset_vocabulary: false
 逐户	zhu Gfu	22
 逐户	zhu hu	22
 逐日	Gzuk Glet	77
-逐日	Gzuk Wnit	77
+逐日	Gzuk Wniak	77
 逐日	Gzuk ri	77
 逐日	zhu Glet	77
 逐日	zhu ri	77
@@ -642396,7 +642416,7 @@ use_preset_vocabulary: false
 遂行	sui xing	223
 遃	Gniên	4678
 遃	yan	4678
-遄	Gcon	73197
+遄	Gton	73197
 遄	chuan	73197
 遇	Gyu	100000
 遇上	Gyu Gsong	987
@@ -643378,7 +643398,7 @@ use_preset_vocabulary: false
 遮天盖地	zhe tian Ggai di	11
 遮天盖地	zhe tian gai di	11
 遮天蔽日	Gza Gtiên Gbi Glet	25041
-遮天蔽日	Gza Gtiên Gbi Wnit	25041
+遮天蔽日	Gza Gtiên Gbi Wniak	25041
 遮天蔽日	Gza Gtiên Gbi ri	25041
 遮天蔽日	Gza tian Gbi Glet	25041
 遮天蔽日	Gza tian Gbi ri	25041
@@ -644898,8 +644918,7 @@ use_preset_vocabulary: false
 那文秀	na wen xiu	9
 那日	Gla Glet	754
 那日	Gla Gnit	754
-那日	Gla Wlet	754
-那日	Gla Wnit	754
+那日	Gla Wniak	754
 那日	Gla ri	754
 那日	na Glet	754
 那日	na Gnit	754
@@ -645056,7 +645075,7 @@ use_preset_vocabulary: false
 那狗官	na gou Gguon	9
 那狗官	na gou guan	9
 那狗日	Gla Ggiêu Glet	8
-那狗日	Gla Ggiêu Wnit	8
+那狗日	Gla Ggiêu Wniak	8
 那狗日	Gla Ggiêu ri	8
 那狗日	Gla gou Glet	8
 那狗日	Gla gou ri	8
@@ -648853,6 +648872,7 @@ use_preset_vocabulary: false
 鄂尔泰	e er Gtai	21
 鄂尔泰	e er tai	21
 鄂尔浑	Gngok Geo Gfen	7
+鄂尔浑	Gngok Geo Wwun	7
 鄂尔浑	Gngok Geo hun	7
 鄂尔浑	Gngok er Gfen	7
 鄂尔浑	Gngok er hun	7
@@ -651786,7 +651806,7 @@ use_preset_vocabulary: false
 重见	zhong Gjiên	46
 重见	zhong jian	46
 重见天日	Gcung Gjiên Gtiên Glet	61
-重见天日	Gcung Gjiên Gtiên Wnit	61
+重见天日	Gcung Gjiên Gtiên Wniak	61
 重见天日	Gcung Gjiên Gtiên ri	61
 重见天日	Gcung Gjiên tian Glet	61
 重见天日	Gcung Gjiên tian ri	61
@@ -653247,8 +653267,8 @@ use_preset_vocabulary: false
 金日成	Gjin Glet Gcen	140
 金日成	Gjin Glet Wsang	140
 金日成	Gjin Glet cheng	140
-金日成	Gjin Wnit Gcen	140
-金日成	Gjin Wnit Wsang	140
+金日成	Gjin Wniak Gcen	140
+金日成	Gjin Wniak Wsang	140
 金日成	Gjin ri Gcen	140
 金日成	Gjin ri cheng	140
 金日成	jin ri cheng	140
@@ -653365,10 +653385,10 @@ use_preset_vocabulary: false
 金橘	Gjin ju	26
 金橘	jin ju	26
 金正日	Gjin Gzen Glet	352
-金正日	Gjin Gzen Wnit	352
+金正日	Gjin Gzen Wniak	352
 金正日	Gjin Gzen ri	352
 金正日	Gjin Wzang Glet	352
-金正日	Gjin Wzang Wnit	352
+金正日	Gjin Wzang Wniak	352
 金正日	Gjin zheng Glet	352
 金正日	Gjin zheng ri	352
 金正日	jin zheng ri	352
@@ -663344,7 +663364,7 @@ use_preset_vocabulary: false
 闰年	run Gniên	41
 闰年	run nian	41
 闰日	Glun Glet	11
-闰日	Glun Wnit	11
+闰日	Glun Wniak	11
 闰日	Glun ri	11
 闰日	run Glet	11
 闰日	run ri	11
@@ -663443,8 +663463,10 @@ use_preset_vocabulary: false
 闲时	Gxiên shi	142
 闲时	xian Gsï	142
 闲时	xian shi	142
-闲暇	Gxiên Gxia	25912
-闲暇	xian Gxia	25912
+闲暇	Gxiên Gha	25912
+闲暇	Gxiên Wxia	25912
+闲暇	Gxiên xia	25912
+闲暇	xian Gha	25912
 闲暇	xian xia	25912
 闲杂	Gxiên Gcat	65
 闲杂	Gxiên za	65
@@ -664446,14 +664468,14 @@ use_preset_vocabulary: false
 阆中	lang Gzung	33
 阆中	lang zhong	33
 阇	Gdu	72302
-阈	Gxyut	73648
+阈	Gyut	73648
 阈	yu	73648
-阈值	Gxyut Gzïk	30014
-阈值	Gxyut zhi	30014
+阈值	Gyut Gzïk	30014
+阈值	Gyut zhi	30014
 阈值	yu Gzïk	30014
 阈值	yu zhi	30014
-阈限	Gxyut Gxiên	56
-阈限	Gxyut xian	56
+阈限	Gyut Gxiên	56
+阈限	Gyut xian	56
 阈限	yu Gxiên	56
 阈限	yu xian	56
 阉	Gyên	154153
@@ -670119,6 +670141,7 @@ use_preset_vocabulary: false
 阿鲁沙	a Glu sha	12
 阿鲁沙	a lu sha	12
 阿鲁浑	Gnga Glu Gfen	24
+阿鲁浑	Gnga Glu Wwun	24
 阿鲁浑	Gnga Glu hun	24
 阿鲁浑	a Glu Gfen	24
 阿鲁浑	a Glu hun	24
@@ -671861,6 +671884,7 @@ use_preset_vocabulary: false
 陈少白	chen shao Gpak	19
 陈少白	chen shao bai	19
 陈尔翼	Gcen Geo Gyêt	14
+陈尔翼	Gcen Geo Wyit	14
 陈尔翼	Gcen Geo yi	14
 陈尔翼	Gcen er Gyêt	14
 陈尔翼	Gcen er yi	14
@@ -673684,7 +673708,7 @@ use_preset_vocabulary: false
 除息	chu Gxit	35
 除息	chu xi	35
 除息日	Gcu Gxit Glet	21
-除息日	Gcu Gxit Wnit	21
+除息日	Gcu Gxit Wniak	21
 除息日	Gcu Gxit ri	21
 除息日	Gcu xi Glet	21
 除息日	Gcu xi ri	21
@@ -673747,7 +673771,7 @@ use_preset_vocabulary: false
 除权	chu Gqyuon	65
 除权	chu quan	65
 除权除息日	Gcu Gqyuon Gcu Gxit Glet	24
-除权除息日	Gcu Gqyuon Gcu Gxit Wnit	24
+除权除息日	Gcu Gqyuon Gcu Gxit Wniak	24
 除权除息日	Gcu Gqyuon Gcu Gxit ri	24
 除权除息日	Gcu Gqyuon Gcu xi Glet	24
 除权除息日	Gcu Gqyuon Gcu xi ri	24
@@ -674776,6 +674800,7 @@ use_preset_vocabulary: false
 隌	Gngon	4343
 隌	Gyin	4667
 隌	an	4667
+隍	Gfong	90000
 隍	Gwong	90000
 隍	huang	90000
 随	Gqi	125000
@@ -675414,10 +675439,8 @@ use_preset_vocabulary: false
 隔断	ge Gton	102
 隔断	ge duan	102
 隔日	Ggat Gnit	27
-隔日	Ggat Wlet	27
 隔日	Ggat ri	27
 隔日	Wgiêt Gnit	27
-隔日	Wgiêt Wlet	27
 隔日	ge Gnit	27
 隔日	ge ri	27
 隔板	Ggat Gban	50
@@ -676401,6 +676424,7 @@ use_preset_vocabulary: false
 雄文	xiong Gwun	9
 雄文	xiong wen	9
 雄浑	Gxiung Gfen	180
+雄浑	Gxiung Wwun	180
 雄浑	Gxiung hun	180
 雄浑	xiong Gfen	180
 雄浑	xiong hun	180
@@ -678763,7 +678787,7 @@ use_preset_vocabulary: false
 雷敦	lei dun	11
 雷日科夫	Glui Glet Gkuo Gfu	7
 雷日科夫	Glui Glet ke Gfu	7
-雷日科夫	Glui Wnit Gkuo Gfu	7
+雷日科夫	Glui Wniak Gkuo Gfu	7
 雷日科夫	Glui ri Gkuo Gfu	7
 雷日科夫	Glui ri ke Gfu	7
 雷日科夫	lei Glet Gkuo Gfu	7
@@ -680436,10 +680460,10 @@ use_preset_vocabulary: false
 青天	qing Gtiên	130
 青天	qing tian	130
 青天白日	Gqin Gtiên Gpak Glet	70
-青天白日	Gqin Gtiên Gpak Wnit	70
+青天白日	Gqin Gtiên Gpak Wniak	70
 青天白日	Gqin Gtiên Gpak ri	70
 青天白日	Gqin Gtiên Wpêt Glet	70
-青天白日	Gqin Gtiên Wpêt Wnit	70
+青天白日	Gqin Gtiên Wpêt Wniak	70
 青天白日	Gqin Gtiên bai Glet	70
 青天白日	Gqin Gtiên bai ri	70
 青天白日	Gqin tian Gpak Glet	70
@@ -680447,9 +680471,9 @@ use_preset_vocabulary: false
 青天白日	Gqin tian bai Glet	70
 青天白日	Gqin tian bai ri	70
 青天白日	Wqiang Gtiên Gpak Glet	70
-青天白日	Wqiang Gtiên Gpak Wnit	70
+青天白日	Wqiang Gtiên Gpak Wniak	70
 青天白日	Wqiang Gtiên Wpêt Glet	70
-青天白日	Wqiang Gtiên Wpêt Wnit	70
+青天白日	Wqiang Gtiên Wpêt Wniak	70
 青天白日	qing Gtiên Gpak Glet	70
 青天白日	qing Gtiên Gpak ri	70
 青天白日	qing Gtiên bai Glet	70
@@ -681295,8 +681319,10 @@ use_preset_vocabulary: false
 青翠欲滴	qing Gcui yu di	9
 青翠欲滴	qing cui yu di	9
 青翼	Gqin Gyêt	18
+青翼	Gqin Wyit	18
 青翼	Gqin yi	18
 青翼	Wqiang Gyêt	18
+青翼	Wqiang Wyit	18
 青翼	qing Gyêt	18
 青翼	qing yi	18
 青联	Gqin Gliên	22
@@ -682123,7 +682149,7 @@ use_preset_vocabulary: false
 非一日之寒	Gfui Gyit Glet Gzï han	9
 非一日之寒	Gfui Gyit Glet zhi Ghon	9
 非一日之寒	Gfui Gyit Glet zhi han	9
-非一日之寒	Gfui Gyit Wnit Gzï Ghon	9
+非一日之寒	Gfui Gyit Wniak Gzï Ghon	9
 非一日之寒	Gfui Gyit ri Gzï Ghon	9
 非一日之寒	Gfui Gyit ri Gzï han	9
 非一日之寒	Gfui Gyit ri zhi Ghon	9
@@ -682217,7 +682243,7 @@ use_preset_vocabulary: false
 非党人士	fei dang ren shi	19
 非全日制	Gfui Gqyuon Glet Gzï	15
 非全日制	Gfui Gqyuon Glet zhi	15
-非全日制	Gfui Gqyuon Wnit Gzï	15
+非全日制	Gfui Gqyuon Wniak Gzï	15
 非全日制	Gfui Gqyuon ri Gzï	15
 非全日制	Gfui Gqyuon ri zhi	15
 非全日制	Gfui quan Glet Gzï	15
@@ -685211,7 +685237,7 @@ use_preset_vocabulary: false
 韩方	han Gfong	22
 韩方	han fang	22
 韩日	Ghon Glet	11
-韩日	Ghon Wnit	11
+韩日	Ghon Wniak	11
 韩日	Ghon ri	11
 韩日	han Glet	11
 韩日	han ri	11
@@ -689250,7 +689276,7 @@ use_preset_vocabulary: false
 风向标	feng xiang biao	50
 风吹日晒	Gfung Gcui Glet Gsai	156
 风吹日晒	Gfung Gcui Glet shai	156
-风吹日晒	Gfung Gcui Wnit Gsai	156
+风吹日晒	Gfung Gcui Wniak Gsai	156
 风吹日晒	Gfung Gcui ri Gsai	156
 风吹日晒	Gfung Gcui ri shai	156
 风吹日晒	Gfung chui Glet Gsai	156
@@ -689335,7 +689361,7 @@ use_preset_vocabulary: false
 风味菜	feng wei Gcai	11
 风味菜	feng wei cai	11
 风和日丽	Gfung Gho Glet Gli	32
-风和日丽	Gfung Gho Wnit Gli	32
+风和日丽	Gfung Gho Wniak Gli	32
 风和日丽	Gfung Gho ri Gli	32
 风和日丽	Gfung he Glet Gli	32
 风和日丽	Gfung he ri Gli	32
@@ -691829,15 +691855,15 @@ use_preset_vocabulary: false
 饮鸩止渴	Gyin zhen zhi Gkot	15
 饮鸩止渴	Gyin zhen zhi ke	15
 饮鸩止渴	yin zhen zhi ke	15
-饯	Gjiên	90000
+饯	Gqiên	90000
 饯	jian	90000
-饯别	Gjiên Gpiêt	24
-饯别	Gjiên bie	24
+饯别	Gqiên Gpiêt	24
+饯别	Gqiên bie	24
 饯别	jian Gpiêt	24
 饯别	jian bie	24
-饯行	Gjiên Gxin	107
-饯行	Gjiên Whên	107
-饯行	Gjiên xing	107
+饯行	Gqiên Gxin	107
+饯行	Gqiên Whên	107
+饯行	Gqiên xing	107
 饯行	jian Gxin	107
 饯行	jian xing	107
 饰	Gsïk	125000
@@ -692030,7 +692056,7 @@ use_preset_vocabulary: false
 饱食	bao Gsïk	46
 饱食	bao shi	46
 饱食终日	Gbau Gsïk Gzung Glet	13
-饱食终日	Gbau Gsïk Gzung Wnit	13
+饱食终日	Gbau Gsïk Gzung Wniak	13
 饱食终日	Gbau Gsïk Gzung ri	13
 饱食终日	Gbau Gsïk zhong Glet	13
 饱食终日	Gbau Gsïk zhong ri	13
@@ -692828,19 +692854,19 @@ use_preset_vocabulary: false
 首旅股份	shou lv Ggu Gfen	11
 首旅股份	shou lv gu fen	11
 首日	Gseu Glet	72
-首日	Gseu Wnit	72
+首日	Gseu Wniak	72
 首日	Gseu ri	72
 首日	Gxiu Glet	72
-首日	Gxiu Wnit	72
+首日	Gxiu Wniak	72
 首日	shou Glet	72
 首日	shou ri	72
 首日封	Gseu Glet Gfung	9
 首日封	Gseu Glet feng	9
-首日封	Gseu Wnit Gfung	9
+首日封	Gseu Wniak Gfung	9
 首日封	Gseu ri Gfung	9
 首日封	Gseu ri feng	9
 首日封	Gxiu Glet Gfung	9
-首日封	Gxiu Wnit Gfung	9
+首日封	Gxiu Wniak Gfung	9
 首日封	shou Glet Gfung	9
 首日封	shou Glet feng	9
 首日封	shou ri Gfung	9
@@ -701586,21 +701612,22 @@ use_preset_vocabulary: false
 魂牵梦绕	hun qian Gmung rao	9
 魂牵梦绕	hun qian meng Glêu	9
 魂牵梦绕	hun qian meng rao	9
-魂牵梦萦	Gfen Gqiên Gmung Gyang	19
+魂牵梦萦	Gfen Gqiên Gmung Gyin	19
+魂牵梦萦	Gfen Gqiên Gmung Wyang	19
 魂牵梦萦	Gfen Gqiên Gmung ying	19
-魂牵梦萦	Gfen Gqiên meng Gyang	19
+魂牵梦萦	Gfen Gqiên meng Gyin	19
 魂牵梦萦	Gfen Gqiên meng ying	19
-魂牵梦萦	Gfen qian Gmung Gyang	19
+魂牵梦萦	Gfen qian Gmung Gyin	19
 魂牵梦萦	Gfen qian Gmung ying	19
-魂牵梦萦	Gfen qian meng Gyang	19
+魂牵梦萦	Gfen qian meng Gyin	19
 魂牵梦萦	Gfen qian meng ying	19
-魂牵梦萦	hun Gqiên Gmung Gyang	19
+魂牵梦萦	hun Gqiên Gmung Gyin	19
 魂牵梦萦	hun Gqiên Gmung ying	19
-魂牵梦萦	hun Gqiên meng Gyang	19
+魂牵梦萦	hun Gqiên meng Gyin	19
 魂牵梦萦	hun Gqiên meng ying	19
-魂牵梦萦	hun qian Gmung Gyang	19
+魂牵梦萦	hun qian Gmung Gyin	19
 魂牵梦萦	hun qian Gmung ying	19
-魂牵梦萦	hun qian meng Gyang	19
+魂牵梦萦	hun qian meng Gyin	19
 魂牵梦萦	hun qian meng ying	19
 魂飞天外	Gfen Gfui Gtiên Gwai	83
 魂飞天外	Gfen Gfui tian Gwai	83
@@ -707053,16 +707080,13 @@ use_preset_vocabulary: false
 黄少良	huang Gsêu liang	18
 黄少良	huang shao Gliong	18
 黄少良	huang shao liang	18
-黄尾屿	Gwong Gwi Gxyu	20
-黄尾屿	Gwong Gwi yu	20
-黄尾屿	Gwong Wmi Gxyu	20
-黄尾屿	Gwong wei Gxyu	20
-黄尾屿	Gwong wei yu	20
-黄尾屿	Wfong Gwi Gxyu	20
-黄尾屿	Wfong Wmi Gxyu	20
-黄尾屿	huang Gwi Gxyu	20
-黄尾屿	huang Gwi yu	20
-黄尾屿	huang wei Gxyu	20
+黄尾屿	Gwong Gwi Gyu	20
+黄尾屿	Gwong Wmi Gyu	20
+黄尾屿	Gwong wei Gyu	20
+黄尾屿	Wfong Gwi Gyu	20
+黄尾屿	Wfong Wmi Gyu	20
+黄尾屿	huang Gwi Gyu	20
+黄尾屿	huang wei Gyu	20
 黄尾屿	huang wei yu	20
 黄屋	Gwong Gwuk	10
 黄屋	Gwong wu	10
@@ -709061,7 +709085,7 @@ use_preset_vocabulary: false
 黄道	huang Gtau	231
 黄道	huang dao	231
 黄道吉日	Gwong Gtau Gjit Glet	45
-黄道吉日	Gwong Gtau Gjit Wnit	45
+黄道吉日	Gwong Gtau Gjit Wniak	45
 黄道吉日	Gwong Gtau Gjit ri	45
 黄道吉日	Gwong Gtau ji Glet	45
 黄道吉日	Gwong Gtau ji ri	45
@@ -709070,7 +709094,7 @@ use_preset_vocabulary: false
 黄道吉日	Gwong dao ji Glet	45
 黄道吉日	Gwong dao ji ri	45
 黄道吉日	Wfong Gtau Gjit Glet	45
-黄道吉日	Wfong Gtau Gjit Wnit	45
+黄道吉日	Wfong Gtau Gjit Wniak	45
 黄道吉日	huang Gtau Gjit Glet	45
 黄道吉日	huang Gtau Gjit ri	45
 黄道吉日	huang Gtau ji Glet	45
@@ -710712,7 +710736,7 @@ use_preset_vocabulary: false
 黑龙江	hei long jiang	1472
 黑龙江日报	Ghêt Glung Ggong Glet Gbau	7
 黑龙江日报	Ghêt Glung Ggong Glet bao	7
-黑龙江日报	Ghêt Glung Ggong Wnit Gbau	7
+黑龙江日报	Ghêt Glung Ggong Wniak Gbau	7
 黑龙江日报	Ghêt Glung Ggong ri Gbau	7
 黑龙江日报	Ghêt Glung Ggong ri bao	7
 黑龙江日报	Ghêt Glung jiang Glet Gbau	7
@@ -711403,10 +711427,8 @@ use_preset_vocabulary: false
 鼓浪	Ggu Glong	9
 鼓浪	Ggu lang	9
 鼓浪	gu lang	9
-鼓浪屿	Ggu Glong Gxyu	21
-鼓浪屿	Ggu Glong yu	21
-鼓浪屿	Ggu lang Gxyu	21
-鼓浪屿	Ggu lang yu	21
+鼓浪屿	Ggu Glong Gyu	21
+鼓浪屿	Ggu lang Gyu	21
 鼓浪屿	gu lang yu	21
 鼓涨	Ggu Gzong	7
 鼓涨	Ggu zhang	7
@@ -711733,6 +711755,7 @@ use_preset_vocabulary: false
 鼻粘膜	bi zhan Gmok	15
 鼻粘膜	bi zhan mo	15
 鼻翼	Gpit Gyêt	72
+鼻翼	Gpit Wyit	72
 鼻翼	Gpit yi	72
 鼻翼	bi Gyêt	72
 鼻翼	bi yi	72
@@ -715868,6 +715891,14 @@ use_preset_vocabulary: false
 𣠼	lao	1187
 𣠽	Gba	9999
 𣠽	𣠽	9999
+𣠽碗	Gba Gwon	132505
+𣠽碗	Gba wan	132505
+𣠽碗	𣠽 Gwon	132505
+𣠽碗	𣠽 wan	132505
+𣠽缸	Gba Ggong	132505
+𣠽缸	Gba gang	132505
+𣠽缸	𣠽 Ggong	132505
+𣠽缸	𣠽 gang	132505
 𣡆	Gsong	1036
 𣡆	𣡆	1036
 𣡌	Gngot	1283
