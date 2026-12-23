@@ -287,12 +287,12 @@
     },
     {
       "path": "lua/gannyu_lancong_annotations.bin",
-      "sha256": "a16fa8bfc19b813c2544ea2b79549bd8b74264e8a42f26f19bd4262bff4e7990",
+      "sha256": "dadfd63ec2d0a0f31043ee93f4c7a970ffef5937e9ba497ab02d106b2ad3f5ab",
       "size": 5222699
     },
     {
       "path": "lua/gannyu_lancong_both_norel_annotations.bin",
-      "sha256": "37b681c2cf1846b38d1e2c96606efd5defd3d2a3f5303dce3095894840816448",
+      "sha256": "158154bbb152a774db6c34f5739008ad899610ce3c65d40531523c6ce892786d",
       "size": 5049805
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "path": "lua/gannyu_lancong_new_norel_annotations.bin",
-      "sha256": "b753a7e68853094165e3c352cf92517f24a6f31fceed99cb23806b37d317dbd8",
+      "sha256": "191153c23f89fd033b48c613f1b905abe3f680fb44169e5a2d448baea0263baf",
       "size": 4678740
     },
     {
@@ -317,7 +317,7 @@
     },
     {
       "path": "lua/gannyu_lancong_new_rel_annotations.bin",
-      "sha256": "3b965351991c9c5852a0f1f12f3a05ec4c7df970971bc8a945540bbd013ad8e6",
+      "sha256": "f64e1a76e29d098d65e50709797770cd803d0a3f339040fe7f8467cd1a11ecfa",
       "size": 4845234
     },
     {
@@ -327,7 +327,7 @@
     },
     {
       "path": "lua/gannyu_lancong_old_norel_annotations.bin",
-      "sha256": "e6760b5d79967adb199bed1ed153e0f818c4c5d50fb361e0184536f4e1b47a37",
+      "sha256": "8993bb352cf2f90ab7748f5b175ba2c426c27c01982fc61869a8a889d49f0761",
       "size": 4679586
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "path": "lua/gannyu_lancong_old_rel_annotations.bin",
-      "sha256": "f3d3647ada930aefa28a9798a20562276d62925928ac0eb5d09372e5eca6049a",
+      "sha256": "8f06013977ebe014646cbccf64e8a24ed752d4cdfb1a1649c2832f3690a837f7",
       "size": 4846174
     },
     {
