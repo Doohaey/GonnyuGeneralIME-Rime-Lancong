@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_lancong_both_norel_special_mix
   name: lancong
-  version: "1.4.1"
+  version: "1.4.2"
 translator:
   dictionary: gannyu_lancong
   prism: gannyu_lancong_special_mix
@@ -626,6 +626,7 @@ translator:
     - "听天由命"
     - "听说"
     - "吭声"
+    - "吮吸"
     - "吸着"
     - "吹牛"
     - "呆头呆脑"

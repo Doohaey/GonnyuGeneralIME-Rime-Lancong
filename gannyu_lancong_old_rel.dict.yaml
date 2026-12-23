@@ -3,7 +3,7 @@
 
 ---
 name: gannyu_lancong_old_rel
-version: "1.4.1"
+version: "1.4.2"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -57275,11 +57275,11 @@ use_preset_vocabulary: false
 丹凤眼	Gdan feng Gngan	27
 丹凤眼	Gdan feng yan	27
 丹凤眼	dan feng yan	27
-丹参	Gdan Gcan	85
+丹参	Gdan Gsen	85
 丹参	Gdan shen	85
 丹参	dan shen	85
-丹参片	Gdan Gcan Gpiên	9
-丹参片	Gdan Gcan pian	9
+丹参片	Gdan Gsen Gpiên	9
+丹参片	Gdan Gsen pian	9
 丹参片	Gdan shen Gpiên	9
 丹参片	Gdan shen pian	9
 丹参片	dan shen pian	9
@@ -64465,23 +64465,23 @@ use_preset_vocabulary: false
 乳臭	Geo xiu	9
 乳臭	Glu Gceu	9
 乳臭	Glu Gqiu	9
-乳臭	ru Gceu	9
+乳臭	ru Gqiu	9
 乳臭	ru xiu	9
 乳臭未干	Geo Gceu Gwi Ggon	27
-乳臭未干	Geo Gceu Gwi gan	27
-乳臭未干	Geo Gceu wei Ggon	27
-乳臭未干	Geo Gceu wei gan	27
 乳臭未干	Geo Gqiu Gwi Ggon	27
+乳臭未干	Geo Gqiu Gwi gan	27
+乳臭未干	Geo Gqiu wei Ggon	27
+乳臭未干	Geo Gqiu wei gan	27
 乳臭未干	Geo xiu Gwi Ggon	27
 乳臭未干	Geo xiu Gwi gan	27
 乳臭未干	Geo xiu wei Ggon	27
 乳臭未干	Geo xiu wei gan	27
 乳臭未干	Glu Gceu Gwi Ggon	27
 乳臭未干	Glu Gqiu Gwi Ggon	27
-乳臭未干	ru Gceu Gwi Ggon	27
-乳臭未干	ru Gceu Gwi gan	27
-乳臭未干	ru Gceu wei Ggon	27
-乳臭未干	ru Gceu wei gan	27
+乳臭未干	ru Gqiu Gwi Ggon	27
+乳臭未干	ru Gqiu Gwi gan	27
+乳臭未干	ru Gqiu wei Ggon	27
+乳臭未干	ru Gqiu wei gan	27
 乳臭未干	ru xiu Gwi Ggon	27
 乳臭未干	ru xiu Gwi gan	27
 乳臭未干	ru xiu wei Ggon	27
@@ -75928,9 +75928,8 @@ use_preset_vocabulary: false
 交心	Ggau Gxin	26
 交心	jiao Gxin	26
 交心	jiao xin	26
-交恶	Ggau Gngok	30
-交恶	Ggau wu	30
-交恶	jiao Gngok	30
+交恶	Ggau Gwu	30
+交恶	jiao Gwu	30
 交恶	jiao wu	30
 交情	Ggau Gqin	243
 交情	Ggau qing	243
@@ -91078,7 +91077,7 @@ use_preset_vocabulary: false
 伺服电机	ci fu Gtiên Gji	7
 伺服电机	ci fu dian Gji	7
 伺服电机	ci fu dian ji	7
-伺机	Gcï Gji	162
+伺机	Gsï Gji	162
 伺机	si Gji	162
 伺机	si ji	162
 伻	Gpung	4170
@@ -92764,9 +92763,9 @@ use_preset_vocabulary: false
 何景明	he Gjin ming	10
 何景明	he jing Gmin	10
 何景明	he jing ming	10
-何曾	Gho Gcên	130
+何曾	Gho Gzên	130
 何曾	Gho zeng	130
-何曾	he Gcên	130
+何曾	he Gzên	130
 何曾	he zeng	130
 何月	Gho Gnyuot	19
 何月	Gho yue	19
@@ -108646,9 +108645,9 @@ use_preset_vocabulary: false
 党卫军	dang Gwi jun	59
 党卫军	dang wei Gjyun	59
 党卫军	dang wei jun	59
-党参	Gdong Gcan	19
+党参	Gdong Gsen	19
 党参	Gdong shen	19
-党参	dang Gcan	19
+党参	dang Gsen	19
 党参	dang shen	19
 党史	Gdong Gsï	59
 党史	Gdong shi	59
@@ -159424,11 +159423,11 @@ use_preset_vocabulary: false
 单个	Gdan Ggo	180849
 单个	Gdan ge	180849
 单个	dan ge	180849
-单于	Gdan Gyu	220
+单于	Gsên Gyu	220
 单于	chan Gyu	220
 单于	chan yu	220
-单于庭	Gdan Gyu Gtin	8
-单于庭	Gdan Gyu ting	8
+单于庭	Gsên Gyu Gtin	8
+单于庭	Gsên Gyu ting	8
 单于庭	chan Gyu Gtin	8
 单于庭	chan Gyu ting	8
 单于庭	chan yu ting	8
@@ -167403,9 +167402,8 @@ use_preset_vocabulary: false
 厌弃	Gyên Gqi	57
 厌弃	yan Gqi	57
 厌弃	yan qi	57
-厌恶	Gyên Gngok	568
-厌恶	Gyên wu	568
-厌恶	yan Gngok	568
+厌恶	Gyên Gwu	568
+厌恶	yan Gwu	568
 厌恶	yan wu	568
 厌战	Gyên Gzên	14
 厌战	Gyên zhan	14
@@ -169068,8 +169066,8 @@ use_preset_vocabulary: false
 参合	Gcan Wgot	33
 参合	Gcan he	33
 参合	can he	33
-参商	Gcan Gsong	8
-参商	Gcan shang	8
+参商	Gsen Gsong	8
+参商	Gsen shang	8
 参商	shen Gsong	8
 参商	shen shang	8
 参团	Gcan Gton	51
@@ -169108,31 +169106,31 @@ use_preset_vocabulary: false
 参展国	Gcan zhan Gguêt	23
 参展国	Gcan zhan guo	23
 参展国	can zhan guo	23
-参差	Gcan Gca	235
-参差	Gcan ci	235
-参差	cen Gca	235
+参差	Gsen Gcï	235
+参差	Gsen ci	235
+参差	cen Gcï	235
 参差	cen ci	235
-参差不齐	Gcan Gca Gbet Gqi	101
-参差不齐	Gcan Gca bu Gqi	101
-参差不齐	Gcan ci Gbet Gqi	101
-参差不齐	Gcan ci bu Gqi	101
-参差不齐	cen Gca Gbet Gqi	101
-参差不齐	cen Gca bu Gqi	101
+参差不齐	Gsen Gcï Gbet Gqi	101
+参差不齐	Gsen Gcï bu Gqi	101
+参差不齐	Gsen ci Gbet Gqi	101
+参差不齐	Gsen ci bu Gqi	101
+参差不齐	cen Gcï Gbet Gqi	101
+参差不齐	cen Gcï bu Gqi	101
 参差不齐	cen ci Gbet Gqi	101
 参差不齐	cen ci bu Gqi	101
 参差不齐	cen ci bu qi	101
-参差错落	Gcan Gca Gco Glok	8
-参差错落	Gcan Gca Gco luo	8
-参差错落	Gcan Gca cuo Glok	8
-参差错落	Gcan Gca cuo luo	8
-参差错落	Gcan ci Gco Glok	8
-参差错落	Gcan ci Gco luo	8
-参差错落	Gcan ci cuo Glok	8
-参差错落	Gcan ci cuo luo	8
-参差错落	cen Gca Gco Glok	8
-参差错落	cen Gca Gco luo	8
-参差错落	cen Gca cuo Glok	8
-参差错落	cen Gca cuo luo	8
+参差错落	Gsen Gcï Gco Glok	8
+参差错落	Gsen Gcï Gco luo	8
+参差错落	Gsen Gcï cuo Glok	8
+参差错落	Gsen Gcï cuo luo	8
+参差错落	Gsen ci Gco Glok	8
+参差错落	Gsen ci Gco luo	8
+参差错落	Gsen ci cuo Glok	8
+参差错落	Gsen ci cuo luo	8
+参差错落	cen Gcï Gco Glok	8
+参差错落	cen Gcï Gco luo	8
+参差错落	cen Gcï cuo Glok	8
+参差错落	cen Gcï cuo luo	8
 参差错落	cen ci Gco Glok	8
 参差错落	cen ci Gco luo	8
 参差错落	cen ci cuo Glok	8
@@ -177025,9 +177023,8 @@ use_preset_vocabulary: false
 可恨	Gko hen	145
 可恨	ke Ghên	145
 可恨	ke hen	145
-可恶	Gko Gngok	289
-可恶	Gko wu	289
-可恶	ke Gngok	289
+可恶	Gko Gwu	289
+可恶	ke Gwu	289
 可恶	ke wu	289
 可悲	Gko Gbi	145
 可悲	Gko bei	145
@@ -201831,8 +201828,8 @@ use_preset_vocabulary: false
 嘧	mi	5001
 嘫	Glan	4387
 嘫	ran	4387
-嘬	Gcui	70018
-嘬	chuai	70018
+嘬	Gjyut	170018
+嘬	chuai	170018
 嘭	Gpung	5305
 嘭	peng	5305
 嘱	Gzuk	120000
@@ -232564,9 +232561,9 @@ use_preset_vocabulary: false
 大柳树	da Gliu Gxyu	50
 大柳树	da Gliu shu	50
 大柳树	da liu shu	50
-大栅栏	Gtai Gsak Glan	158
+大栅栏	Gtai Gzat Glan	158
 大栅栏	Gtai zha Glan	158
-大栅栏	da Gsak Glan	158
+大栅栏	da Gzat Glan	158
 大栅栏	da zha Glan	158
 大栅栏	da zha lan	158
 大树	Gtai Gxyu	702
@@ -239279,9 +239276,9 @@ use_preset_vocabulary: false
 太子	Gtai Gzï	3132
 太子	Gtai zi	3132
 太子	tai zi	3132
-太子参	Gtai Gzï Gcan	7
+太子参	Gtai Gzï Gsen	7
 太子参	Gtai Gzï shen	7
-太子参	Gtai zi Gcan	7
+太子参	Gtai zi Gsen	7
 太子参	Gtai zi shen	7
 太子参	tai zi shen	7
 太子殿	Gtai Gzï Gtiên	100000
@@ -245054,9 +245051,8 @@ use_preset_vocabulary: false
 好怳	Ghau huang	139942
 好怳	hao Gxin	139942
 好怳	hao huang	139942
-好恶	Ghau Gngok	90
-好恶	Ghau wu	90
-好恶	hao Gngok	90
+好恶	Ghau Gwu	90
+好恶	hao Gwu	90
 好恶	hao wu	90
 好意	Ghau Gyi	179
 好意	hao Gyi	179
@@ -245510,21 +245506,14 @@ use_preset_vocabulary: false
 好运	Ghau Gyun	148
 好运	hao Gyun	148
 好运	hao yun	148
-好逸恶劳	Ghau Gyit Gngok Glau	16
-好逸恶劳	Ghau Gyit Gngok lao	16
-好逸恶劳	Ghau Gyit wu Glau	16
-好逸恶劳	Ghau Gyit wu lao	16
-好逸恶劳	Ghau yi Gngok Glau	16
-好逸恶劳	Ghau yi Gngok lao	16
-好逸恶劳	Ghau yi wu Glau	16
-好逸恶劳	Ghau yi wu lao	16
-好逸恶劳	hao Gyit Gngok Glau	16
-好逸恶劳	hao Gyit Gngok lao	16
-好逸恶劳	hao Gyit wu Glau	16
-好逸恶劳	hao Gyit wu lao	16
-好逸恶劳	hao yi Gngok Glau	16
-好逸恶劳	hao yi Gngok lao	16
-好逸恶劳	hao yi wu Glau	16
+好逸恶劳	Ghau Gyit Gwu Glau	16
+好逸恶劳	Ghau Gyit Gwu lao	16
+好逸恶劳	Ghau yi Gwu Glau	16
+好逸恶劳	Ghau yi Gwu lao	16
+好逸恶劳	hao Gyit Gwu Glau	16
+好逸恶劳	hao Gyit Gwu lao	16
+好逸恶劳	hao yi Gwu Glau	16
+好逸恶劳	hao yi Gwu lao	16
 好逸恶劳	hao yi wu lao	16
 好酒贪杯	Ghau Gjiu Gton Gbi	7
 好酒贪杯	Ghau Gjiu Gton bei	7
@@ -250046,9 +250035,8 @@ use_preset_vocabulary: false
 嫌弃	Gxiên Gqi	133
 嫌弃	xian Gqi	133
 嫌弃	xian qi	133
-嫌恶	Gxiên Gngok	34
-嫌恶	Gxiên wu	34
-嫌恶	xian Gngok	34
+嫌恶	Gxiên Gwu	34
+嫌恶	xian Gwu	34
 嫌恶	xian wu	34
 嫌犯	Gxiên Gfan	21
 嫌犯	xian Gfan	21
@@ -282851,7 +282839,9 @@ use_preset_vocabulary: false
 巫陵王	wu ling wang	24
 差	Gca	120000
 差	Gcai	120000
+差	Gcï	120000
 差	cha	120000
+差	ci	120000
 差一点	Gca Gyit Gdiên	176
 差一点	Gca Gyit dian	176
 差一点	Gca yi Gdiên	176
@@ -323669,9 +323659,8 @@ use_preset_vocabulary: false
 憎恨	Gzên hen	354
 憎恨	zeng Ghên	354
 憎恨	zeng hen	354
-憎恶	Gzên Gngok	150
-憎恶	Gzên wu	150
-憎恶	zeng Gngok	150
+憎恶	Gzên Gwu	150
+憎恶	zeng Gwu	150
 憎恶	zeng wu	150
 憓	Gfui	5329
 憓	hui	5329
@@ -381631,7 +381620,7 @@ use_preset_vocabulary: false
 曾子墨	ceng Gzï mo	256
 曾子墨	ceng zi Gmêt	256
 曾子墨	ceng zi mo	256
-曾孙	Gcên Gsun	76
+曾孙	Gzên Gsun	76
 曾孙	zeng Gsun	76
 曾孙	zeng sun	76
 曾宪梓	Gcên Gxiên Gzï	265
@@ -381723,13 +381712,13 @@ use_preset_vocabulary: false
 曾用名	ceng Gyung ming	18
 曾用名	ceng yong Gmin	18
 曾用名	ceng yong ming	18
-曾祖	Gcên Gzu	57
+曾祖	Gzên Gzu	57
 曾祖	zeng Gzu	57
 曾祖	zeng zu	57
-曾祖母	Gcên Gzu Gmu	10
+曾祖母	Gzên Gzu Gmu	10
 曾祖母	zeng Gzu Gmu	10
 曾祖母	zeng zu mu	10
-曾祖父	Gcên Gzu Gfu	39
+曾祖父	Gzên Gzu Gfu	39
 曾祖父	zeng Gzu Gfu	39
 曾祖父	zeng zu fu	39
 曾答允	Gcên Gdat Gyun	7
@@ -398697,9 +398686,9 @@ use_preset_vocabulary: false
 查杀	Gca sha	7
 查杀	cha Gsat	7
 查杀	cha sha	7
-查查	Gca Gca	85
-查查	Gca zha	85
-查查	zha Gca	85
+查查	Gza Gza	85
+查查	Gza zha	85
+查查	zha Gza	85
 查查	zha zha	85
 查核	Gca Ghêt	16
 查核	Gca Wwut	16
@@ -399756,18 +399745,18 @@ use_preset_vocabulary: false
 栅极	Gsak ji	12
 栅极	shan Gqit	12
 栅极	shan ji	12
-栅栏	Gsak Glan	128
+栅栏	Gzat Glan	128
 栅栏	zha Glan	128
 栅栏	zha lan	128
-栅栏门	Gsak Glan Gmen	14
+栅栏门	Gzat Glan Gmen	14
 栅栏门	zha Glan Gmen	14
 栅栏门	zha lan men	14
-栅格	Gsak Ggiêt	7
-栅格	Gsak Wgak	7
-栅格	Gsak ge	7
+栅格	Gzat Ggiêt	7
+栅格	Gzat Wgak	7
+栅格	Gzat ge	7
 栅格	zha Ggiêt	7
 栅格	zha ge	7
-栅门	Gsak Gmen	26
+栅门	Gzat Gmen	26
 栅门	zha Gmen	26
 栅门	zha men	26
 标	Gbiêu	200000
@@ -427701,9 +427690,9 @@ use_preset_vocabulary: false
 沉湎酒色	chen mian Gjiu Gsêt	16
 沉湎酒色	chen mian Gjiu se	16
 沉湎酒色	chen mian jiu se	16
-沉溺	Gcen Gniêu	95
+沉溺	Gcen Gnit	95
 沉溺	Gcen ni	95
-沉溺	chen Gniêu	95
+沉溺	chen Gnit	95
 沉溺	chen ni	95
 沉甸甸	Gcen Gtiên Gtiên	151
 沉甸甸	Gcen Gtiên dian	151
@@ -427954,9 +427943,9 @@ use_preset_vocabulary: false
 沙县	Gsa xian	27
 沙县	sha Gxiên	27
 沙县	sha xian	27
-沙参	Gsa Gcan	17
+沙参	Gsa Gsen	17
 沙参	Gsa shen	17
-沙参	sha Gcan	17
+沙参	sha Gsen	17
 沙参	sha shen	17
 沙发	Gsa Gfat	862
 沙发	Gsa fa	862
@@ -439833,11 +439822,11 @@ use_preset_vocabulary: false
 海原县	Ghai yuan Gxiên	13
 海原县	Ghai yuan xian	13
 海原县	hai yuan xian	13
-海参	Ghai Gcan	351
+海参	Ghai Gsen	351
 海参	Ghai shen	351
 海参	hai shen	351
-海参崴	Ghai Gcan Gwai	40
-海参崴	Ghai Gcan wei	40
+海参崴	Ghai Gsen Gwai	40
+海参崴	Ghai Gsen wei	40
 海参崴	Ghai shen Gwai	40
 海参崴	Ghai shen wei	40
 海参崴	hai shen wei	40
@@ -443271,21 +443260,14 @@ use_preset_vocabulary: false
 深恐	Gsen kong	79
 深恐	shen Gkung	79
 深恐	shen kong	79
-深恶痛绝	Gsen Gngok Gtung Gqyuot	123
-深恶痛绝	Gsen Gngok Gtung jue	123
-深恶痛绝	Gsen Gngok tong Gqyuot	123
-深恶痛绝	Gsen Gngok tong jue	123
-深恶痛绝	Gsen wu Gtung Gqyuot	123
-深恶痛绝	Gsen wu Gtung jue	123
-深恶痛绝	Gsen wu tong Gqyuot	123
-深恶痛绝	Gsen wu tong jue	123
-深恶痛绝	shen Gngok Gtung Gqyuot	123
-深恶痛绝	shen Gngok Gtung jue	123
-深恶痛绝	shen Gngok tong Gqyuot	123
-深恶痛绝	shen Gngok tong jue	123
-深恶痛绝	shen wu Gtung Gqyuot	123
-深恶痛绝	shen wu Gtung jue	123
-深恶痛绝	shen wu tong Gqyuot	123
+深恶痛绝	Gsen Gwu Gtung Gqyuot	123
+深恶痛绝	Gsen Gwu Gtung jue	123
+深恶痛绝	Gsen Gwu tong Gqyuot	123
+深恶痛绝	Gsen Gwu tong jue	123
+深恶痛绝	shen Gwu Gtung Gqyuot	123
+深恶痛绝	shen Gwu Gtung jue	123
+深恶痛绝	shen Gwu tong Gqyuot	123
+深恶痛绝	shen Gwu tong jue	123
 深恶痛绝	shen wu tong jue	123
 深情	Gsen Gqin	449
 深情	Gsen qing	449
@@ -449215,24 +449197,24 @@ use_preset_vocabulary: false
 溺	Gnit	145000
 溺	Gniêu	145000
 溺	ni	145000
-溺死	Gniêu Gsï	53
-溺死	Gniêu si	53
+溺死	Gnit Gsï	53
+溺死	Gnit si	53
 溺死	ni Gsï	53
 溺死	ni si	53
-溺水	Gniêu Gsui	66
-溺水	Gniêu shui	66
+溺水	Gnit Gsui	66
+溺水	Gnit shui	66
 溺水	ni Gsui	66
 溺水	ni shui	66
-溺水者	Gniêu Gsui Gza	12
-溺水者	Gniêu Gsui zhe	12
-溺水者	Gniêu shui Gza	12
-溺水者	Gniêu shui zhe	12
+溺水者	Gnit Gsui Gza	12
+溺水者	Gnit Gsui zhe	12
+溺水者	Gnit shui Gza	12
+溺水者	Gnit shui zhe	12
 溺水者	ni Gsui Gza	12
 溺水者	ni Gsui zhe	12
 溺水者	ni shui Gza	12
 溺水者	ni shui zhe	12
-溺爱	Gniêu Gngai	81
-溺爱	Gniêu ai	81
+溺爱	Gnit Gngai	81
+溺爱	Gnit ai	81
 溺爱	ni Gngai	81
 溺爱	ni ai	81
 溻	Gtat	4183
@@ -521767,7 +521749,7 @@ use_preset_vocabulary: false
 窣	Gsot	100000
 窣	su	100000
 窥	Gkui	100676
-窥伺	Gkui Gcï	75
+窥伺	Gkui Gsï	75
 窥伺	Gkui si	75
 窥伺	kui si	75
 窥探	Gkui Gton	158
@@ -577341,14 +577323,14 @@ use_preset_vocabulary: false
 臭味儿	chou wei Geo	8
 臭味儿	chou wei er	8
 臭味相投	Gceu Gwi Gxiong Gtêu	12
-臭味相投	Gceu Gwi Gxiong tou	12
-臭味相投	Gceu Gwi xiang Gtêu	12
-臭味相投	Gceu Gwi xiang tou	12
-臭味相投	Gceu wei Gxiong Gtêu	12
-臭味相投	Gceu wei Gxiong tou	12
-臭味相投	Gceu wei xiang Gtêu	12
-臭味相投	Gceu wei xiang tou	12
 臭味相投	Gqiu Gwi Gxiong Gtêu	12
+臭味相投	Gqiu Gwi Gxiong tou	12
+臭味相投	Gqiu Gwi xiang Gtêu	12
+臭味相投	Gqiu Gwi xiang tou	12
+臭味相投	Gqiu wei Gxiong Gtêu	12
+臭味相投	Gqiu wei Gxiong tou	12
+臭味相投	Gqiu wei xiang Gtêu	12
+臭味相投	Gqiu wei xiang tou	12
 臭味相投	xiu Gwi Gxiong Gtêu	12
 臭味相投	xiu Gwi Gxiong tou	12
 臭味相投	xiu Gwi xiang Gtêu	12
@@ -665008,13 +664990,13 @@ use_preset_vocabulary: false
 铁柱	Gtiêt zhu	19
 铁柱	tie Gqyu	19
 铁柱	tie zhu	19
-铁栅	Gtiêt Gsak	8
+铁栅	Gtiêt Gzat	8
 铁栅	Gtiêt zha	8
-铁栅	tie Gsak	8
+铁栅	tie Gzat	8
 铁栅	tie zha	8
-铁栅栏	Gtiêt Gsak Glan	183
+铁栅栏	Gtiêt Gzat Glan	183
 铁栅栏	Gtiêt zha Glan	183
-铁栅栏	tie Gsak Glan	183
+铁栅栏	tie Gzat Glan	183
 铁栅栏	tie zha Glan	183
 铁栅栏	tie zha lan	183
 铁栏	Gtiêt Glan	8
@@ -665997,7 +665979,7 @@ use_preset_vocabulary: false
 铜臭	Gtung Gceu	14
 铜臭	Gtung Gqiu	14
 铜臭	Gtung xiu	14
-铜臭	tong Gceu	14
+铜臭	tong Gqiu	14
 铜臭	tong xiu	14
 铜质	Gtung Gzet	50
 铜质	Gtung zhi	50
@@ -707174,9 +707156,9 @@ use_preset_vocabulary: false
 高丽	Ggau Gli	228
 高丽	gao Gli	228
 高丽	gao li	228
-高丽参	Ggau Gli Gcan	10
+高丽参	Ggau Gli Gsen	10
 高丽参	Ggau Gli shen	10
-高丽参	gao Gli Gcan	10
+高丽参	gao Gli Gsen	10
 高丽参	gao Gli shen	10
 高丽参	gao li shen	10
 高举	Ggau Gjyu	833
