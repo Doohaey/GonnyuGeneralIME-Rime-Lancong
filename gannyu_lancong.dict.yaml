@@ -67380,8 +67380,10 @@ use_preset_vocabulary: false
 乳汁	ru Gzet	207
 乳汁	ru zhi	207
 乳液	Geo Gyit	64
+乳液	Geo Gyêt	64
 乳液	Geo ye	64
 乳液	Glu Gyit	64
+乳液	Glu Gyêt	64
 乳液	ru Gyit	64
 乳液	ru ye	64
 乳牙	Geo Gnga	11
@@ -67396,10 +67398,12 @@ use_preset_vocabulary: false
 乳牛	ru Gniu	32
 乳牛	ru niu	32
 乳状液	Geo Gcong Gyit	27
+乳状液	Geo Gcong Gyêt	27
 乳状液	Geo Gcong ye	27
 乳状液	Geo zhuang Gyit	27
 乳状液	Geo zhuang ye	27
 乳状液	Glu Gcong Gyit	27
+乳状液	Glu Gcong Gyêt	27
 乳状液	ru Gcong Gyit	27
 乳状液	ru Gcong ye	27
 乳状液	ru zhuang Gyit	27
@@ -76643,6 +76647,7 @@ use_preset_vocabulary: false
 五类	wu Glui	25149
 五类	wu lei	25149
 五粮液	Gng Gliong Gyit	163
+五粮液	Gng Gliong Gyêt	163
 五粮液	Gng Gliong ye	163
 五粮液	Gng liang Gyit	163
 五粮液	Gng liang ye	163
@@ -95981,6 +95986,7 @@ use_preset_vocabulary: false
 体毛	Gti mao	48
 体毛	ti mao	48
 体液	Gti Gyit	245
+体液	Gti Gyêt	245
 体液	Gti ye	245
 体液	ti ye	245
 体温	Gti Gwun	363
@@ -130787,6 +130793,7 @@ use_preset_vocabulary: false
 冷却水	leng que Gsui	15
 冷却水	leng que shui	15
 冷却液	Glang Gqiok Gyit	7
+冷却液	Glang Gqiok Gyêt	7
 冷却液	Glang Gqiok ye	7
 冷却液	Glang que Gyit	7
 冷却液	Glang que ye	7
@@ -137476,6 +137483,7 @@ use_preset_vocabulary: false
 分子式	Gfen zi shi	282
 分子式	fen zi shi	282
 分子溶液	Gfen Gzï Gyung Gyit	10
+分子溶液	Gfen Gzï Gyung Gyêt	10
 分子溶液	Gfen Gzï Gyung ye	10
 分子溶液	Gfen Gzï rong Gyit	10
 分子溶液	Gfen Gzï rong ye	10
@@ -137885,6 +137893,7 @@ use_preset_vocabulary: false
 分泌	Gfen mi	1432
 分泌	fen mi	1432
 分泌液	Gfen Gbi Gyit	9
+分泌液	Gfen Gbi Gyêt	9
 分泌液	Gfen Gbi ye	9
 分泌液	Gfen mi Gyit	9
 分泌液	Gfen mi ye	9
@@ -181823,6 +181832,7 @@ use_preset_vocabulary: false
 口服心服	kou fu Gxin fu	19
 口服心服	kou fu xin fu	19
 口服液	Gkiêu Gfuk Gyit	64
+口服液	Gkiêu Gfuk Gyêt	64
 口服液	Gkiêu Gfuk ye	64
 口服液	Gkiêu fu Gyit	64
 口服液	Gkiêu fu ye	64
@@ -206387,11 +206397,13 @@ use_preset_vocabulary: false
 唾沫星子	tuo mo xing Gzï	24
 唾沫星子	tuo mo xing zi	24
 唾液	Gto Gyit	25172
+唾液	Gto Gyêt	25172
 唾液	Gto ye	25172
 唾液	tuo Gyit	25172
 唾液	tuo ye	25172
 唾液腺	Gto Gyit Gxiên	35
 唾液腺	Gto Gyit xian	35
+唾液腺	Gto Gyêt Gxiên	35
 唾液腺	Gto ye Gxiên	35
 唾液腺	Gto ye xian	35
 唾液腺	tuo Gyit Gxiên	35
@@ -227134,6 +227146,7 @@ use_preset_vocabulary: false
 培养料	pei yang Gliêu	8
 培养料	pei yang liao	8
 培养液	Gpi Gyong Gyit	12
+培养液	Gpi Gyong Gyêt	12
 培养液	Gpi Gyong ye	12
 培养液	Gpi yang Gyit	12
 培养液	Gpi yang ye	12
@@ -285060,6 +285073,7 @@ use_preset_vocabulary: false
 尿泡	sui Gpau	24
 尿泡	sui pao	24
 尿液	Gniêu Gyit	130
+尿液	Gniêu Gyêt	130
 尿液	Gniêu ye	130
 尿液	niao Gyit	130
 尿液	niao ye	130
@@ -306656,6 +306670,7 @@ use_preset_vocabulary: false
 废水	fei Gsui	209
 废水	fei shui	209
 废液	Gfui Gyit	25
+废液	Gfui Gyêt	25
 废液	Gfui ye	25
 废液	fei Gyit	25
 废液	fei ye	25
@@ -331267,6 +331282,7 @@ use_preset_vocabulary: false
 悬河	xuan Gho	12
 悬河	xuan he	12
 悬浊液	Gxyuon Gcok Gyit	19
+悬浊液	Gxyuon Gcok Gyêt	19
 悬浊液	Gxyuon Gcok ye	19
 悬浊液	Gxyuon zhuo Gyit	19
 悬浊液	Gxyuon zhuo ye	19
@@ -331291,8 +331307,10 @@ use_preset_vocabulary: false
 悬浮式	xuan fu Gset	9
 悬浮式	xuan fu shi	9
 悬浮液	Gxyuon Gfêu Gyit	11
+悬浮液	Gxyuon Gfêu Gyêt	11
 悬浮液	Gxyuon Gfêu ye	11
 悬浮液	Gxyuon Wpau Gyit	11
+悬浮液	Gxyuon Wpau Gyêt	11
 悬浮液	Gxyuon fu Gyit	11
 悬浮液	Gxyuon fu ye	11
 悬浮液	xuan Gfêu Gyit	11
@@ -348846,6 +348864,7 @@ use_preset_vocabulary: false
 护理员	hu Gli yuan	9
 护理员	hu li yuan	9
 护理液	Gfu Gli Gyit	179
+护理液	Gfu Gli Gyêt	179
 护理液	Gfu Gli ye	179
 护理液	hu Gli Gyit	179
 护理液	hu Gli ye	179
@@ -432525,6 +432544,7 @@ use_preset_vocabulary: false
 母株	Gmu zhu	12
 母株	mu zhu	12
 母液	Gmu Gyit	13
+母液	Gmu Gyêt	13
 母液	Gmu ye	13
 母液	mu ye	13
 母港	Gmu Ggong	10
@@ -433005,6 +433025,7 @@ use_preset_vocabulary: false
 毒汁	du Gzet	36
 毒汁	du zhi	36
 毒液	Gtuk Gyit	139
+毒液	Gtuk Gyêt	139
 毒液	Gtuk ye	139
 毒液	du Gyit	139
 毒液	du ye	139
@@ -438206,6 +438227,7 @@ use_preset_vocabulary: false
 水涨船高	shui zhang chuan Ggau	68
 水涨船高	shui zhang chuan gao	68
 水液	Gsui Gyit	8
+水液	Gsui Gyêt	8
 水液	Gsui ye	8
 水液	shui Gyit	8
 水液	shui ye	8
@@ -438300,6 +438322,7 @@ use_preset_vocabulary: false
 水溶性	shui rong Gxin	93
 水溶性	shui rong xing	93
 水溶液	Gsui Gyung Gyit	205
+水溶液	Gsui Gyung Gyêt	205
 水溶液	Gsui Gyung ye	205
 水溶液	Gsui rong Gyit	205
 水溶液	Gsui rong ye	205
@@ -439736,8 +439759,10 @@ use_preset_vocabulary: false
 汁水	zhi Gsui	36
 汁水	zhi shui	36
 汁液	Gzet Gyit	101
+汁液	Gzet Gyêt	101
 汁液	Gzet ye	101
 汁液	Gzïk Gyit	101
+汁液	Gzïk Gyêt	101
 汁液	zhi Gyit	101
 汁液	zhi ye	101
 求	Gqiu	140000
@@ -440960,6 +440985,7 @@ use_preset_vocabulary: false
 汗流满面	han Gliu man mian	9
 汗流满面	han liu man mian	9
 汗液	Ghon Gyit	52
+汗液	Ghon Gyêt	52
 汗液	Ghon ye	52
 汗液	han Gyit	52
 汗液	han ye	52
@@ -450444,10 +450470,12 @@ use_preset_vocabulary: false
 注射器	zhu she Gqi	43
 注射器	zhu she qi	43
 注射液	Gjyu Gsa Gyit	56
+注射液	Gjyu Gsa Gyêt	56
 注射液	Gjyu Gsa ye	56
 注射液	Gjyu she Gyit	56
 注射液	Gjyu she ye	56
 注射液	Gzu Gsa Gyit	56
+注射液	Gzu Gsa Gyêt	56
 注射液	zhu Gsa Gyit	56
 注射液	zhu Gsa ye	56
 注射液	zhu she Gyit	56
@@ -450647,8 +450675,10 @@ use_preset_vocabulary: false
 泪流满面	lei Gliu man mian	158
 泪流满面	lei liu man mian	158
 泪液	Gli Gyit	35
+泪液	Gli Gyêt	35
 泪液	Gli ye	35
 泪液	Glêi Gyit	35
+泪液	Glêi Gyêt	35
 泪液	lei Gyit	35
 泪液	lei ye	35
 泪滴	Gli Gdit	14
@@ -451716,6 +451746,7 @@ use_preset_vocabulary: false
 洗涮	Gxi shuan	10
 洗涮	xi shuan	10
 洗液	Gxi Gyit	29
+洗液	Gxi Gyêt	29
 洗液	Gxi ye	29
 洗液	xi ye	29
 洗漱	Gxi Gsu	103
@@ -452380,6 +452411,7 @@ use_preset_vocabulary: false
 津浦铁路	Gjin Gpu tie Glu	41
 津浦铁路	jin pu tie lu	41
 津液	Gjin Gyit	105
+津液	Gjin Gyêt	105
 津液	Gjin ye	105
 津液	jin ye	105
 津滨发展	Gjin Gbin Gfat Gzên	9
@@ -454433,6 +454465,7 @@ use_preset_vocabulary: false
 浆洗	jiang Gxi	31
 浆洗	jiang xi	31
 浆液	Gjiong Gyit	56
+浆液	Gjiong Gyêt	56
 浆液	Gjiong ye	56
 浆液	jiang Gyit	56
 浆液	jiang ye	56
@@ -456384,6 +456417,7 @@ use_preset_vocabulary: false
 浴池	yu Gcï	54
 浴池	yu chi	54
 浴液	Gniuk Gyit	11
+浴液	Gniuk Gyêt	11
 浴液	Gniuk ye	11
 浴液	yu Gyit	11
 浴液	yu ye	11
@@ -458204,6 +458238,7 @@ use_preset_vocabulary: false
 消毒柜	xiao du Gkui	18
 消毒柜	xiao du gui	18
 消毒液	Gxiêu Gtuk Gyit	21
+消毒液	Gxiêu Gtuk Gyêt	21
 消毒液	Gxiêu Gtuk ye	21
 消毒液	Gxiêu du Gyit	21
 消毒液	Gxiêu du ye	21
@@ -459094,8 +459129,10 @@ use_preset_vocabulary: false
 涯	Gngai	120000
 涯	ya	120000
 液	Gyit	100135
+液	Gyêt	100135
 液	ye	100135
 液体	Gyit Gti	1487
+液体	Gyêt Gti	1487
 液体	ye Gti	1487
 液体	ye ti	1487
 液体石蜡	Gyit Gti Gset Glat	10
@@ -459103,6 +459140,8 @@ use_preset_vocabulary: false
 液体石蜡	Gyit Gti Gsïk Glat	10
 液体石蜡	Gyit Gti shi Glat	10
 液体石蜡	Gyit Gti shi la	10
+液体石蜡	Gyêt Gti Gset Glat	10
+液体石蜡	Gyêt Gti Gsïk Glat	10
 液体石蜡	ye Gti Gset Glat	10
 液体石蜡	ye Gti Gset la	10
 液体石蜡	ye Gti shi Glat	10
@@ -459110,27 +459149,33 @@ use_preset_vocabulary: false
 液体石蜡	ye ti shi la	10
 液冷	Gyit Glang	11
 液冷	Gyit leng	11
+液冷	Gyêt Glang	11
 液冷	ye Glang	11
 液冷	ye leng	11
 液力	Gyit Glit	38
 液力	Gyit li	38
+液力	Gyêt Glit	38
 液力	ye Glit	38
 液力	ye li	38
 液化	Gyit Gfa	202
 液化	Gyit hua	202
+液化	Gyêt Gfa	202
 液化	ye Gfa	202
 液化	ye hua	202
 液化气	Gyit Gfa Gqi	22
 液化气	Gyit hua Gqi	22
+液化气	Gyêt Gfa Gqi	22
 液化气	ye Gfa Gqi	22
 液化气	ye hua Gqi	22
 液化气	ye hua qi	22
 液压	Gyit Gngat	397
 液压	Gyit ya	397
+液压	Gyêt Gngat	397
 液压	ye Gngat	397
 液压	ye ya	397
 液压机	Gyit Gngat Gji	14
 液压机	Gyit ya Gji	14
+液压机	Gyêt Gngat Gji	14
 液压机	ye Gngat Gji	14
 液压机	ye ya Gji	14
 液压机	ye ya ji	14
@@ -459138,6 +459183,7 @@ use_preset_vocabulary: false
 液压油	Gyit Gngat you	9
 液压油	Gyit ya Gyiu	9
 液压油	Gyit ya you	9
+液压油	Gyêt Gngat Gyiu	9
 液压油	ye Gngat Gyiu	9
 液压油	ye Gngat you	9
 液压油	ye ya Gyiu	9
@@ -459146,25 +459192,30 @@ use_preset_vocabulary: false
 液压泵	Gyit Gngat beng	14
 液压泵	Gyit ya Gbung	14
 液压泵	Gyit ya beng	14
+液压泵	Gyêt Gngat Gbung	14
 液压泵	ye Gngat Gbung	14
 液压泵	ye Gngat beng	14
 液压泵	ye ya Gbung	14
 液压泵	ye ya beng	14
 液态	Gyit Gtai	241
+液态	Gyêt Gtai	241
 液态	ye Gtai	241
 液态	ye tai	241
 液态氢	Gyit Gtai Gqin	13
 液态氢	Gyit Gtai qing	13
+液态氢	Gyêt Gtai Gqin	13
 液态氢	ye Gtai Gqin	13
 液态氢	ye Gtai qing	13
 液态氢	ye tai qing	13
 液态水	Gyit Gtai Gsui	23
 液态水	Gyit Gtai shui	23
+液态水	Gyêt Gtai Gsui	23
 液态水	ye Gtai Gsui	23
 液态水	ye Gtai shui	23
 液态水	ye tai shui	23
 液晶	Gyit Gjin	434
 液晶	Gyit jing	434
+液晶	Gyêt Gjin	434
 液晶	ye Gjin	434
 液晶	ye jing	434
 液晶显示	Gyit Gjin Gxiên Gsï	34
@@ -459175,6 +459226,7 @@ use_preset_vocabulary: false
 液晶显示	Gyit jing Gxiên shi	34
 液晶显示	Gyit jing xian Gsï	34
 液晶显示	Gyit jing xian shi	34
+液晶显示	Gyêt Gjin Gxiên Gsï	34
 液晶显示	ye Gjin Gxiên Gsï	34
 液晶显示	ye Gjin Gxiên shi	34
 液晶显示	ye Gjin xian Gsï	34
@@ -459185,44 +459237,56 @@ use_preset_vocabulary: false
 液晶显示	ye jing xian shi	34
 液氢	Gyit Gqin	25
 液氢	Gyit qing	25
+液氢	Gyêt Gqin	25
 液氢	ye Gqin	25
 液氢	ye qing	25
 液氧	Gyit Gyong	34
 液氧	Gyit yang	34
+液氧	Gyêt Gyong	34
 液氧	ye Gyong	34
 液氧	ye yang	34
 液氨	Gyit Gngon	22
 液氨	Gyit an	22
+液氨	Gyêt Gngon	22
 液氨	ye Gngon	22
 液氨	ye an	22
 液氮	Gyit Gtan	24
 液氮	Gyit dan	24
+液氮	Gyêt Gtan	24
 液氮	ye Gtan	24
 液氮	ye dan	24
 液汁	Gyit Gzet	23
 液汁	Gyit Gzïk	23
 液汁	Gyit zhi	23
+液汁	Gyêt Gzet	23
+液汁	Gyêt Gzïk	23
 液汁	ye Gzet	23
 液汁	ye zhi	23
 液泡	Gyit Gpau	39
 液泡	Gyit pao	39
+液泡	Gyêt Gpau	39
 液泡	ye Gpau	39
 液泡	ye pao	39
 液滴	Gyit Gdit	114
 液滴	Gyit Wdiak	114
 液滴	Gyit di	114
+液滴	Gyêt Gdit	114
+液滴	Gyêt Wdiak	114
 液滴	ye Gdit	114
 液滴	ye di	114
 液状	Gyit Gcong	10
 液状	Gyit zhuang	10
+液状	Gyêt Gcong	10
 液状	ye Gcong	10
 液状	ye zhuang	10
 液相	Gyit Gxiong	83
 液相	Gyit xiang	83
+液相	Gyêt Gxiong	83
 液相	ye Gxiong	83
 液相	ye xiang	83
 液面	Gyit Gmiên	65
 液面	Gyit mian	65
+液面	Gyêt Gmiên	65
 液面	ye Gmiên	65
 液面	ye mian	65
 涳	Gkung	4225
@@ -459395,6 +459459,7 @@ use_preset_vocabulary: false
 淋	Glin	145000
 淋巴	Glin Gba	255
 淋巴液	Glin Gba Gyit	22
+淋巴液	Glin Gba Gyêt	22
 淋巴液	Glin Gba ye	22
 淋巴液	lin ba ye	22
 淋巴瘤	Glin Gba Gliu	86
@@ -461050,8 +461115,10 @@ use_preset_vocabulary: false
 混合泳	hun he Gyung	46
 混合泳	hun he yong	46
 混合液	Gfen Ghot Gyit	53
+混合液	Gfen Ghot Gyêt	53
 混合液	Gfen Ghot ye	53
 混合液	Gfen Wgot Gyit	53
+混合液	Gfen Wgot Gyêt	53
 混合液	Gfen he Gyit	53
 混合液	Gfen he ye	53
 混合液	hun Ghot Gyit	53
@@ -466525,6 +466592,7 @@ use_preset_vocabulary: false
 溶洞	rong Gtung	191
 溶洞	rong dong	191
 溶液	Gyung Gyit	1556
+溶液	Gyung Gyêt	1556
 溶液	Gyung ye	1556
 溶液	rong Gyit	1556
 溶液	rong ye	1556
@@ -468048,6 +468116,7 @@ use_preset_vocabulary: false
 滤波器	lv Gbo Gqi	106
 滤波器	lv bo qi	106
 滤液	Gli Gyit	16
+滤液	Gli Gyêt	16
 滤液	Gli ye	16
 滤液	lv Gyit	16
 滤液	lv ye	16
@@ -468321,10 +468390,12 @@ use_preset_vocabulary: false
 滴灌	di Gguon	27
 滴灌	di guan	27
 滴眼液	Gdit Gngan Gyit	10
+滴眼液	Gdit Gngan Gyêt	10
 滴眼液	Gdit Gngan ye	10
 滴眼液	Gdit yan Gyit	10
 滴眼液	Gdit yan ye	10
 滴眼液	Wdiak Gngan Gyit	10
+滴眼液	Wdiak Gngan Gyêt	10
 滴眼液	di Gngan Gyit	10
 滴眼液	di Gngan ye	10
 滴眼液	di yan Gyit	10
@@ -487408,14 +487479,18 @@ use_preset_vocabulary: false
 玉泉路	Gyu quan Glu	258
 玉泉路	yu quan lu	258
 玉液	Gniuk Gyit	18
+玉液	Gniuk Gyêt	18
 玉液	Gyu Gyit	18
+玉液	Gyu Gyêt	18
 玉液	Gyu ye	18
 玉液	yu ye	18
 玉液琼浆	Gniuk Gyit Gqiung Gjiong	8
+玉液琼浆	Gniuk Gyêt Gqiung Gjiong	8
 玉液琼浆	Gyu Gyit Gqiung Gjiong	8
 玉液琼浆	Gyu Gyit Gqiung jiang	8
 玉液琼浆	Gyu Gyit qiong Gjiong	8
 玉液琼浆	Gyu Gyit qiong jiang	8
+玉液琼浆	Gyu Gyêt Gqiung Gjiong	8
 玉液琼浆	Gyu ye Gqiung Gjiong	8
 玉液琼浆	Gyu ye Gqiung jiang	8
 玉液琼浆	Gyu ye qiong Gjiong	8
@@ -494709,7 +494784,9 @@ use_preset_vocabulary: false
 琼浆	qiong Gjiong	13
 琼浆	qiong jiang	13
 琼浆玉液	Gqiung Gjiong Gniuk Gyit	7
+琼浆玉液	Gqiung Gjiong Gniuk Gyêt	7
 琼浆玉液	Gqiung Gjiong Gyu Gyit	7
+琼浆玉液	Gqiung Gjiong Gyu Gyêt	7
 琼浆玉液	Gqiung Gjiong Gyu ye	7
 琼浆玉液	Gqiung jiang Gyu Gyit	7
 琼浆玉液	Gqiung jiang Gyu ye	7
@@ -502193,6 +502270,7 @@ use_preset_vocabulary: false
 电流计	dian Gliu Gji	11
 电流计	dian liu ji	11
 电液	Gtiên Gyit	17
+电液	Gtiên Gyêt	17
 电液	Gtiên ye	17
 电液	dian Gyit	17
 电液	dian ye	17
@@ -502796,6 +502874,7 @@ use_preset_vocabulary: false
 电解法	dian jie Gfat	33
 电解法	dian jie fa	33
 电解液	Gtiên Ggai Gyit	42
+电解液	Gtiên Ggai Gyêt	42
 电解液	Gtiên Ggai ye	42
 电解液	Gtiên jie Gyit	42
 电解液	Gtiên jie ye	42
@@ -514228,6 +514307,7 @@ use_preset_vocabulary: false
 盐湖城	yan hu Gcen	16
 盐湖城	yan hu cheng	16
 盐溶液	Gyên Gyung Gyit	52
+盐溶液	Gyên Gyung Gyêt	52
 盐溶液	Gyên Gyung ye	52
 盐溶液	Gyên rong Gyit	52
 盐溶液	Gyên rong ye	52
@@ -519711,10 +519791,12 @@ use_preset_vocabulary: false
 真武阁	zhen Gwu ge	10
 真武阁	zhen wu ge	10
 真溶液	Gzen Gyung Gyit	10
+真溶液	Gzen Gyung Gyêt	10
 真溶液	Gzen Gyung ye	10
 真溶液	Gzen rong Gyit	10
 真溶液	Gzen rong ye	10
 真溶液	Wjin Gyung Gyit	10
+真溶液	Wjin Gyung Gyêt	10
 真溶液	zhen Gyung Gyit	10
 真溶液	zhen Gyung ye	10
 真溶液	zhen rong Gyit	10
@@ -527647,6 +527729,7 @@ use_preset_vocabulary: false
 碱水	jian Gsui	20
 碱水	jian shui	20
 碱液	Ggan Gyit	36
+碱液	Ggan Gyêt	36
 碱液	Ggan ye	36
 碱液	jian Gyit	36
 碱液	jian ye	36
@@ -537350,6 +537433,7 @@ use_preset_vocabulary: false
 移民局	yi min ju	13
 移液管	Gyi Gyit Gguon	7
 移液管	Gyi Gyit guan	7
+移液管	Gyi Gyêt Gguon	7
 移液管	Gyi ye Gguon	7
 移液管	Gyi ye guan	7
 移液管	yi ye guan	7
@@ -557592,6 +557676,7 @@ use_preset_vocabulary: false
 粘接	zhan Gjiêt	23
 粘接	zhan jie	23
 粘液	Gzên Gyit	218
+粘液	Gzên Gyêt	218
 粘液	Gzên ye	218
 粘液	nian Gyit	218
 粘液	nian ye	218
@@ -558330,8 +558415,10 @@ use_preset_vocabulary: false
 精油	jing Gyiu	87
 精油	jing you	87
 精液	Gjin Gyit	129
+精液	Gjin Gyêt	129
 精液	Gjin ye	129
 精液	Wjiang Gyit	129
+精液	Wjiang Gyêt	129
 精液	jing Gyit	129
 精液	jing ye	129
 精深	Gjin Gsen	137
@@ -565814,8 +565901,10 @@ use_preset_vocabulary: false
 组织法	Gzu zhi fa	1083
 组织法	zu zhi fa	1083
 组织液	Gzu Gzet Gyit	17
+组织液	Gzu Gzet Gyêt	17
 组织液	Gzu Gzet ye	17
 组织液	Gzu Gzïk Gyit	17
+组织液	Gzu Gzïk Gyêt	17
 组织液	Gzu zhi Gyit	17
 组织液	Gzu zhi ye	17
 组织液	zu zhi ye	17
@@ -587978,6 +588067,7 @@ use_preset_vocabulary: false
 肠梗阻	chang geng Gzu	43
 肠梗阻	chang geng zu	43
 肠液	Gcong Gyit	21
+肠液	Gcong Gyêt	21
 肠液	Gcong ye	21
 肠液	chang Gyit	21
 肠液	chang ye	21
@@ -589120,6 +589210,7 @@ use_preset_vocabulary: false
 胃泌素	wei mi Gsu	11
 胃泌素	wei mi su	11
 胃液	Gwi Gyit	86
+胃液	Gwi Gyêt	86
 胃液	Gwi ye	86
 胃液	wei Gyit	86
 胃液	wei ye	86
@@ -591629,6 +591720,7 @@ use_preset_vocabulary: false
 胰岛素	Gyi dao Gsu	290
 胰岛素	yi dao su	290
 胰液	Gyi Gyit	50
+胰液	Gyi Gyêt	50
 胰液	Gyi ye	50
 胰液	yi ye	50
 胰腺	Gyi Gxiên	85
@@ -591710,6 +591802,7 @@ use_preset_vocabulary: false
 胶体	jiao Gti	213
 胶体	jiao ti	213
 胶体溶液	Ggau Gti Gyung Gyit	12
+胶体溶液	Ggau Gti Gyung Gyêt	12
 胶体溶液	Ggau Gti Gyung ye	12
 胶体溶液	Ggau Gti rong Gyit	12
 胶体溶液	Ggau Gti rong ye	12
@@ -593121,6 +593214,7 @@ use_preset_vocabulary: false
 脑胀	nao Gzong	29
 脑胀	nao zhang	29
 脑脊液	Glau Gjiak Gyit	52
+脑脊液	Glau Gjiak Gyêt	52
 脑脊液	Glau Gjiak ye	52
 脑脊液	Glau ji Gyit	52
 脑脊液	Glau ji ye	52
@@ -593244,6 +593338,7 @@ use_preset_vocabulary: false
 脓水	nong Gsui	23
 脓水	nong shui	23
 脓液	Glung Gyit	50
+脓液	Glung Gyêt	50
 脓液	Glung ye	50
 脓液	nong Gyit	50
 脓液	nong ye	50
@@ -610784,6 +610879,7 @@ use_preset_vocabulary: false
 药水	yao Gsui	108
 药水	yao shui	108
 药液	Gyok Gyit	86
+药液	Gyok Gyêt	86
 药液	Gyok ye	86
 药液	yao Gyit	86
 药液	yao ye	86
@@ -613535,6 +613631,7 @@ use_preset_vocabulary: false
 营养性	ying yang Gxin	14
 营养性	ying yang xing	14
 营养液	Gyin Gyong Gyit	98
+营养液	Gyin Gyong Gyêt	98
 营养液	Gyin Gyong ye	98
 营养液	Gyin yang Gyit	98
 营养液	Gyin yang ye	98
@@ -620854,6 +620951,7 @@ use_preset_vocabulary: false
 蛋氨酸	dan an Gson	19
 蛋氨酸	dan an suan	19
 蛋液	Gtan Gyit	12
+蛋液	Gtan Gyêt	12
 蛋液	Gtan ye	12
 蛋液	dan Gyit	12
 蛋液	dan ye	12
@@ -622991,11 +623089,13 @@ use_preset_vocabulary: false
 血海深仇	xue Ghai shen chou	45
 血海深仇	xue hai shen chou	45
 血液	Gxyuot Gyit	1960
+血液	Gxyuot Gyêt	1960
 血液	Gxyuot ye	1960
 血液	xue Gyit	1960
 血液	xue ye	1960
 血液学	Gxyuot Gyit Ghok	7
 血液学	Gxyuot Gyit xue	7
+血液学	Gxyuot Gyêt Ghok	7
 血液学	Gxyuot ye Ghok	7
 血液学	Gxyuot ye xue	7
 血液学	xue Gyit Ghok	7
@@ -623005,6 +623105,8 @@ use_preset_vocabulary: false
 血液病	Gxyuot Gyit Gpiang	32
 血液病	Gxyuot Gyit Wpin	32
 血液病	Gxyuot Gyit bing	32
+血液病	Gxyuot Gyêt Gpiang	32
+血液病	Gxyuot Gyêt Wpin	32
 血液病	Gxyuot ye Gpiang	32
 血液病	Gxyuot ye bing	32
 血液病	xue Gyit Gpiang	32
@@ -623013,6 +623115,7 @@ use_preset_vocabulary: false
 血液病	xue ye bing	32
 血液科	Gxyuot Gyit Gkuo	12
 血液科	Gxyuot Gyit ke	12
+血液科	Gxyuot Gyêt Gkuo	12
 血液科	Gxyuot ye Gkuo	12
 血液科	Gxyuot ye ke	12
 血液科	xue Gyit Gkuo	12
@@ -639649,6 +639752,7 @@ use_preset_vocabulary: false
 试样	shi Gyong	99
 试样	shi yang	99
 试液	Gsï Gyit	40
+试液	Gsï Gyêt	40
 试液	Gsï ye	40
 试液	shi Gyit	40
 试液	shi ye	40
@@ -663969,26 +664073,34 @@ use_preset_vocabulary: false
 输注	shu Gjyu	74
 输注	shu zhu	74
 输液	Gsu Gyit	186
+输液	Gsu Gyêt	186
 输液	Gsu ye	186
 输液	Gxyu Gyit	186
+输液	Gxyu Gyêt	186
 输液	shu Gyit	186
 输液	shu ye	186
 输液瓶	Gsu Gyit Gpiang	8
 输液瓶	Gsu Gyit Wpin	8
 输液瓶	Gsu Gyit ping	8
+输液瓶	Gsu Gyêt Gpiang	8
+输液瓶	Gsu Gyêt Wpin	8
 输液瓶	Gsu ye Gpiang	8
 输液瓶	Gsu ye ping	8
 输液瓶	Gxyu Gyit Gpiang	8
 输液瓶	Gxyu Gyit Wpin	8
+输液瓶	Gxyu Gyêt Gpiang	8
+输液瓶	Gxyu Gyêt Wpin	8
 输液瓶	shu Gyit Gpiang	8
 输液瓶	shu Gyit ping	8
 输液瓶	shu ye Gpiang	8
 输液瓶	shu ye ping	8
 输液管	Gsu Gyit Gguon	17
 输液管	Gsu Gyit guan	17
+输液管	Gsu Gyêt Gguon	17
 输液管	Gsu ye Gguon	17
 输液管	Gsu ye guan	17
 输液管	Gxyu Gyit Gguon	17
+输液管	Gxyu Gyêt Gguon	17
 输液管	shu Gyit Gguon	17
 输液管	shu Gyit guan	17
 输液管	shu ye Gguon	17
@@ -683356,6 +683468,7 @@ use_preset_vocabulary: false
 酸涩	suan Gsêt	29
 酸涩	suan se	29
 酸液	Gson Gyit	22
+酸液	Gson Gyêt	22
 酸液	Gson ye	22
 酸液	suan Gyit	22
 酸液	suan ye	22
@@ -727390,10 +727503,12 @@ use_preset_vocabulary: false
 饱和度	bao he Gtu	37
 饱和度	bao he du	37
 饱和溶液	Gbau Gfo Gyung Gyit	14
+饱和溶液	Gbau Gfo Gyung Gyêt	14
 饱和溶液	Gbau Gfo Gyung ye	14
 饱和溶液	Gbau Gfo rong Gyit	14
 饱和溶液	Gbau Gfo rong ye	14
 饱和溶液	Gbau Gho Gyung Gyit	14
+饱和溶液	Gbau Gho Gyung Gyêt	14
 饱和溶液	Gbau he Gyung Gyit	14
 饱和溶液	Gbau he Gyung ye	14
 饱和溶液	Gbau he rong Gyit	14
@@ -745758,6 +745873,7 @@ use_preset_vocabulary: false
 黏性大	nian xing Gtai	100000
 黏性大	nian xing da	100000
 黏液	Gniên Gyit	104
+黏液	Gniên Gyêt	104
 黏液	Gniên ye	104
 黏液	nian Gyit	104
 黏液	nian ye	104
