@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_lancong_special_mix
   name: lancong
-  version: "1.4.2"
+  version: "1.4.3"
 translator:
   dictionary: gannyu_lancong
   prism: gannyu_lancong_special_mix
@@ -77,6 +77,8 @@ speller:
     - derive/^Gfuet$/Ffuirt/
     - derive/^Gfêu$/Ffeeu/
     - derive/^Gfêu$/Ffeu/
+    - derive/^Gge$/Fger/
+    - derive/^Gge$/Fgir/
     - derive/^Ggiê$/Fgie/
     - derive/^Ggiê$/Fgiee/
     - derive/^Ggiên$/Fgieen/
@@ -263,6 +265,8 @@ speller:
     - derive/^Gwê$/Fwee/
     - derive/^Gwêt$/Fweet/
     - derive/^Gwêt$/Fwet/
+    - derive/^Gxiê$/Fxie/
+    - derive/^Gxiê$/Fxiee/
     - derive/^Gxiêk$/Fxieek/
     - derive/^Gxiêk$/Fxiek/
     - derive/^Gxiên$/Fxieen/

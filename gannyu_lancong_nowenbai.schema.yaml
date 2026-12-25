@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_lancong_nowenbai
   name: lancong
-  version: "1.4.2"
+  version: "1.4.3"
 translator:
   dictionary: gannyu_lancong
   prism: gannyu_lancong_nowenbai
@@ -224,6 +224,8 @@ speller:
     - fuzz/^Ggat$/Fga/
     - fuzz/^Ggat$/Fgak/
     - derive/^Ggau$/Fgao/
+    - derive/^Gge$/Fger/
+    - derive/^Gge$/Fgir/
     - derive/^Ggiê$/Fgie/
     - derive/^Ggiê$/Fgiee/
     - derive/^Ggiên$/Fgen/
@@ -1206,6 +1208,8 @@ speller:
     - fuzz/^Gxit$/Fxik/
     - fuzz/^Gxiuk$/Fxiu/
     - fuzz/^Gxiuk$/Fxiut/
+    - derive/^Gxiê$/Fxie/
+    - derive/^Gxiê$/Fxiee/
     - fuzz/^Gxiêk$/Fxie/
     - fuzz/^Gxiêk$/Fxiee/
     - derive/^Gxiêk$/Fxieek/
