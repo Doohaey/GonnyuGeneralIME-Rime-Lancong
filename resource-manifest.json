@@ -12,7 +12,7 @@
     },
     {
       "path": "gannyu_lancong.dict.yaml",
-      "sha256": "e81f67956b00c922b1c9576fcdbaae186353a3fdb0883750940639b679515abd",
+      "sha256": "53807553f15e5406f9a8228d742fa2f5da9acaa4aded933dbbb56df89a58acb4",
       "size": 19566430
     },
     {
@@ -202,7 +202,7 @@
     },
     {
       "path": "gannyu_lancong_old_rel.dict.yaml",
-      "sha256": "c37f9074230303347c9deb37fcfe45cba4c3d0f090c948a2dad5d739586a46c3",
+      "sha256": "4059629937ff10abfecd48da0e611222424be570439d23d9c217fc637bab587e",
       "size": 18815354
     },
     {
@@ -287,12 +287,12 @@
     },
     {
       "path": "lua/gannyu_lancong_annotations.bin",
-      "sha256": "1f599aa27b7ce135c5a191a981e76e18ff953e02d20785bcd3cefa42c7219d16",
+      "sha256": "0093a28d395bd946ba1d9503c7ab501962c8aeec90bf7660cc2fc8b2f6c5492e",
       "size": 4780431
     },
     {
       "path": "lua/gannyu_lancong_both_norel_annotations.bin",
-      "sha256": "8ab5c6ff711c9bf6f30fbb23bee089828e0ba097a0703939125a52d0fd4a8629",
+      "sha256": "c2db4a4dce73a87118c380d866e625e12984d54e2014b3bbfbf309cc115d92de",
       "size": 4605955
     },
     {
@@ -327,22 +327,22 @@
     },
     {
       "path": "lua/gannyu_lancong_old_norel_annotations.bin",
-      "sha256": "fed6511b7b6db2a06a2dce71461b0e0a3babab9dd4ac1870c41716aca88bfbc8",
+      "sha256": "9393485d170f38fcfc3b139e3ec5c74b4bcb56a9cb8ece6d814bf32983685fbc",
       "size": 4268262
     },
     {
       "path": "lua/gannyu_lancong_old_norel_data.lua",
-      "sha256": "f77aaf892f47a1a8fb33ada4cef7f0c68bbebea1577bf5f50f0ad38ee0fd7e06",
+      "sha256": "552669aa76a74fb7108098325de79a1e5fe4505c5880c08bcfdb2bde4ec3dd81",
       "size": 902157
     },
     {
       "path": "lua/gannyu_lancong_old_rel_annotations.bin",
-      "sha256": "2de60cef8e96c320be935553495336dcda002213f3975074d48702dd30afd9a4",
+      "sha256": "8984b8d2c279f4b76c0d82cc561189098a997178fa108c02b882e8e8d4cd17a3",
       "size": 4436392
     },
     {
       "path": "lua/gannyu_lancong_old_rel_data.lua",
-      "sha256": "2f96e8ca32547a433a5c3c266ae7739253d851b9d8ab69ffb02a901e82f2a9aa",
+      "sha256": "a4d6769975cc99f1ad439660e534be0bc315131b2f6fa6d2f56b6363476521be",
       "size": 952340
     },
     {
