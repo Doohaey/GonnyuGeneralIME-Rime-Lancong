@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_lancong_old_rel_special_mix
   name: lancong
-  version: "1.4.3"
+  version: "1.4.4"
 translator:
   dictionary: gannyu_lancong_old_rel
   prism: gannyu_lancong_old_rel_special_mix

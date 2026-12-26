@@ -3,7 +3,7 @@
 
 ---
 name: gannyu_lancong_old_rel
-version: "1.4.3"
+version: "1.4.4"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -6799,10 +6799,8 @@ use_preset_vocabulary: false
 一个样	yi Ggo yang	62
 一个样	yi ge Gyong	62
 一个样	yi ge yang	62
-一个萝卜一个坑	Gyit Ggo Glo Gbuk Gyit Ggo Gkang	8
-一个萝卜一个坑	Gyit Ggo Glo Gbuk Gyit Ggo Wkiên	8
-一个萝卜一个坑	Gyit Ggo Glo Gpuk Gyit Ggo Gkang	8
-一个萝卜一个坑	Gyit Ggo Glo Gpuk Gyit Ggo Wkiên	8
+一个萝卜一个坑	Gyit Ggo Glo Gpo Gyit Ggo Gkang	8
+一个萝卜一个坑	Gyit Ggo Glo Gpo Gyit Ggo Wkiên	8
 一个萝卜一个坑	yi ge luo bo yi ge keng	8
 一中	Gyit Gzung	5590
 一中	Gyit zhong	5590
@@ -19411,6 +19409,7 @@ use_preset_vocabulary: false
 万县市	wan xian shi	10
 万变不离其宗	Gwan Gbiên Gbet Gli Gqi Gzung	21
 万变不离其宗	Gwan Gbiên Gbet Gli Gqi zong	21
+万变不离其宗	Gwan Gbiên Gbet Gli Wqiê Gzung	21
 万变不离其宗	Gwan Gbiên bu Gli Gqi Gzung	21
 万变不离其宗	Gwan Gbiên bu Gli Gqi zong	21
 万变不离其宗	Gwan bian Gbet Gli Gqi Gzung	21
@@ -19418,6 +19417,7 @@ use_preset_vocabulary: false
 万变不离其宗	Gwan bian bu Gli Gqi Gzung	21
 万变不离其宗	Gwan bian bu Gli Gqi zong	21
 万变不离其宗	Wman Gbiên Gbet Gli Gqi Gzung	21
+万变不离其宗	Wman Gbiên Gbet Gli Wqiê Gzung	21
 万变不离其宗	wan bian bu li qi zong	21
 万古	Gwan Ggu	82
 万古	Wman Ggu	82
@@ -20497,9 +20497,11 @@ use_preset_vocabulary: false
 三分之一	san fen zhi yi	34
 三分天下有其二	Gsan Gfen Gtiên Gha Gyiu Gqi Geo	7
 三分天下有其二	Gsan Gfen Gtiên Gha Gyiu Gqi er	7
+三分天下有其二	Gsan Gfen Gtiên Gha Gyiu Wqiê Geo	7
 三分天下有其二	Gsan Gfen Gtiên Gha you Gqi Geo	7
 三分天下有其二	Gsan Gfen Gtiên Gha you Gqi er	7
 三分天下有其二	Gsan Gfen Gtiên Wga Gyiu Gqi Geo	7
+三分天下有其二	Gsan Gfen Gtiên Wga Gyiu Wqiê Geo	7
 三分天下有其二	Gsan Gfen Gtiên xia Gyiu Gqi Geo	7
 三分天下有其二	Gsan Gfen Gtiên xia Gyiu Gqi er	7
 三分天下有其二	Gsan Gfen Gtiên xia you Gqi Geo	7
@@ -21987,6 +21989,7 @@ use_preset_vocabulary: false
 三维空间	san wei kong jian	42
 三缄其口	Gsan Ggan Gqi Gkiêu	17
 三缄其口	Gsan Ggan Gqi kou	17
+三缄其口	Gsan Ggan Wqiê Gkiêu	17
 三缄其口	Gsan jian Gqi Gkiêu	17
 三缄其口	Gsan jian Gqi kou	17
 三缄其口	san jian qi kou	17
@@ -22451,8 +22454,12 @@ use_preset_vocabulary: false
 上下其手	Gsong Gha Gqi Gseu	10
 上下其手	Gsong Gha Gqi Gxiu	10
 上下其手	Gsong Gha Gqi shou	10
+上下其手	Gsong Gha Wqiê Gseu	10
+上下其手	Gsong Gha Wqiê Gxiu	10
 上下其手	Gsong Wga Gqi Gseu	10
 上下其手	Gsong Wga Gqi Gxiu	10
+上下其手	Gsong Wga Wqiê Gseu	10
+上下其手	Gsong Wga Wqiê Gxiu	10
 上下其手	Gsong xia Gqi Gseu	10
 上下其手	Gsong xia Gqi shou	10
 上下其手	shang Gha Gqi Gseu	10
@@ -26674,6 +26681,8 @@ use_preset_vocabulary: false
 不乏其人	Gbet Gfat Gqi Gnin	22
 不乏其人	Gbet Gfat Gqi Wlen	22
 不乏其人	Gbet Gfat Gqi ren	22
+不乏其人	Gbet Gfat Wqiê Gnin	22
+不乏其人	Gbet Gfat Wqiê Wlen	22
 不乏其人	Gbet fa Gqi Gnin	22
 不乏其人	Gbet fa Gqi ren	22
 不乏其人	bu Gfat Gqi Gnin	22
@@ -27303,6 +27312,7 @@ use_preset_vocabulary: false
 不厌	bu Gyên	53
 不厌	bu yan	53
 不厌其烦	Gbet Gyên Gqi Gfan	58
+不厌其烦	Gbet Gyên Wqiê Gfan	58
 不厌其烦	Gbet yan Gqi Gfan	58
 不厌其烦	bu Gyên Gqi Gfan	58
 不厌其烦	bu yan Gqi Gfan	58
@@ -28148,7 +28158,9 @@ use_preset_vocabulary: false
 不在乎	bu zai hu	490
 不在其位	Gbet Gcai Gqi Gwi	10
 不在其位	Gbet Gcai Gqi wei	10
+不在其位	Gbet Gcai Wqiê Gwi	10
 不在其位	Gbet Gcêi Gqi Gwi	10
+不在其位	Gbet Gcêi Wqiê Gwi	10
 不在其位	Gbet zai Gqi Gwi	10
 不在其位	Gbet zai Gqi wei	10
 不在其位	bu Gcai Gqi Gwi	10
@@ -30426,6 +30438,8 @@ use_preset_vocabulary: false
 不知其所以然	Gbet Gzï Gqi Gsu Gyi Glên	7
 不知其所以然	Gbet Gzï Gqi suo Gyi Glên	7
 不知其所以然	Gbet Gzï Gqi suo Gyi ran	7
+不知其所以然	Gbet Gzï Wqiê Gso Gyi Glên	7
+不知其所以然	Gbet Gzï Wqiê Gsu Gyi Glên	7
 不知其所以然	Gbet zhi Gqi Gso Gyi Glên	7
 不知其所以然	Gbet zhi Gqi Gso Gyi ran	7
 不知其所以然	Gbet zhi Gqi suo Gyi Glên	7
@@ -31097,6 +31111,7 @@ use_preset_vocabulary: false
 不胜	bu Gsen	479
 不胜	bu sheng	479
 不胜其烦	Gbet Gsen Gqi Gfan	12
+不胜其烦	Gbet Gsen Wqiê Gfan	12
 不胜其烦	Gbet sheng Gqi Gfan	12
 不胜其烦	bu Gsen Gqi Gfan	12
 不胜其烦	bu sheng Gqi Gfan	12
@@ -31463,6 +31478,7 @@ use_preset_vocabulary: false
 不计	bu ji	258
 不计其数	Gbet Gji Gqi Gsu	300
 不计其数	Gbet Gji Gqi shu	300
+不计其数	Gbet Gji Wqiê Gsu	300
 不计其数	bu Gji Gqi Gsu	300
 不计其数	bu Gji Gqi shu	300
 不计其数	bu ji qi shu	300
@@ -31539,6 +31555,7 @@ use_preset_vocabulary: false
 不语	bu yu	913
 不谋其政	Gbet Gmêu Gqi Gzen	7
 不谋其政	Gbet Gmêu Gqi zheng	7
+不谋其政	Gbet Gmêu Wqiê Gzen	7
 不谋其政	Gbet mou Gqi Gzen	7
 不谋其政	Gbet mou Gqi zheng	7
 不谋其政	bu Gmêu Gqi Gzen	7
@@ -32263,8 +32280,10 @@ use_preset_vocabulary: false
 与会者	Gyu hui zhe	288
 与会者	yu hui zhe	288
 与其	Gyu Gqi	52523
+与其	Gyu Wqiê	52523
 与其说	Gyu Gqi Gsot	63
 与其说	Gyu Gqi shuo	63
+与其说	Gyu Wqiê Gsot	63
 与其说	yu qi shuo	63
 与否	Gyu Gfêu	130456
 与否	Gyu fou	130456
@@ -37056,6 +37075,7 @@ use_preset_vocabulary: false
 两全	liang quan	30
 两全其美	Gliong Gqyuon Gqi Gmi	65
 两全其美	Gliong Gqyuon Gqi mei	65
+两全其美	Gliong Gqyuon Wqiê Gmi	65
 两全其美	Gliong quan Gqi Gmi	65
 两全其美	Gliong quan Gqi mei	65
 两全其美	liang Gqyuon Gqi Gmi	65
@@ -51446,6 +51466,8 @@ use_preset_vocabulary: false
 久闻其名	Gjiu Gwun Gqi Gmin	8
 久闻其名	Gjiu Gwun Gqi Wmiang	8
 久闻其名	Gjiu Gwun Gqi ming	8
+久闻其名	Gjiu Gwun Wqiê Gmin	8
+久闻其名	Gjiu Gwun Wqiê Wmiang	8
 久闻其名	Gjiu wen Gqi Gmin	8
 久闻其名	Gjiu wen Gqi ming	8
 久闻其名	jiu wen qi ming	8
@@ -51902,6 +51924,8 @@ use_preset_vocabulary: false
 乌云其木格	Gwu Gyun Gqi Gmuk ge	256
 乌云其木格	Gwu Gyun Gqi mu Ggiêt	256
 乌云其木格	Gwu Gyun Gqi mu ge	256
+乌云其木格	Gwu Gyun Wqiê Gmuk Ggiêt	256
+乌云其木格	Gwu Gyun Wqiê Gmuk Wgak	256
 乌云其木格	wu yun qi mu ge	256
 乌云密布	Gwu Gyun Gmêt Gbu	12
 乌云密布	Gwu Gyun mi Gbu	12
@@ -52650,7 +52674,9 @@ use_preset_vocabulary: false
 乐土	le tu	49
 乐在其中	Glok Gcai Gqi Gzung	14
 乐在其中	Glok Gcai Gqi zhong	14
+乐在其中	Glok Gcai Wqiê Gzung	14
 乐在其中	Glok Gcêi Gqi Gzung	14
+乐在其中	Glok Gcêi Wqiê Gzung	14
 乐在其中	Glok zai Gqi Gzung	14
 乐在其中	Glok zai Gqi zhong	14
 乐在其中	le Gcai Gqi Gzung	14
@@ -52890,6 +52916,8 @@ use_preset_vocabulary: false
 乐观其成	Glok Gguon Gqi Gcen	18
 乐观其成	Glok Gguon Gqi Wsang	18
 乐观其成	Glok Gguon Gqi cheng	18
+乐观其成	Glok Gguon Wqiê Gcen	18
+乐观其成	Glok Gguon Wqiê Wsang	18
 乐观其成	Glok guan Gqi Gcen	18
 乐观其成	Glok guan Gqi cheng	18
 乐观其成	le Gguon Gqi Gcen	18
@@ -53311,6 +53339,7 @@ use_preset_vocabulary: false
 乘其不备	Gsen Gqi Gbet bei	11
 乘其不备	Gsen Gqi bu Gpi	11
 乘其不备	Gsen Gqi bu bei	11
+乘其不备	Gsen Wqiê Gbet Gpi	11
 乘其不备	cheng Gqi Gbet Gpi	11
 乘其不备	cheng Gqi Gbet bei	11
 乘其不备	cheng Gqi bu Gpi	11
@@ -65859,8 +65888,10 @@ use_preset_vocabulary: false
 人寿保险	ren shou bao Gxiên	81
 人寿保险	ren shou bao xian	81
 人尽其才	Gnin Gqin Gqi Gcai	23
+人尽其才	Gnin Gqin Wqiê Gcai	23
 人尽其才	Gnin jin Gqi Gcai	23
 人尽其才	Wlen Gqin Gqi Gcai	23
+人尽其才	Wlen Gqin Wqiê Gcai	23
 人尽其才	ren Gqin Gqi Gcai	23
 人尽其才	ren jin Gqi Gcai	23
 人尽其才	ren jin qi cai	23
@@ -72316,14 +72347,18 @@ use_preset_vocabulary: false
 任免权	ren mian Gqyuon	269
 任免权	ren mian quan	269
 任其	Glen Gqi	100000
+任其	Glen Wqiê	100000
 任其	Wnin Gqi	100000
+任其	Wnin Wqiê	100000
 任其	ren Gqi	100000
 任其	ren qi	100000
 任其自然	Glen Gqi Gcï Glên	16
 任其自然	Glen Gqi Gcï ran	16
 任其自然	Glen Gqi zi Glên	16
 任其自然	Glen Gqi zi ran	16
+任其自然	Glen Wqiê Gcï Glên	16
 任其自然	Wnin Gqi Gcï Glên	16
+任其自然	Wnin Wqiê Gcï Glên	16
 任其自然	ren Gqi Gcï Glên	16
 任其自然	ren Gqi Gcï ran	16
 任其自然	ren Gqi zi Glên	16
@@ -78106,10 +78141,12 @@ use_preset_vocabulary: false
 何以	he Gyi	1445
 何以	he yi	1445
 何其	Gho Gqi	113
+何其	Gho Wqiê	113
 何其	he Gqi	113
 何其	he qi	113
 何其芳	Gho Gqi Gfong	13
 何其芳	Gho Gqi fang	13
+何其芳	Gho Wqiê Gfong	13
 何其芳	he Gqi Gfong	13
 何其芳	he Gqi fang	13
 何其芳	he qi fang	13
@@ -90211,6 +90248,7 @@ use_preset_vocabulary: false
 充公	chong gong	30
 充其量	Gcung Gqi Gliong	119
 充其量	Gcung Gqi liang	119
+充其量	Gcung Wqiê Gliong	119
 充其量	chong Gqi Gliong	119
 充其量	chong Gqi liang	119
 充其量	chong qi liang	119
@@ -101161,17 +101199,23 @@ use_preset_vocabulary: false
 兵马俑	bing ma yong	91
 其	Gji	30767
 其	Gqi	200000
+其	Gqiê	200000
+其	qi	200000
 其一	Gqi Gyit	884
 其一	Gqi yi	884
+其一	Wqiê Gyit	884
 其一	qi yi	884
 其三	Gqi Gsan	191
+其三	Wqiê Gsan	191
 其中	Gqi Gzung	200000
 其中	Gqi zhong	200000
+其中	Wqiê Gzung	200000
 其中	qi zhong	200000
 其乐无穷	Gqi Glok Gwu Gqiung	23
 其乐无穷	Gqi Glok Gwu qiong	23
 其乐无穷	Gqi le Gwu Gqiung	23
 其乐无穷	Gqi le Gwu qiong	23
+其乐无穷	Wqiê Glok Gwu Gqiung	23
 其乐无穷	qi le wu qiong	23
 其乐融融	Gqi Glok Gyung Gyung	32
 其乐融融	Gqi Glok Gyung Wlung	32
@@ -101184,32 +101228,48 @@ use_preset_vocabulary: false
 其乐融融	Gqi le Gyung rong	32
 其乐融融	Gqi le rong Gyung	32
 其乐融融	Gqi le rong rong	32
+其乐融融	Wqiê Glok Gyung Gyung	32
+其乐融融	Wqiê Glok Gyung Wlung	32
+其乐融融	Wqiê Glok Wlung Gyung	32
+其乐融融	Wqiê Glok Wlung Wlung	32
 其乐融融	qi le rong rong	32
 其二	Gqi Geo	362
 其二	Gqi er	362
+其二	Wqiê Geo	362
 其二	qi er	362
 其他	Gqi Gta	200000
+其他	Wqiê Gta	200000
 其他人	Gqi Gta Gnin	613
 其他人	Gqi Gta Wlen	613
 其他人	Gqi Gta ren	613
+其他人	Wqiê Gta Gnin	613
+其他人	Wqiê Gta Wlen	613
 其他人	qi ta ren	613
 其余	Gqi Gyu	29454
+其余	Wqiê Gyu	29454
 其内	Gqi Glui	336
 其内	Gqi nei	336
+其内	Wqiê Glui	336
 其内	qi nei	336
 其后	Gqi Ghêu	776
 其后	Gqi hou	776
+其后	Wqiê Ghêu	776
 其后	qi hou	776
 其四	Gqi Gsï	84
 其四	Gqi si	84
+其四	Wqiê Gsï	84
 其四	qi si	84
 其妻	Gqi Gqi	71
+其妻	Wqiê Gqi	71
 其子	Gqi Gzï	332
 其子	Gqi zi	332
+其子	Wqiê Gzï	332
 其子	qi zi	332
 其它	Gqi Gta	7498
+其它	Wqiê Gta	7498
 其实	Gqi Gset	200000
 其实	Gqi shi	200000
+其实	Wqiê Gset	200000
 其实	qi shi	200000
 其实不然	Gqi Gset Gbet Glên	39
 其实不然	Gqi Gset Gbet ran	39
@@ -101219,18 +101279,25 @@ use_preset_vocabulary: false
 其实不然	Gqi shi Gbet ran	39
 其实不然	Gqi shi bu Glên	39
 其实不然	Gqi shi bu ran	39
+其实不然	Wqiê Gset Gbet Glên	39
 其实不然	qi shi bu ran	39
 其意	Gqi Gyi	93
+其意	Wqiê Gyi	93
 其时	Gqi Gsï	764
 其时	Gqi Gxi	764
 其时	Gqi shi	764
+其时	Wqiê Gsï	764
+其时	Wqiê Gxi	764
 其时	qi shi	764
 其次	Gqi Gcï	42777
 其次	Gqi ci	42777
+其次	Wqiê Gcï	42777
 其次	qi ci	42777
 其父	Gqi Gfu	479
+其父	Wqiê Gfu	479
 其职	Gqi Gzet	58
 其职	Gqi zhi	58
+其职	Wqiê Gzet	58
 其职	qi zhi	58
 其言也善	Gqi Gniên Gya Gsên	10
 其言也善	Gqi Gniên Gya shan	10
@@ -101240,6 +101307,7 @@ use_preset_vocabulary: false
 其言也善	Gqi yan Gya shan	10
 其言也善	Gqi yan ye Gsên	10
 其言也善	Gqi yan ye shan	10
+其言也善	Wqiê Gniên Gya Gsên	10
 其言也善	qi yan ye shan	10
 其貌不扬	Gqi Gmau Gbet Gyong	31
 其貌不扬	Gqi Gmau Gbet yang	31
@@ -101249,9 +101317,11 @@ use_preset_vocabulary: false
 其貌不扬	Gqi mao Gbet yang	31
 其貌不扬	Gqi mao bu Gyong	31
 其貌不扬	Gqi mao bu yang	31
+其貌不扬	Wqiê Gmau Gbet Gyong	31
 其貌不扬	qi mao bu yang	31
 其间	Gqi Ggan	26784
 其间	Gqi jian	26784
+其间	Wqiê Ggan	26784
 其间	qi jian	26784
 具	Gqyu	145000
 具	ju	145000
@@ -111280,6 +111350,7 @@ use_preset_vocabulary: false
 出兵	chu bing	763
 出其不意	Gcet Gqi Gbet Gyi	316
 出其不意	Gcet Gqi bu Gyi	316
+出其不意	Gcet Wqiê Gbet Gyi	316
 出其不意	chu Gqi Gbet Gyi	316
 出其不意	chu Gqi bu Gyi	316
 出其不意	chu qi bu yi	316
@@ -123390,6 +123461,7 @@ use_preset_vocabulary: false
 劳倦	lao juan	37
 劳其筋骨	Glau Gqi Gjin Gguet	9
 劳其筋骨	Glau Gqi Gjin gu	9
+劳其筋骨	Glau Wqiê Gjin Gguet	9
 劳其筋骨	lao Gqi Gjin Gguet	9
 劳其筋骨	lao Gqi Gjin gu	9
 劳其筋骨	lao qi jin gu	9
@@ -124533,6 +124605,7 @@ use_preset_vocabulary: false
 勉	mian	120000
 勉为其难	Gmiên Gwi Gqi Glan	83
 勉为其难	Gmiên Gwi Gqi nan	83
+勉为其难	Gmiên Gwi Wqiê Glan	83
 勉为其难	Gmiên wei Gqi Glan	83
 勉为其难	Gmiên wei Gqi nan	83
 勉为其难	mian Gwi Gqi Glan	83
@@ -142016,9 +142089,10 @@ use_preset_vocabulary: false
 卛	Gjyuon	5335
 卛	shuai	5335
 卜	Gbuk	12166
+卜	Gpo	12392
 卜	Gpuk	120000
-卜	bo	120000
-卜	bu	12166
+卜	bo	12392
+卜	bu	120000
 卜卦	Gbuk Ggua	52
 卜卦	Gpuk Ggua	52
 卜卦	bu Ggua	52
@@ -142028,10 +142102,10 @@ use_preset_vocabulary: false
 卜学亮	Gpuk Ghok liang	256
 卜学亮	Gpuk xue Gliong	256
 卜学亮	Gpuk xue liang	256
-卜学亮	bo Ghok Gliong	256
-卜学亮	bo Ghok liang	256
-卜学亮	bo xue Gliong	256
-卜学亮	bo xue liang	256
+卜学亮	bu Ghok Gliong	256
+卜学亮	bu Ghok liang	256
+卜学亮	bu xue Gliong	256
+卜学亮	bu xue liang	256
 卜筮	Gbuk Gsï	39
 卜筮	Gpuk Gsï	39
 卜筮	Gpuk shi	39
@@ -142050,9 +142124,9 @@ use_preset_vocabulary: false
 卜鲁罕	Gbuk Glu Ghon	14
 卜鲁罕	Gpuk Glu Ghon	14
 卜鲁罕	Gpuk Glu han	14
-卜鲁罕	bo Glu Ghon	14
-卜鲁罕	bo Glu han	14
-卜鲁罕	bo lu han	14
+卜鲁罕	bu Glu Ghon	14
+卜鲁罕	bu Glu han	14
+卜鲁罕	bu lu han	14
 卝	Gkuang	100000
 卞	Gpiên	77966
 卞	bian	77966
@@ -142332,6 +142406,7 @@ use_preset_vocabulary: false
 卡佩罗	Gka pei luo	24
 卡佩罗	ka pei luo	24
 卡其	Gka Gqi	16
+卡其	Gka Wqiê	16
 卡内基	Gka Glui Gji	31
 卡内基	Gka nei Gji	31
 卡内基	ka nei ji	31
@@ -144240,6 +144315,8 @@ use_preset_vocabulary: false
 即以其人之道	Gjit Gyi Gqi ren Gzï dao	12
 即以其人之道	Gjit Gyi Gqi ren zhi Gtau	12
 即以其人之道	Gjit Gyi Gqi ren zhi dao	12
+即以其人之道	Gjit Gyi Wqiê Gnin Gzï Gtau	12
+即以其人之道	Gjit Gyi Wqiê Wlen Gzï Gtau	12
 即以其人之道	ji Gyi Gqi Gnin Gzï Gtau	12
 即以其人之道	ji Gyi Gqi Gnin Gzï dao	12
 即以其人之道	ji Gyi Gqi Gnin zhi Gtau	12
@@ -147760,6 +147837,7 @@ use_preset_vocabulary: false
 及	Gqit	175000
 及	ji	175000
 及其	Gqit Gqi	200000
+及其	Gqit Wqiê	200000
 及其	ji Gqi	200000
 及其	ji qi	200000
 及早	Gqit Gzau	393
@@ -148790,6 +148868,7 @@ use_preset_vocabulary: false
 反其道而行之	Gfan Gqi dao er Gxin zhi	39
 反其道而行之	Gfan Gqi dao er xing Gzï	39
 反其道而行之	Gfan Gqi dao er xing zhi	39
+反其道而行之	Gfan Wqiê Gtau Geo Gxin Gzï	39
 反其道而行之	fan qi dao er xing zhi	39
 反冲	Gfan Gcung	33
 反冲	Gfan chong	33
@@ -154129,9 +154208,11 @@ use_preset_vocabulary: false
 只用	zhi yong	25328
 只知其一	Gzet Gzï Gqi Gyit	26
 只知其一	Gzet Gzï Gqi yi	26
+只知其一	Gzet Gzï Wqiê Gyit	26
 只知其一	Gzet zhi Gqi Gyit	26
 只知其一	Gzet zhi Gqi yi	26
 只知其一	Wzat Gzï Gqi Gyit	26
+只知其一	Wzat Gzï Wqiê Gyit	26
 只知其一	zhi Gzï Gqi Gyit	26
 只知其一	zhi Gzï Gqi yi	26
 只知其一	zhi zhi Gqi Gyit	26
@@ -158503,6 +158584,7 @@ use_preset_vocabulary: false
 各个击破	ge ge ji po	185
 各为其主	Ggok Gwi Gqi Gjyu	23
 各为其主	Ggok Gwi Gqi zhu	23
+各为其主	Ggok Gwi Wqiê Gjyu	23
 各为其主	Ggok wei Gqi Gjyu	23
 各为其主	Ggok wei Gqi zhu	23
 各为其主	ge Gwi Gqi Gjyu	23
@@ -158586,6 +158668,7 @@ use_preset_vocabulary: false
 各取所需	ge qu suo xu	31
 各司其职	Ggok Gsï Gqi Gzet	296
 各司其职	Ggok Gsï Gqi zhi	296
+各司其职	Ggok Gsï Wqiê Gzet	296
 各司其职	Ggok si Gqi Gzet	296
 各司其职	Ggok si Gqi zhi	296
 各司其职	ge Gsï Gqi Gzet	296
@@ -158756,6 +158839,8 @@ use_preset_vocabulary: false
 各得其所	Ggok Gdêt Gqi Gso	83
 各得其所	Ggok Gdêt Gqi Gsu	83
 各得其所	Ggok Gdêt Gqi suo	83
+各得其所	Ggok Gdêt Wqiê Gso	83
+各得其所	Ggok Gdêt Wqiê Gsu	83
 各得其所	Ggok de Gqi Gso	83
 各得其所	Ggok de Gqi suo	83
 各得其所	ge Gdêt Gqi Gso	83
@@ -158815,6 +158900,7 @@ use_preset_vocabulary: false
 各族	ge zu	1529
 各显其能	Ggok Gxiên Gqi Glên	10
 各显其能	Ggok Gxiên Gqi neng	10
+各显其能	Ggok Gxiên Wqiê Glên	10
 各显其能	Ggok xian Gqi Glên	10
 各显其能	Ggok xian Gqi neng	10
 各显其能	ge Gxiên Gqi Glên	10
@@ -159033,6 +159119,7 @@ use_preset_vocabulary: false
 各行	ge xing	100
 各行其事	Ggok Gxin Gqi Gsï	8
 各行其事	Ggok Gxin Gqi shi	8
+各行其事	Ggok Gxin Wqiê Gsï	8
 各行其事	Ggok xing Gqi Gsï	8
 各行其事	Ggok xing Gqi shi	8
 各行其事	ge Gxin Gqi Gsï	8
@@ -159043,6 +159130,8 @@ use_preset_vocabulary: false
 各行其是	Ggok Gxin Gqi Gsï	69
 各行其是	Ggok Gxin Gqi Gxi	69
 各行其是	Ggok Gxin Gqi shi	69
+各行其是	Ggok Gxin Wqiê Gsï	69
+各行其是	Ggok Gxin Wqiê Gxi	69
 各行其是	Ggok xing Gqi Gsï	69
 各行其是	Ggok xing Gqi shi	69
 各行其是	ge Gxin Gqi Gsï	69
@@ -159068,6 +159157,7 @@ use_preset_vocabulary: false
 各行各业	ge hang ge ye	178
 各负其责	Ggok Gfu Gqi Gzêt	18
 各负其责	Ggok Gfu Gqi ze	18
+各负其责	Ggok Gfu Wqiê Gzêt	18
 各负其责	ge Gfu Gqi Gzêt	18
 各负其责	ge Gfu Gqi ze	18
 各负其责	ge fu qi ze	18
@@ -160536,10 +160626,10 @@ use_preset_vocabulary: false
 吉利	ji li	374
 吉卜林	Gjit Gbuk Glin	8
 吉卜林	Gjit Gpuk Glin	8
-吉卜林	Gjit bo Glin	8
+吉卜林	Gjit bu Glin	8
 吉卜林	ji Gpuk Glin	8
-吉卜林	ji bo Glin	8
-吉卜林	ji bo lin	8
+吉卜林	ji bu Glin	8
+吉卜林	ji bu lin	8
 吉卜赛	Gjit Gbuk Gsai	10
 吉卜赛	Gjit Gpuk Gsai	10
 吉卜赛	Gjit bu Gsai	10
@@ -162676,7 +162766,9 @@ use_preset_vocabulary: false
 名剧	ming ju	17
 名副其实	Gmin Gfu Gqi Gset	819
 名副其实	Gmin Gfu Gqi shi	819
+名副其实	Gmin Gfu Wqiê Gset	819
 名副其实	Wmiang Gfu Gqi Gset	819
+名副其实	Wmiang Gfu Wqiê Gset	819
 名副其实	ming Gfu Gqi Gset	819
 名副其实	ming Gfu Gqi shi	819
 名副其实	ming fu qi shi	819
@@ -163177,7 +163269,9 @@ use_preset_vocabulary: false
 名窑	ming yao	13
 名符其实	Gmin Gfu Gqi Gset	38
 名符其实	Gmin Gfu Gqi shi	38
+名符其实	Gmin Gfu Wqiê Gset	38
 名符其实	Wmiang Gfu Gqi Gset	38
+名符其实	Wmiang Gfu Wqiê Gset	38
 名符其实	ming Gfu Gqi Gset	38
 名符其实	ming Gfu Gqi shi	38
 名符其实	ming fu qi shi	38
@@ -165594,6 +165688,7 @@ use_preset_vocabulary: false
 含糊	han hu	443
 含糊其词	Ghon Gfu Gqi Gcï	14
 含糊其词	Ghon Gfu Gqi ci	14
+含糊其词	Ghon Gfu Wqiê Gcï	14
 含糊其词	Ghon hu Gqi Gcï	14
 含糊其词	Ghon hu Gqi ci	14
 含糊其词	han Gfu Gqi Gcï	14
@@ -165603,6 +165698,7 @@ use_preset_vocabulary: false
 含糊其词	han hu qi ci	14
 含糊其辞	Ghon Gfu Gqi Gcï	84
 含糊其辞	Ghon Gfu Gqi ci	84
+含糊其辞	Ghon Gfu Wqiê Gcï	84
 含糊其辞	Ghon hu Gqi Gcï	84
 含糊其辞	Ghon hu Gqi ci	84
 含糊其辞	han Gfu Gqi Gcï	84
@@ -165759,7 +165855,9 @@ use_preset_vocabulary: false
 听其自然	Gtiang Gqi Gcï ran	11
 听其自然	Gtiang Gqi zi Glên	11
 听其自然	Gtiang Gqi zi ran	11
+听其自然	Gtiang Wqiê Gcï Glên	11
 听其自然	Wtin Gqi Gcï Glên	11
+听其自然	Wtin Wqiê Gcï Glên	11
 听其自然	ting Gqi Gcï Glên	11
 听其自然	ting Gqi Gcï ran	11
 听其自然	ting Gqi zi Glên	11
@@ -165767,7 +165865,9 @@ use_preset_vocabulary: false
 听其自然	ting qi zi ran	11
 听其言	Gtiang Gqi Gniên	26
 听其言	Gtiang Gqi yan	26
+听其言	Gtiang Wqiê Gniên	26
 听其言	Wtin Gqi Gniên	26
+听其言	Wtin Wqiê Gniên	26
 听其言	ting Gqi Gniên	26
 听其言	ting Gqi yan	26
 听其言	ting qi yan	26
@@ -172901,6 +173001,7 @@ use_preset_vocabulary: false
 唐六典	tang liu dian	16
 唐其势	Gtong Gqi Gsï	11
 唐其势	Gtong Gqi shi	11
+唐其势	Gtong Wqiê Gsï	11
 唐其势	tang Gqi Gsï	11
 唐其势	tang Gqi shi	11
 唐其势	tang qi shi	11
@@ -173573,6 +173674,7 @@ use_preset_vocabulary: false
 唯其如此	Gwi Gqi Geo ci	14
 唯其如此	Gwi Gqi ru Gcï	14
 唯其如此	Gwi Gqi ru ci	14
+唯其如此	Gwi Wqiê Geo Gcï	14
 唯其如此	wei Gqi Geo Gcï	14
 唯其如此	wei Gqi Geo ci	14
 唯其如此	wei Gqi ru Gcï	14
@@ -185338,9 +185440,9 @@ use_preset_vocabulary: false
 图卜鲁格	Gtu Gpuk Glu Ggiêt	10
 图卜鲁格	Gtu Gpuk Glu Wgak	10
 图卜鲁格	Gtu Gpuk Glu ge	10
-图卜鲁格	Gtu bo Glu Ggiêt	10
-图卜鲁格	Gtu bo Glu ge	10
-图卜鲁格	tu bo lu ge	10
+图卜鲁格	Gtu bu Glu Ggiêt	10
+图卜鲁格	Gtu bu Glu ge	10
+图卜鲁格	tu bu lu ge	10
 图卢兹	Gtu Glu Gzï	34
 图卢兹	Gtu Glu zi	34
 图卢兹	tu lu zi	34
@@ -186444,11 +186546,14 @@ use_preset_vocabulary: false
 土纸	Gtu zhi	16
 土纸	tu zhi	16
 土耳其	Gtu Geo Gqi	36180
+土耳其	Gtu Geo Wqiê	36180
 土耳其	Gtu er Gqi	36180
 土耳其	tu er qi	36180
 土耳其人	Gtu Geo Gqi Gnin	25262
 土耳其人	Gtu Geo Gqi Wlen	25262
 土耳其人	Gtu Geo Gqi ren	25262
+土耳其人	Gtu Geo Wqiê Gnin	25262
+土耳其人	Gtu Geo Wqiê Wlen	25262
 土耳其人	Gtu er Gqi Gnin	25262
 土耳其人	Gtu er Gqi ren	25262
 土耳其人	tu er qi ren	25262
@@ -186461,6 +186566,8 @@ use_preset_vocabulary: false
 土耳其共和国	Gtu Geo Gqi gong Gfo guo	18
 土耳其共和国	Gtu Geo Gqi gong he Gguêt	18
 土耳其共和国	Gtu Geo Gqi gong he guo	18
+土耳其共和国	Gtu Geo Wqiê Gkung Gfo Gguêt	18
+土耳其共和国	Gtu Geo Wqiê Wqiung Gfo Gguêt	18
 土耳其共和国	Gtu er Gqi Gkung Gfo Gguêt	18
 土耳其共和国	Gtu er Gqi Gkung Gfo guo	18
 土耳其共和国	Gtu er Gqi Gkung he Gguêt	18
@@ -186472,11 +186579,13 @@ use_preset_vocabulary: false
 土耳其共和国	tu er qi gong he guo	18
 土耳其政府	Gtu Geo Gqi Gzen Gfu	12
 土耳其政府	Gtu Geo Gqi zheng Gfu	12
+土耳其政府	Gtu Geo Wqiê Gzen Gfu	12
 土耳其政府	Gtu er Gqi Gzen Gfu	12
 土耳其政府	Gtu er Gqi zheng Gfu	12
 土耳其政府	tu er qi zheng fu	12
 土耳其语	Gtu Geo Gqi Gnyu	39
 土耳其语	Gtu Geo Gqi yu	39
+土耳其语	Gtu Geo Wqiê Gnyu	39
 土耳其语	Gtu er Gqi Gnyu	39
 土耳其语	Gtu er Gqi yu	39
 土耳其语	tu er qi yu	39
@@ -189558,6 +189667,8 @@ use_preset_vocabulary: false
 坐享其成	Gco Gxiong Gqi Gcen	23
 坐享其成	Gco Gxiong Gqi Wsang	23
 坐享其成	Gco Gxiong Gqi cheng	23
+坐享其成	Gco Gxiong Wqiê Gcen	23
+坐享其成	Gco Gxiong Wqiê Wsang	23
 坐享其成	Gco xiang Gqi Gcen	23
 坐享其成	Gco xiang Gqi cheng	23
 坐享其成	zuo Gxiong Gqi Gcen	23
@@ -206833,14 +206944,13 @@ use_preset_vocabulary: false
 大菜	Gtai Gcai	35
 大菜	da Gcai	35
 大菜	da cai	35
-大萝卜	Gtai Glo Gbuk	10
-大萝卜	Gtai Glo Gpuk	10
+大萝卜	Gtai Glo Gpo	10
 大萝卜	Gtai Glo bo	10
-大萝卜	Gtai luo Gpuk	10
+大萝卜	Gtai luo Gpo	10
 大萝卜	Gtai luo bo	10
-大萝卜	da Glo Gpuk	10
+大萝卜	da Glo Gpo	10
 大萝卜	da Glo bo	10
-大萝卜	da luo Gpuk	10
+大萝卜	da luo Gpo	10
 大萝卜	da luo bo	10
 大营	Gtai Gyin	406
 大营	Gtai ying	406
@@ -206890,6 +207000,7 @@ use_preset_vocabulary: false
 大虾	da xia	44
 大行其道	Gtai Gxin Gqi Gtau	46
 大行其道	Gtai Gxin Gqi dao	46
+大行其道	Gtai Gxin Wqiê Gtau	46
 大行其道	Gtai xing Gqi Gtau	46
 大行其道	Gtai xing Gqi dao	46
 大行其道	da Gxin Gqi Gtau	46
@@ -213240,15 +213351,18 @@ use_preset_vocabulary: false
 夸大	kua da	389
 夸大其词	Gkua Gtai Gqi Gcï	27
 夸大其词	Gkua Gtai Gqi ci	27
+夸大其词	Gkua Gtai Wqiê Gcï	27
 夸大其词	Gkua da Gqi Gcï	27
 夸大其词	Gkua da Gqi ci	27
 夸大其词	kua da qi ci	27
 夸大其辞	Gkua Gtai Gqi Gcï	12
 夸大其辞	Gkua Gtai Gqi ci	12
+夸大其辞	Gkua Gtai Wqiê Gcï	12
 夸大其辞	Gkua da Gqi Gcï	12
 夸大其辞	Gkua da Gqi ci	12
 夸大其辞	kua da qi ci	12
 夸夸其谈	Gkua Gkua Gqi Gtan	53
+夸夸其谈	Gkua Gkua Wqiê Gtan	53
 夸奖	Gkua Gjiong	261
 夸奖	Gkua jiang	261
 夸奖	kua jiang	261
@@ -217641,6 +217755,7 @@ use_preset_vocabulary: false
 如入无人之境	ru ru Gwu ren zhi jing	49
 如入无人之境	ru ru wu ren zhi jing	49
 如其	Geo Gqi	263
+如其	Geo Wqiê	263
 如其	ru Gqi	263
 如其	ru qi	263
 如出一辙	Geo Gcet Gyit Gcêt	73
@@ -225175,6 +225290,7 @@ use_preset_vocabulary: false
 宁可	ning ke	847
 宁可信其有	Glin Gko Gxin Gqi Gyiu	21
 宁可信其有	Glin Gko Gxin Gqi you	21
+宁可信其有	Glin Gko Gxin Wqiê Gyiu	21
 宁可信其有	Glin ke Gxin Gqi Gyiu	21
 宁可信其有	Glin ke Gxin Gqi you	21
 宁可信其有	ning Gko Gxin Gqi Gyiu	21
@@ -238249,6 +238365,7 @@ use_preset_vocabulary: false
 将信将疑	jiang Gxin jiang yi	199
 将信将疑	jiang xin jiang yi	199
 将其	Gjiong Gqi	34940
+将其	Gjiong Wqiê	34940
 将其	jiang Gqi	34940
 将其	jiang qi	34940
 将军	Gjiong Gjyun	5935
@@ -242574,6 +242691,7 @@ use_preset_vocabulary: false
 尤伯杯赛	you bo bei Gsai	35
 尤伯杯赛	you bo bei sai	35
 尤其	Gyiu Gqi	112135
+尤其	Gyiu Wqiê	112135
 尤其	you Gqi	112135
 尤其	you qi	112135
 尤利西斯	Gyiu Gli Gxi Gsï	11
@@ -250065,6 +250183,7 @@ use_preset_vocabulary: false
 工棚	gong peng	47
 工欲善其事	Ggung Gyut Gsên Gqi Gsï	8
 工欲善其事	Ggung Gyut Gsên Gqi shi	8
+工欲善其事	Ggung Gyut Gsên Wqiê Gsï	8
 工欲善其事	Ggung Gyut shan Gqi Gsï	8
 工欲善其事	Ggung Gyut shan Gqi shi	8
 工欲善其事	Ggung yu Gsên Gqi Gsï	8
@@ -252321,6 +252440,7 @@ use_preset_vocabulary: false
 巴博萨	ba bo sa	109
 巴卢	Gba Glu	29
 巴卢其	Gba Glu Gqi	16
+巴卢其	Gba Glu Wqiê	16
 巴厘	Gba Gli	45
 巴厘岛	Gba Gli Gdau	48
 巴厘岛	Gba Gli dao	48
@@ -261907,6 +262027,7 @@ use_preset_vocabulary: false
 库布其沙漠	Gku Gbu Gqi Gsa mo	8
 库布其沙漠	Gku Gbu Gqi sha Gmok	8
 库布其沙漠	Gku Gbu Gqi sha mo	8
+库布其沙漠	Gku Gbu Wqiê Gsa Gmok	8
 库布其沙漠	ku bu qi sha mo	8
 库布齐	Gku Gbu Gqi	32
 库平银	Gku Gpin Gnin	22
@@ -274138,6 +274259,8 @@ use_preset_vocabulary: false
 徒有其名	Gtu Gyiu Gqi Gmin	16
 徒有其名	Gtu Gyiu Gqi Wmiang	16
 徒有其名	Gtu Gyiu Gqi ming	16
+徒有其名	Gtu Gyiu Wqiê Gmin	16
+徒有其名	Gtu Gyiu Wqiê Wmiang	16
 徒有其名	Gtu you Gqi Gmin	16
 徒有其名	Gtu you Gqi ming	16
 徒有其名	tu you qi ming	16
@@ -274334,6 +274457,8 @@ use_preset_vocabulary: false
 得其所哉	Gdêt Gqi Gso Gzai	11
 得其所哉	Gdêt Gqi Gsu Gzai	11
 得其所哉	Gdêt Gqi suo Gzai	11
+得其所哉	Gdêt Wqiê Gso Gzai	11
+得其所哉	Gdêt Wqiê Gsu Gzai	11
 得其所哉	de Gqi Gso Gzai	11
 得其所哉	de Gqi suo Gzai	11
 得其所哉	de qi suo zai	11
@@ -274952,10 +275077,14 @@ use_preset_vocabulary: false
 微乎其微	Gwi Gfu Gqi Gwi	77
 微乎其微	Gwi Gfu Gqi Wmi	77
 微乎其微	Gwi Gfu Gqi wei	77
+微乎其微	Gwi Gfu Wqiê Gwi	77
+微乎其微	Gwi Gfu Wqiê Wmi	77
 微乎其微	Gwi hu Gqi Gwi	77
 微乎其微	Gwi hu Gqi wei	77
 微乎其微	Wmi Gfu Gqi Gwi	77
 微乎其微	Wmi Gfu Gqi Wmi	77
+微乎其微	Wmi Gfu Wqiê Gwi	77
+微乎其微	Wmi Gfu Wqiê Wmi	77
 微乎其微	wei Gfu Gqi Gwi	77
 微乎其微	wei Gfu Gqi wei	77
 微乎其微	wei hu Gqi Gwi	77
@@ -277916,6 +278045,7 @@ use_preset_vocabulary: false
 必修课	bi Gxiu ke	101
 必修课	bi xiu ke	101
 必先利其器	Gbit Gxiên Gli Gqi Gqi	8
+必先利其器	Gbit Gxiên Gli Wqiê Gqi	8
 必先利其器	Gbit xian Gli Gqi Gqi	8
 必先利其器	bi Gxiên Gli Gqi Gqi	8
 必先利其器	bi xian Gli Gqi Gqi	8
@@ -283951,6 +284081,7 @@ use_preset_vocabulary: false
 恰如	qia Geo	126
 恰如	qia ru	126
 恰如其分	Gkat Geo Gqi Gfen	76
+恰如其分	Gkat Geo Wqiê Gfen	76
 恰如其分	Gkat ru Gqi Gfen	76
 恰如其分	qia Geo Gqi Gfen	76
 恰如其分	qia ru Gqi Gfen	76
@@ -286482,6 +286613,7 @@ use_preset_vocabulary: false
 惟一	wei Gyit	991
 惟一	wei yi	991
 惟其	Gwi Gqi	34
+惟其	Gwi Wqiê	34
 惟其	wei Gqi	34
 惟其	wei qi	34
 惟利是图	Gwi Gli Gsï Gtu	10
@@ -290342,7 +290474,9 @@ use_preset_vocabulary: false
 成全	cheng quan	177
 成其为	Gcen Gqi Gwi	187
 成其为	Gcen Gqi wei	187
+成其为	Gcen Wqiê Gwi	187
 成其为	Wsang Gqi Gwi	187
+成其为	Wsang Wqiê Gwi	187
 成其为	cheng Gqi Gwi	187
 成其为	cheng Gqi wei	187
 成其为	cheng qi wei	187
@@ -298728,6 +298862,8 @@ use_preset_vocabulary: false
 投其所好	Gtêu Gqi Gsu Ghau	57
 投其所好	Gtêu Gqi suo Ghau	57
 投其所好	Gtêu Gqi suo hao	57
+投其所好	Gtêu Wqiê Gso Ghau	57
+投其所好	Gtêu Wqiê Gsu Ghau	57
 投其所好	tou Gqi Gso Ghau	57
 投其所好	tou Gqi Gso hao	57
 投其所好	tou Gqi suo Ghau	57
@@ -302614,11 +302750,11 @@ use_preset_vocabulary: false
 拉卜楞寺	Gla Gpuk Glên si	11
 拉卜楞寺	Gla Gpuk leng Gsï	11
 拉卜楞寺	Gla Gpuk leng si	11
-拉卜楞寺	Gla bo Glên Gsï	11
-拉卜楞寺	Gla bo Glên si	11
-拉卜楞寺	Gla bo leng Gsï	11
-拉卜楞寺	Gla bo leng si	11
-拉卜楞寺	la bo leng si	11
+拉卜楞寺	Gla bu Glên Gsï	11
+拉卜楞寺	Gla bu Glên si	11
+拉卜楞寺	Gla bu leng Gsï	11
+拉卜楞寺	Gla bu leng si	11
+拉卜楞寺	la bu leng si	11
 拉卡	Gla Gka	7
 拉古	Gla Ggu	5282
 拉古萨	Gla Ggu Gsat	11069
@@ -303700,6 +303836,7 @@ use_preset_vocabulary: false
 拔	Gpat	120000
 拔	ba	120000
 拔乎其萃	Gpat Gfu Gqi Gcui	7
+拔乎其萃	Gpat Gfu Wqiê Gcui	7
 拔乎其萃	Gpat hu Gqi Gcui	7
 拔乎其萃	ba Gfu Gqi Gcui	7
 拔乎其萃	ba hu Gqi Gcui	7
@@ -316991,6 +317128,7 @@ use_preset_vocabulary: false
 攻其不备	Ggung Gqi Gbet bei	11
 攻其不备	Ggung Gqi bu Gpi	11
 攻其不备	Ggung Gqi bu bei	11
+攻其不备	Ggung Wqiê Gbet Gpi	11
 攻其不备	gong Gqi Gbet Gpi	11
 攻其不备	gong Gqi Gbet bei	11
 攻其不备	gong Gqi bu Gpi	11
@@ -316998,6 +317136,7 @@ use_preset_vocabulary: false
 攻其不备	gong qi bu bei	11
 攻其无备	Ggung Gqi Gwu Gpi	17
 攻其无备	Ggung Gqi Gwu bei	17
+攻其无备	Ggung Wqiê Gwu Gpi	17
 攻其无备	gong Gqi Gwu Gpi	17
 攻其无备	gong Gqi Gwu bei	17
 攻其无备	gong qi wu bei	17
@@ -331461,6 +331600,7 @@ use_preset_vocabulary: false
 无几	Gwu Gji	33
 无出其右	Gwu Gcet Gqi Gyiu	15
 无出其右	Gwu Gcet Gqi you	15
+无出其右	Gwu Gcet Wqiê Gyiu	15
 无出其右	Gwu chu Gqi Gyiu	15
 无出其右	Gwu chu Gqi you	15
 无出其右	wu chu qi you	15
@@ -332248,6 +332388,7 @@ use_preset_vocabulary: false
 无所不有	wu suo bu you	12
 无所不用其极	Gwu Gso Gbet Gyung Gqi Gqit	20
 无所不用其极	Gwu Gso Gbet Gyung Gqi ji	20
+无所不用其极	Gwu Gso Gbet Gyung Wqiê Gqit	20
 无所不用其极	Gwu Gso Gbet yong Gqi Gqit	20
 无所不用其极	Gwu Gso Gbet yong Gqi ji	20
 无所不用其极	Gwu Gso bu Gyung Gqi Gqit	20
@@ -332255,6 +332396,7 @@ use_preset_vocabulary: false
 无所不用其极	Gwu Gso bu yong Gqi Gqit	20
 无所不用其极	Gwu Gso bu yong Gqi ji	20
 无所不用其极	Gwu Gsu Gbet Gyung Gqi Gqit	20
+无所不用其极	Gwu Gsu Gbet Gyung Wqiê Gqit	20
 无所不用其极	Gwu suo Gbet Gyung Gqi Gqit	20
 无所不用其极	Gwu suo Gbet Gyung Gqi ji	20
 无所不用其极	Gwu suo Gbet yong Gqi Gqit	20
@@ -338547,16 +338689,16 @@ use_preset_vocabulary: false
 易北河	yi bei he	30
 易卜拉欣	Gyi Gbuk Gla Gxin	78
 易卜拉欣	Gyi Gpuk Gla Gxin	78
-易卜拉欣	Gyi bo Gla Gxin	78
-易卜拉欣	yi bo la xin	78
+易卜拉欣	Gyi bu Gla Gxin	78
+易卜拉欣	yi bu la xin	78
 易卜生	Gyi Gbuk Gsên	52
 易卜生	Gyi Gbuk Wsang	52
 易卜生	Gyi Gpuk Gsên	52
 易卜生	Gyi Gpuk Wsang	52
 易卜生	Gyi Gpuk sheng	52
-易卜生	Gyi bo Gsên	52
-易卜生	Gyi bo sheng	52
-易卜生	yi bo sheng	52
+易卜生	Gyi bu Gsên	52
+易卜生	Gyi bu sheng	52
+易卜生	yi bu sheng	52
 易县	Gyi Gxiên	68
 易县	Gyi xian	68
 易县	yi xian	68
@@ -343021,6 +343163,7 @@ use_preset_vocabulary: false
 曲尺	qu chi	15
 曲尽其妙	Gqyut Gqin Gqi Gmiêu	10
 曲尽其妙	Gqyut Gqin Gqi miao	10
+曲尽其妙	Gqyut Gqin Wqiê Gmiêu	10
 曲尽其妙	Gqyut jin Gqi Gmiêu	10
 曲尽其妙	Gqyut jin Gqi miao	10
 曲尽其妙	qu Gqin Gqi Gmiêu	10
@@ -343405,7 +343548,9 @@ use_preset_vocabulary: false
 更何况	geng he Gkuong	433
 更何况	geng he kuang	433
 更其	Ggiên Gqi	19
+更其	Ggiên Wqiê	19
 更其	Wgang Gqi	19
+更其	Wgang Wqiê	19
 更其	geng Gqi	19
 更其	geng qi	19
 更具	Ggiên Gqyu	213
@@ -347875,7 +348020,9 @@ use_preset_vocabulary: false
 望其项背	Gwong Gqi Ghong bei	28
 望其项背	Gwong Gqi xiang Gbi	28
 望其项背	Gwong Gqi xiang bei	28
+望其项背	Gwong Wqiê Ghong Gbi	28
 望其项背	Wmong Gqi Ghong Gbi	28
+望其项背	Wmong Wqiê Ghong Gbi	28
 望其项背	wang Gqi Ghong Gbi	28
 望其项背	wang Gqi Ghong bei	28
 望其项背	wang Gqi xiang Gbi	28
@@ -356857,6 +357004,7 @@ use_preset_vocabulary: false
 极光	ji Gguong	112
 极光	ji guang	112
 极其	Gqit Gqi	200000
+极其	Gqit Wqiê	200000
 极其	ji Gqi	200000
 极其	ji qi	200000
 极冠	Gqit Gguon	7
@@ -357738,6 +357886,7 @@ use_preset_vocabulary: false
 果	Gguo	120000
 果不其然	Gguo Gbet Gqi Glên	51
 果不其然	Gguo Gbet Gqi ran	51
+果不其然	Gguo Gbet Wqiê Glên	51
 果不其然	Gguo bu Gqi Glên	51
 果不其然	Gguo bu Gqi ran	51
 果不其然	guo bu qi ran	51
@@ -374686,6 +374835,8 @@ use_preset_vocabulary: false
 死得其所	Gsï Gdêt Gqi Gso	32
 死得其所	Gsï Gdêt Gqi Gsu	32
 死得其所	Gsï Gdêt Gqi suo	32
+死得其所	Gsï Gdêt Wqiê Gso	32
+死得其所	Gsï Gdêt Wqiê Gsu	32
 死得其所	Gsï de Gqi Gso	32
 死得其所	Gsï de Gqi suo	32
 死得其所	si Gdêt Gqi Gso	32
@@ -377000,6 +377151,7 @@ use_preset_vocabulary: false
 毕其功于一役	Gbit Gqi gong Gyu Gyit yi	27
 毕其功于一役	Gbit Gqi gong Gyu yi Gyut	27
 毕其功于一役	Gbit Gqi gong Gyu yi yi	27
+毕其功于一役	Gbit Wqiê Ggung Gyu Gyit Gyut	27
 毕其功于一役	bi Gqi Ggung Gyu Gyit Gyut	27
 毕其功于一役	bi Gqi Ggung Gyu Gyit yi	27
 毕其功于一役	bi Gqi Ggung Gyu yi Gyut	27
@@ -381730,14 +381882,13 @@ use_preset_vocabulary: false
 水草	Gsui cao	274
 水草	shui Gcau	274
 水草	shui cao	274
-水萝卜	Gsui Glo Gbuk	11
-水萝卜	Gsui Glo Gpuk	11
+水萝卜	Gsui Glo Gpo	11
 水萝卜	Gsui Glo bo	11
-水萝卜	Gsui luo Gpuk	11
+水萝卜	Gsui luo Gpo	11
 水萝卜	Gsui luo bo	11
-水萝卜	shui Glo Gpuk	11
+水萝卜	shui Glo Gpo	11
 水萝卜	shui Glo bo	11
-水萝卜	shui luo Gpuk	11
+水萝卜	shui luo Gpo	11
 水萝卜	shui luo bo	11
 水落石出	Gsui Glok Gsak Gcet	113
 水落石出	Gsui Glok Gsak chu	113
@@ -401441,7 +401592,9 @@ use_preset_vocabulary: false
 深受	shen Gseu	1564
 深受	shen shou	1564
 深受其害	Gsen Gseu Gqi Ghai	22
+深受其害	Gsen Gseu Wqiê Ghai	22
 深受其害	Gsen Gxiu Gqi Ghai	22
+深受其害	Gsen Gxiu Wqiê Ghai	22
 深受其害	Gsen shou Gqi Ghai	22
 深受其害	shen Gseu Gqi Ghai	22
 深受其害	shen shou Gqi Ghai	22
@@ -416992,6 +417145,7 @@ use_preset_vocabulary: false
 煞有介事	sha you jie shi	87
 煞有其事	Gsat Gyiu Gqi Gsï	50
 煞有其事	Gsat Gyiu Gqi shi	50
+煞有其事	Gsat Gyiu Wqiê Gsï	50
 煞有其事	Gsat you Gqi Gsï	50
 煞有其事	Gsat you Gqi shi	50
 煞有其事	sha Gyiu Gqi Gsï	50
@@ -421080,6 +421234,7 @@ use_preset_vocabulary: false
 物价指数	wu jia zhi shu	27
 物伤其类	Gwut Gsong Gqi Glui	14
 物伤其类	Gwut Gsong Gqi lei	14
+物伤其类	Gwut Gsong Wqiê Glui	14
 物伤其类	Gwut shang Gqi Glui	14
 物伤其类	Gwut shang Gqi lei	14
 物伤其类	wu Gsong Gqi Glui	14
@@ -421131,6 +421286,7 @@ use_preset_vocabulary: false
 物品	wu pin	200000
 物尽其用	Gwut Gqin Gqi Gyung	16
 物尽其用	Gwut Gqin Gqi yong	16
+物尽其用	Gwut Gqin Wqiê Gyung	16
 物尽其用	Gwut jin Gqi Gyung	16
 物尽其用	Gwut jin Gqi yong	16
 物尽其用	wu Gqin Gqi Gyung	16
@@ -424051,6 +424207,7 @@ use_preset_vocabulary: false
 独唱	du chang	109
 独善其身	Gtuk Gsên Gqi Gsen	39
 独善其身	Gtuk Gsên Gqi shen	39
+独善其身	Gtuk Gsên Wqiê Gsen	39
 独善其身	Gtuk shan Gqi Gsen	39
 独善其身	Gtuk shan Gqi shen	39
 独善其身	du Gsên Gqi Gsen	39
@@ -424574,6 +424731,8 @@ use_preset_vocabulary: false
 独行其是	Gtuk Gxin Gqi Gsï	8
 独行其是	Gtuk Gxin Gqi Gxi	8
 独行其是	Gtuk Gxin Gqi shi	8
+独行其是	Gtuk Gxin Wqiê Gsï	8
+独行其是	Gtuk Gxin Wqiê Gxi	8
 独行其是	Gtuk xing Gqi Gsï	8
 独行其是	Gtuk xing Gqi shi	8
 独行其是	du Gxin Gqi Gsï	8
@@ -436312,6 +436471,8 @@ use_preset_vocabulary: false
 用其所长	Gyung Gqi Gsu Gcong	7
 用其所长	Gyung Gqi suo Gcong	7
 用其所长	Gyung Gqi suo chang	7
+用其所长	Gyung Wqiê Gso Gcong	7
+用其所长	Gyung Wqiê Gsu Gcong	7
 用其所长	yong Gqi Gso Gcong	7
 用其所长	yong Gqi Gso chang	7
 用其所长	yong Gqi suo Gcong	7
@@ -446084,16 +446245,14 @@ use_preset_vocabulary: false
 白菜	Wpêt Gcai	221
 白菜	bai Gcai	221
 白菜	bai cai	221
-白萝卜	Gpak Glo Gbuk	22
-白萝卜	Gpak Glo Gpuk	22
+白萝卜	Gpak Glo Gpo	22
 白萝卜	Gpak Glo bo	22
-白萝卜	Gpak luo Gpuk	22
+白萝卜	Gpak luo Gpo	22
 白萝卜	Gpak luo bo	22
-白萝卜	Wpêt Glo Gbuk	22
-白萝卜	Wpêt Glo Gpuk	22
-白萝卜	bai Glo Gpuk	22
+白萝卜	Wpêt Glo Gpo	22
+白萝卜	bai Glo Gpo	22
 白萝卜	bai Glo bo	22
-白萝卜	bai luo Gpuk	22
+白萝卜	bai luo Gpo	22
 白萝卜	bai luo bo	22
 白葡萄酒	Gpak Gpu Gtau Gjiu	29
 白葡萄酒	Gpak Gpu tao Gjiu	29
@@ -447590,6 +447749,7 @@ use_preset_vocabulary: false
 百态	bai tai	13
 百思不得其解	Gbak Gsï Gbet Gdêt Gqi Ggai	71
 百思不得其解	Gbak Gsï Gbet Gdêt Gqi jie	71
+百思不得其解	Gbak Gsï Gbet Gdêt Wqiê Ggai	71
 百思不得其解	Gbak Gsï Gbet de Gqi Ggai	71
 百思不得其解	Gbak Gsï Gbet de Gqi jie	71
 百思不得其解	Gbak Gsï bu Gdêt Gqi Ggai	71
@@ -447605,6 +447765,7 @@ use_preset_vocabulary: false
 百思不得其解	Gbak si bu de Gqi Ggai	71
 百思不得其解	Gbak si bu de Gqi jie	71
 百思不得其解	Wbêt Gsï Gbet Gdêt Gqi Ggai	71
+百思不得其解	Wbêt Gsï Gbet Gdêt Wqiê Ggai	71
 百思不得其解	bai Gsï Gbet Gdêt Gqi Ggai	71
 百思不得其解	bai Gsï Gbet Gdêt Gqi jie	71
 百思不得其解	bai Gsï Gbet de Gqi Ggai	71
@@ -456770,6 +456931,8 @@ use_preset_vocabulary: false
 知其所以然	Gzï Gqi Gsu Gyi Glên	18
 知其所以然	Gzï Gqi suo Gyi Glên	18
 知其所以然	Gzï Gqi suo Gyi ran	18
+知其所以然	Gzï Wqiê Gso Gyi Glên	18
+知其所以然	Gzï Wqiê Gsu Gyi Glên	18
 知其所以然	zhi Gqi Gso Gyi Glên	18
 知其所以然	zhi Gqi Gso Gyi ran	18
 知其所以然	zhi Gqi suo Gyi Glên	18
@@ -456777,6 +456940,7 @@ use_preset_vocabulary: false
 知其所以然	zhi qi suo yi ran	18
 知其然	Gzï Gqi Glên	22
 知其然	Gzï Gqi ran	22
+知其然	Gzï Wqiê Glên	22
 知其然	zhi Gqi Glên	22
 知其然	zhi Gqi ran	22
 知其然	zhi qi ran	22
@@ -464271,6 +464435,7 @@ use_preset_vocabulary: false
 神丐洪	shen gai hong	17
 神乎其技	Gsen Gfu Gqi Gqi	20
 神乎其技	Gsen Gfu Gqi ji	20
+神乎其技	Gsen Gfu Wqiê Gqi	20
 神乎其技	Gsen hu Gqi Gqi	20
 神乎其技	Gsen hu Gqi ji	20
 神乎其技	shen Gfu Gqi Gqi	20
@@ -464280,6 +464445,7 @@ use_preset_vocabulary: false
 神乎其技	shen hu qi ji	20
 神乎其神	Gsen Gfu Gqi Gsen	47
 神乎其神	Gsen Gfu Gqi shen	47
+神乎其神	Gsen Gfu Wqiê Gsen	47
 神乎其神	Gsen hu Gqi Gsen	47
 神乎其神	Gsen hu Gqi shen	47
 神乎其神	shen Gfu Gqi Gsen	47
@@ -473615,6 +473781,8 @@ use_preset_vocabulary: false
 突如其来	Gtet Geo Gqi Glai	263
 突如其来	Gtet Geo Gqi Glêi	263
 突如其来	Gtet Geo Gqi lai	263
+突如其来	Gtet Geo Wqiê Glai	263
+突如其来	Gtet Geo Wqiê Glêi	263
 突如其来	Gtet ru Gqi Glêi	263
 突如其来	Gtet ru Gqi lai	263
 突如其来	tu Geo Gqi Glêi	263
@@ -483920,6 +484088,7 @@ use_preset_vocabulary: false
 米兰达	Gmi Glan da	25
 米兰达	mi lan da	25
 米其林	Gmi Gqi Glin	41
+米其林	Gmi Wqiê Glin	41
 米切尔	Gmi Gqiêt Geo	15
 米切尔	Gmi Gqiêt er	15
 米切尔	Gmi qie Geo	15
@@ -489479,14 +489648,13 @@ use_preset_vocabulary: false
 红莲	Gfung lian	267
 红莲	hong Gliên	267
 红莲	hong lian	267
-红萝卜	Gfung Glo Gbuk	18
-红萝卜	Gfung Glo Gpuk	18
+红萝卜	Gfung Glo Gpo	18
 红萝卜	Gfung Glo bo	18
-红萝卜	Gfung luo Gpuk	18
+红萝卜	Gfung luo Gpo	18
 红萝卜	Gfung luo bo	18
-红萝卜	hong Glo Gpuk	18
+红萝卜	hong Glo Gpo	18
 红萝卜	hong Glo bo	18
-红萝卜	hong luo Gpuk	18
+红萝卜	hong luo Gpo	18
 红萝卜	hong luo bo	18
 红葡萄酒	Gfung Gpu Gtau Gjiu	27
 红葡萄酒	Gfung Gpu tao Gjiu	27
@@ -502087,6 +502255,8 @@ use_preset_vocabulary: false
 美其名曰	Gmi Gqi Wmiang Gyuot	44
 美其名曰	Gmi Gqi ming Gyuot	44
 美其名曰	Gmi Gqi ming yue	44
+美其名曰	Gmi Wqiê Gmin Gyuot	44
+美其名曰	Gmi Wqiê Wmiang Gyuot	44
 美其名曰	mei Gqi Gmin Gyuot	44
 美其名曰	mei Gqi Gmin yue	44
 美其名曰	mei Gqi ming Gyuot	44
@@ -512031,6 +512201,7 @@ use_preset_vocabulary: false
 肖克莱	xiao ke Glai	22
 肖克莱	xiao ke lai	22
 肖其亲	Gxiêu Gqi Gqin	16
+肖其亲	Gxiêu Wqiê Gqin	16
 肖其亲	xiao Gqi Gqin	16
 肖其亲	xiao qi qin	16
 肖劲光	Gxiêu Gjin Gguong	12
@@ -515095,27 +515266,23 @@ use_preset_vocabulary: false
 胡荣华	hu Gyung hua	8
 胡荣华	hu rong Gfa	8
 胡荣华	hu rong hua	8
-胡萝卜	Gfu Glo Gbuk	452
-胡萝卜	Gfu Glo Gpuk	452
+胡萝卜	Gfu Glo Gpo	452
 胡萝卜	Gfu Glo bo	452
-胡萝卜	Gfu luo Gpuk	452
+胡萝卜	Gfu luo Gpo	452
 胡萝卜	Gfu luo bo	452
-胡萝卜	Gwu Glo Gbuk	452
-胡萝卜	Gwu Glo Gpuk	452
-胡萝卜	hu Glo Gpuk	452
+胡萝卜	Gwu Glo Gpo	452
+胡萝卜	hu Glo Gpo	452
 胡萝卜	hu Glo bo	452
-胡萝卜	hu luo Gpuk	452
+胡萝卜	hu luo Gpo	452
 胡萝卜	hu luo bo	452
-胡萝卜素	Gfu Glo Gbuk Gsu	176
-胡萝卜素	Gfu Glo Gpuk Gsu	176
+胡萝卜素	Gfu Glo Gpo Gsu	176
 胡萝卜素	Gfu Glo bo Gsu	176
-胡萝卜素	Gfu luo Gpuk Gsu	176
+胡萝卜素	Gfu luo Gpo Gsu	176
 胡萝卜素	Gfu luo bo Gsu	176
-胡萝卜素	Gwu Glo Gbuk Gsu	176
-胡萝卜素	Gwu Glo Gpuk Gsu	176
-胡萝卜素	hu Glo Gpuk Gsu	176
+胡萝卜素	Gwu Glo Gpo Gsu	176
+胡萝卜素	hu Glo Gpo Gsu	176
 胡萝卜素	hu Glo bo Gsu	176
-胡萝卜素	hu luo Gpuk Gsu	176
+胡萝卜素	hu luo Gpo Gsu	176
 胡萝卜素	hu luo bo Gsu	176
 胡萝卜素	hu luo bo su	176
 胡萨克	Gfu Gsat Gkiêt	9
@@ -519805,6 +519972,7 @@ use_preset_vocabulary: false
 自取	zi qu	86
 自取其辱	Gcï Gqyu Gqi Gluk	30
 自取其辱	Gcï Gqyu Gqi ru	30
+自取其辱	Gcï Gqyu Wqiê Gluk	30
 自取其辱	Gcï qu Gqi Gluk	30
 自取其辱	Gcï qu Gqi ru	30
 自取其辱	zi Gqyu Gqi Gluk	30
@@ -519916,6 +520084,7 @@ use_preset_vocabulary: false
 自嘲	zi chao	122
 自圆其说	Gcï Gyuon Gqi Gsot	65
 自圆其说	Gcï Gyuon Gqi shuo	65
+自圆其说	Gcï Gyuon Wqiê Gsot	65
 自圆其说	Gcï yuan Gqi Gsot	65
 自圆其说	Gcï yuan Gqi shuo	65
 自圆其说	zi Gyuon Gqi Gsot	65
@@ -520136,6 +520305,7 @@ use_preset_vocabulary: false
 自得	zi de	122
 自得其乐	Gcï Gdêt Gqi Glok	48
 自得其乐	Gcï Gdêt Gqi le	48
+自得其乐	Gcï Gdêt Wqiê Glok	48
 自得其乐	Gcï de Gqi Glok	48
 自得其乐	Gcï de Gqi le	48
 自得其乐	zi Gdêt Gqi Glok	48
@@ -521719,6 +521889,8 @@ use_preset_vocabulary: false
 自行其是	Gcï Gxin Gqi Gsï	27
 自行其是	Gcï Gxin Gqi Gxi	27
 自行其是	Gcï Gxin Gqi shi	27
+自行其是	Gcï Gxin Wqiê Gsï	27
+自行其是	Gcï Gxin Wqiê Gxi	27
 自行其是	Gcï xing Gqi Gsï	27
 自行其是	Gcï xing Gqi shi	27
 自行其是	zi Gxin Gqi Gsï	27
@@ -522088,6 +522260,7 @@ use_preset_vocabulary: false
 自顾自	zi gu zi	50
 自食其力	Gcï Gset Gqi Glit	88
 自食其力	Gcï Gset Gqi li	88
+自食其力	Gcï Gset Wqiê Glit	88
 自食其力	Gcï shi Gqi Glit	88
 自食其力	Gcï shi Gqi li	88
 自食其力	zi Gset Gqi Glit	88
@@ -522096,12 +522269,14 @@ use_preset_vocabulary: false
 自食其力	zi shi Gqi li	88
 自食其力	zi shi qi li	88
 自食其果	Gcï Gset Gqi Gguo	16
+自食其果	Gcï Gset Wqiê Gguo	16
 自食其果	Gcï shi Gqi Gguo	16
 自食其果	zi Gset Gqi Gguo	16
 自食其果	zi shi Gqi Gguo	16
 自食其果	zi shi qi guo	16
 自食其言	Gcï Gset Gqi Gniên	10
 自食其言	Gcï Gset Gqi yan	10
+自食其言	Gcï Gset Wqiê Gniên	10
 自食其言	Gcï shi Gqi Gniên	10
 自食其言	Gcï shi Gqi yan	10
 自食其言	zi Gset Gqi Gniên	10
@@ -522892,6 +523067,7 @@ use_preset_vocabulary: false
 舍恩	she en	7
 舍我其谁	Gsa Gngo Gqi Gsui	18
 舍我其谁	Gsa Gngo Gqi shui	18
+舍我其谁	Gsa Gngo Wqiê Gsui	18
 舍我其谁	Gsa wo Gqi Gsui	18
 舍我其谁	Gsa wo Gqi shui	18
 舍我其谁	she Gngo Gqi Gsui	18
@@ -528862,6 +529038,7 @@ use_preset_vocabulary: false
 若斯潘	ruo si pan	10
 若无其事	Glok Gwu Gqi Gsï	169
 若无其事	Glok Gwu Gqi shi	169
+若无其事	Glok Gwu Wqiê Gsï	169
 若无其事	ruo Gwu Gqi Gsï	169
 若无其事	ruo Gwu Gqi shi	169
 若无其事	ruo wu qi shi	169
@@ -529050,6 +529227,7 @@ use_preset_vocabulary: false
 苦修	Gku Gxiu	26
 苦其心志	Gku Gqi Gxin Gzï	7
 苦其心志	Gku Gqi Gxin zhi	7
+苦其心志	Gku Wqiê Gxin Gzï	7
 苦其心志	ku qi xin zhi	7
 苦刑	Gku Gxin	21
 苦刑	Gku xing	21
@@ -533764,7 +533942,9 @@ use_preset_vocabulary: false
 莫名	mo ming	220
 莫名其妙	Gmot Gmin Gqi Gmiêu	50659
 莫名其妙	Gmot Gmin Gqi miao	50659
+莫名其妙	Gmot Gmin Wqiê Gmiêu	50659
 莫名其妙	Gmot Wmiang Gqi Gmiêu	50659
+莫名其妙	Gmot Wmiang Wqiê Gmiêu	50659
 莫名其妙	Gmot ming Gqi Gmiêu	50659
 莫名其妙	Gmot ming Gqi miao	50659
 莫名其妙	mo Gmin Gqi Gmiêu	50659
@@ -534045,7 +534225,9 @@ use_preset_vocabulary: false
 莫斯科红场	mo si ke hong chang	8
 莫明其妙	Gmok Gmin Gqi Gmiêu	19
 莫明其妙	Gmok Gmin Gqi miao	19
+莫明其妙	Gmok Gmin Wqiê Gmiêu	19
 莫明其妙	Gmok Wmiang Gqi Gmiêu	19
+莫明其妙	Gmok Wmiang Wqiê Gmiêu	19
 莫明其妙	Gmok ming Gqi Gmiêu	19
 莫明其妙	Gmok ming Gqi miao	19
 莫明其妙	mo Gmin Gqi Gmiêu	19
@@ -535441,27 +535623,24 @@ use_preset_vocabulary: false
 萜	tie	4492
 萝	Glo	120000
 萝	luo	120000
-萝卜	Glo Gbuk	343
-萝卜	Glo Gpuk	343
+萝卜	Glo Gpo	343
 萝卜	Glo bo	343
-萝卜	luo Gpuk	343
+萝卜	luo Gpo	343
 萝卜	luo bo	343
-萝卜丝	Glo Gbuk Gsï	15
-萝卜丝	Glo Gpuk Gsï	15
-萝卜丝	Glo Gpuk si	15
+萝卜丝	Glo Gpo Gsï	15
+萝卜丝	Glo Gpo si	15
 萝卜丝	Glo bo Gsï	15
 萝卜丝	Glo bo si	15
-萝卜丝	luo Gpuk Gsï	15
-萝卜丝	luo Gpuk si	15
+萝卜丝	luo Gpo Gsï	15
+萝卜丝	luo Gpo si	15
 萝卜丝	luo bo Gsï	15
 萝卜丝	luo bo si	15
-萝卜花	Glo Gbuk Gfa	22
-萝卜花	Glo Gpuk Gfa	22
-萝卜花	Glo Gpuk hua	22
+萝卜花	Glo Gpo Gfa	22
+萝卜花	Glo Gpo hua	22
 萝卜花	Glo bo Gfa	22
 萝卜花	Glo bo hua	22
-萝卜花	luo Gpuk Gfa	22
-萝卜花	luo Gpuk hua	22
+萝卜花	luo Gpo Gfa	22
+萝卜花	luo Gpo hua	22
 萝卜花	luo bo Gfa	22
 萝卜花	luo bo hua	22
 萝芙木	Glo Gfu Gmuk	12
@@ -537554,6 +537733,7 @@ use_preset_vocabulary: false
 董作宾	dong zuo bin	19
 董其昌	Gdung Gqi Gcong	45
 董其昌	Gdung Gqi chang	45
+董其昌	Gdung Wqiê Gcong	45
 董其昌	dong Gqi Gcong	45
 董其昌	dong Gqi chang	45
 董其昌	dong qi chang	45
@@ -541339,6 +541519,7 @@ use_preset_vocabulary: false
 虚晃一枪	xu huang yi qiang	10
 虚有其表	Gxyu Gyiu Gqi Gbiêu	7
 虚有其表	Gxyu Gyiu Gqi biao	7
+虚有其表	Gxyu Gyiu Wqiê Gbiêu	7
 虚有其表	Gxyu you Gqi Gbiêu	7
 虚有其表	Gxyu you Gqi biao	7
 虚有其表	xu Gyiu Gqi Gbiêu	7
@@ -551917,6 +552098,7 @@ use_preset_vocabulary: false
 观光客	guan guang ke	40
 观其行	Gguon Gqi Gxin	54
 观其行	Gguon Gqi xing	54
+观其行	Gguon Wqiê Gxin	54
 观其行	guan Gqi Gxin	54
 观其行	guan Gqi xing	54
 观其行	guan qi xing	54
@@ -554557,6 +554739,7 @@ use_preset_vocabulary: false
 言达平	yan da ping	102
 言过其实	Gniên Gguo Gqi Gset	38
 言过其实	Gniên Gguo Gqi shi	38
+言过其实	Gniên Gguo Wqiê Gset	38
 言过其实	yan Gguo Gqi Gset	38
 言过其实	yan Gguo Gqi shi	38
 言过其实	yan guo qi shi	38
@@ -565238,6 +565421,7 @@ use_preset_vocabulary: false
 谭元春	tan yuan chun	257
 谭其骧	Gtan Gqi Gxiong	22
 谭其骧	Gtan Gqi xiang	22
+谭其骧	Gtan Wqiê Gxiong	22
 谭其骧	tan qi xiang	22
 谭嗣同	Gtan Gsï Gtung	264
 谭嗣同	Gtan Gsï tong	264
@@ -577127,6 +577311,7 @@ use_preset_vocabulary: false
 身世	shen shi	348
 身临其境	Gsen Glin Gqi Gjin	53
 身临其境	Gsen Glin Gqi jing	53
+身临其境	Gsen Glin Wqiê Gjin	53
 身临其境	shen Glin Gqi Gjin	53
 身临其境	shen Glin Gqi jing	53
 身临其境	shen lin qi jing	53
@@ -577642,6 +577827,7 @@ use_preset_vocabulary: false
 躬逢	gong feng	10
 躬逢其盛	Ggung Gfung Gqi Gsen	10
 躬逢其盛	Ggung Gfung Gqi sheng	10
+躬逢其盛	Ggung Gfung Wqiê Gsen	10
 躬逢其盛	Ggung feng Gqi Gsen	10
 躬逢其盛	Ggung feng Gqi sheng	10
 躬逢其盛	gong Gfung Gqi Gsen	10
@@ -585280,6 +585466,8 @@ use_preset_vocabulary: false
 还治其人之身	Gfan Gcï Gqi ren Gzï shen	35
 还治其人之身	Gfan Gcï Gqi ren zhi Gsen	35
 还治其人之身	Gfan Gcï Gqi ren zhi shen	35
+还治其人之身	Gfan Gcï Wqiê Gnin Gzï Gsen	35
+还治其人之身	Gfan Gcï Wqiê Wlen Gzï Gsen	35
 还治其人之身	Gfan zhi Gqi Gnin Gzï Gsen	35
 还治其人之身	Gfan zhi Gqi Gnin Gzï shen	35
 还治其人之身	Gfan zhi Gqi Gnin zhi Gsen	35
@@ -585290,6 +585478,8 @@ use_preset_vocabulary: false
 还治其人之身	Gfan zhi Gqi ren zhi shen	35
 还治其人之身	Wwan Gcï Gqi Gnin Gzï Gsen	35
 还治其人之身	Wwan Gcï Gqi Wlen Gzï Gsen	35
+还治其人之身	Wwan Gcï Wqiê Gnin Gzï Gsen	35
+还治其人之身	Wwan Gcï Wqiê Wlen Gzï Gsen	35
 还治其人之身	huan Gcï Gqi Gnin Gzï Gsen	35
 还治其人之身	huan Gcï Gqi Gnin Gzï shen	35
 还治其人之身	huan Gcï Gqi Gnin zhi Gsen	35
@@ -588451,6 +588641,7 @@ use_preset_vocabulary: false
 退缩	tui suo	25381
 退而求其次	Gtui Geo Gqiu Gqi Gcï	25
 退而求其次	Gtui Geo Gqiu Gqi ci	25
+退而求其次	Gtui Geo Gqiu Wqiê Gcï	25
 退而求其次	Gtui er Gqiu Gqi Gcï	25
 退而求其次	Gtui er Gqiu Gqi ci	25
 退而求其次	tui er qiu qi ci	25
@@ -588791,6 +588982,7 @@ use_preset_vocabulary: false
 适当	shi Gdong	105584
 适当	shi dang	105584
 适得其反	Gset Gdêt Gqi Gfan	125
+适得其反	Gset Gdêt Wqiê Gfan	125
 适得其反	Gset de Gqi Gfan	125
 适得其反	shi Gdêt Gqi Gfan	125
 适得其反	shi de Gqi Gfan	125
@@ -595562,9 +595754,11 @@ use_preset_vocabulary: false
 郑重	zheng zhong	711
 郑重其事	Gcen Gcung Gqi Gsï	100
 郑重其事	Gcen Gcung Gqi shi	100
+郑重其事	Gcen Gcung Wqiê Gsï	100
 郑重其事	Gcen zhong Gqi Gsï	100
 郑重其事	Gcen zhong Gqi shi	100
 郑重其事	Wcang Gcung Gqi Gsï	100
+郑重其事	Wcang Gcung Wqiê Gsï	100
 郑重其事	zheng Gcung Gqi Gsï	100
 郑重其事	zheng Gcung Gqi shi	100
 郑重其事	zheng zhong Gqi Gsï	100
@@ -603222,6 +603416,7 @@ use_preset_vocabulary: false
 钱伟长	qian wei zhang	24
 钱其琛	Gqiên Gqi Gcen	560
 钱其琛	Gqiên Gqi chen	560
+钱其琛	Gqiên Wqiê Gcen	560
 钱其琛	qian Gqi Gcen	560
 钱其琛	qian Gqi chen	560
 钱其琛	qian qi chen	560
@@ -610292,6 +610487,7 @@ use_preset_vocabulary: false
 闪烁	shan shuo	759
 闪烁其词	Gsên Gsok Gqi Gcï	14
 闪烁其词	Gsên Gsok Gqi ci	14
+闪烁其词	Gsên Gsok Wqiê Gcï	14
 闪烁其词	Gsên shuo Gqi Gcï	14
 闪烁其词	Gsên shuo Gqi ci	14
 闪烁其词	shan Gsok Gqi Gcï	14
@@ -610301,6 +610497,7 @@ use_preset_vocabulary: false
 闪烁其词	shan shuo qi ci	14
 闪烁其辞	Gsên Gsok Gqi Gcï	9
 闪烁其辞	Gsên Gsok Gqi ci	9
+闪烁其辞	Gsên Gsok Wqiê Gcï	9
 闪烁其辞	Gsên shuo Gqi Gcï	9
 闪烁其辞	Gsên shuo Gqi ci	9
 闪烁其辞	shan Gsok Gqi Gcï	9
@@ -614390,28 +614587,28 @@ use_preset_vocabulary: false
 阿卜杜勒	Gnga Gpuk Gtu lei	56
 阿卜杜勒	Gnga Gpuk du Glêt	56
 阿卜杜勒	Gnga Gpuk du lei	56
-阿卜杜勒	Gnga bo Gtu Glêt	56
-阿卜杜勒	Gnga bo Gtu lei	56
-阿卜杜勒	Gnga bo du Glêt	56
-阿卜杜勒	Gnga bo du lei	56
+阿卜杜勒	Gnga bu Gtu Glêt	56
+阿卜杜勒	Gnga bu Gtu lei	56
+阿卜杜勒	Gnga bu du Glêt	56
+阿卜杜勒	Gnga bu du lei	56
 阿卜杜勒	a Gpuk Gtu Glêt	56
 阿卜杜勒	a Gpuk Gtu lei	56
 阿卜杜勒	a Gpuk du Glêt	56
 阿卜杜勒	a Gpuk du lei	56
-阿卜杜勒	a bo Gtu Glêt	56
-阿卜杜勒	a bo Gtu lei	56
-阿卜杜勒	a bo du Glêt	56
-阿卜杜勒	a bo du lei	56
+阿卜杜勒	a bu Gtu Glêt	56
+阿卜杜勒	a bu Gtu lei	56
+阿卜杜勒	a bu du Glêt	56
+阿卜杜勒	a bu du lei	56
 阿卜杜拉	Gnga Gbuk Gtu Gla	60
 阿卜杜拉	Gnga Gpuk Gtu Gla	60
 阿卜杜拉	Gnga Gpuk du Gla	60
-阿卜杜拉	Gnga bo Gtu Gla	60
-阿卜杜拉	Gnga bo du Gla	60
+阿卜杜拉	Gnga bu Gtu Gla	60
+阿卜杜拉	Gnga bu du Gla	60
 阿卜杜拉	a Gpuk Gtu Gla	60
 阿卜杜拉	a Gpuk du Gla	60
-阿卜杜拉	a bo Gtu Gla	60
-阿卜杜拉	a bo du Gla	60
-阿卜杜拉	a bo du la	60
+阿卜杜拉	a bu Gtu Gla	60
+阿卜杜拉	a bu du Gla	60
+阿卜杜拉	a bu du la	60
 阿卡	Gnga Gka	80
 阿卡	a Gka	80
 阿卡	a ka	80
@@ -617927,6 +618124,7 @@ use_preset_vocabulary: false
 陈兵	chen bing	32
 陈其美	Gcen Gqi Gmi	22
 陈其美	Gcen Gqi mei	22
+陈其美	Gcen Wqiê Gmi	22
 陈其美	chen Gqi Gmi	22
 陈其美	chen Gqi mei	22
 陈其美	chen qi mei	22
@@ -622144,6 +622342,7 @@ use_preset_vocabulary: false
 难说	nan shuo	177
 难辞其咎	Glan Gcï Gqi Gqiu	18
 难辞其咎	Glan Gcï Gqi jiu	18
+难辞其咎	Glan Gcï Wqiê Gqiu	18
 难辞其咎	Glan ci Gqi Gqiu	18
 难辞其咎	Glan ci Gqi jiu	18
 难辞其咎	nan Gcï Gqi Gqiu	18
@@ -626786,16 +626985,14 @@ use_preset_vocabulary: false
 青菜	Wqin Gcai	25164
 青菜	qing Gcai	25164
 青菜	qing cai	25164
-青菜萝卜	Gqin Gcai Glo Gbuk	7
-青菜萝卜	Gqin Gcai Glo Gpuk	7
+青菜萝卜	Gqin Gcai Glo Gpo	7
 青菜萝卜	Gqin Gcai Glo bo	7
-青菜萝卜	Gqin Gcai luo Gpuk	7
+青菜萝卜	Gqin Gcai luo Gpo	7
 青菜萝卜	Gqin Gcai luo bo	7
-青菜萝卜	Wqiang Gcai Glo Gbuk	7
-青菜萝卜	Wqiang Gcai Glo Gpuk	7
-青菜萝卜	qing Gcai Glo Gpuk	7
+青菜萝卜	Wqiang Gcai Glo Gpo	7
+青菜萝卜	qing Gcai Glo Gpo	7
 青菜萝卜	qing Gcai Glo bo	7
-青菜萝卜	qing Gcai luo Gpuk	7
+青菜萝卜	qing Gcai luo Gpo	7
 青菜萝卜	qing Gcai luo bo	7
 青菜萝卜	qing cai luo bo	7
 青葱	Gqin Gcung	284
@@ -631586,6 +631783,7 @@ use_preset_vocabulary: false
 顺其自然	Gsun Gqi Gcï ran	59
 顺其自然	Gsun Gqi zi Glên	59
 顺其自然	Gsun Gqi zi ran	59
+顺其自然	Gsun Wqiê Gcï Glên	59
 顺其自然	shun Gqi Gcï Glên	59
 顺其自然	shun Gqi Gcï ran	59
 顺其自然	shun Gqi zi Glên	59
@@ -637705,9 +637903,11 @@ use_preset_vocabulary: false
 首张	shou zhang	18
 首当其冲	Gseu Gdong Gqi Gcung	115
 首当其冲	Gseu Gdong Gqi chong	115
+首当其冲	Gseu Gdong Wqiê Gcung	115
 首当其冲	Gseu dang Gqi Gcung	115
 首当其冲	Gseu dang Gqi chong	115
 首当其冲	Gxiu Gdong Gqi Gcung	115
+首当其冲	Gxiu Gdong Wqiê Gcung	115
 首当其冲	shou Gdong Gqi Gcung	115
 首当其冲	shou Gdong Gqi chong	115
 首当其冲	shou dang Gqi Gcung	115
@@ -639425,12 +639625,15 @@ use_preset_vocabulary: false
 马关条约	ma guan tiao yue	98
 马其顿	Gma Gqi Gden	443
 马其顿	Gma Gqi dun	443
+马其顿	Gma Wqiê Gden	443
 马其顿	ma qi dun	443
 马其顿人	Gma Gqi Gden Gnin	28
 马其顿人	Gma Gqi Gden Wlen	28
 马其顿人	Gma Gqi Gden ren	28
 马其顿人	Gma Gqi dun Gnin	28
 马其顿人	Gma Gqi dun ren	28
+马其顿人	Gma Wqiê Gden Gnin	28
+马其顿人	Gma Wqiê Gden Wlen	28
 马其顿人	ma qi dun ren	28
 马具	Gma Gqyu	39
 马具	Gma ju	39
@@ -642604,6 +642807,7 @@ use_preset_vocabulary: false
 高兴	gao xing	5387
 高其佩	Ggau Gqi Gpi	9
 高其佩	Ggau Gqi pei	9
+高其佩	Ggau Wqiê Gpi	9
 高其佩	gao Gqi Gpi	9
 高其佩	gao Gqi pei	9
 高其佩	gao qi pei	9
@@ -649375,11 +649579,13 @@ use_preset_vocabulary: false
 麦克马洪线	mai ke ma hong xian	38
 麦其官	Gmêt Gqi Gguon	7
 麦其官	Gmêt Gqi guan	7
+麦其官	Gmêt Wqiê Gguon	7
 麦其官	mai Gqi Gguon	7
 麦其官	mai Gqi guan	7
 麦其官	mai qi guan	7
 麦其家	Gmêt Gqi Gga	55
 麦其家	Gmêt Gqi jia	55
+麦其家	Gmêt Wqiê Gga	55
 麦其家	mai Gqi Gga	55
 麦其家	mai Gqi jia	55
 麦其家	mai qi jia	55
