@@ -19309,6 +19309,9 @@ use_preset_vocabulary: false
 万众瞩目	wan zhong zhu mu	44
 万余	Gwan Gyu	817
 万余	Wman Gyu	817
+万俟	Gmêt Gqi	100000
+万俟	mo Gqi	100000
+万俟	mo qi	100000
 万儿	Gwan Geo	13
 万儿	Gwan er	13
 万儿	Wman Geo	13
@@ -32810,21 +32813,21 @@ use_preset_vocabulary: false
 专横	Gzon heng	108
 专横	zhuan Gwang	108
 专横	zhuan heng	108
-专横跋扈	Gzon Gwang Gpot Gfu	152
-专横跋扈	Gzon Gwang Gpot hu	152
+专横跋扈	Gzon Gwang Gpat Gfu	152
+专横跋扈	Gzon Gwang Gpat hu	152
 专横跋扈	Gzon Gwang ba Gfu	152
 专横跋扈	Gzon Gwang ba hu	152
-专横跋扈	Gzon Wfen Gpot Gfu	152
-专横跋扈	Gzon heng Gpot Gfu	152
-专横跋扈	Gzon heng Gpot hu	152
+专横跋扈	Gzon Wfen Gpat Gfu	152
+专横跋扈	Gzon heng Gpat Gfu	152
+专横跋扈	Gzon heng Gpat hu	152
 专横跋扈	Gzon heng ba Gfu	152
 专横跋扈	Gzon heng ba hu	152
-专横跋扈	zhuan Gwang Gpot Gfu	152
-专横跋扈	zhuan Gwang Gpot hu	152
+专横跋扈	zhuan Gwang Gpat Gfu	152
+专横跋扈	zhuan Gwang Gpat hu	152
 专横跋扈	zhuan Gwang ba Gfu	152
 专横跋扈	zhuan Gwang ba hu	152
-专横跋扈	zhuan heng Gpot Gfu	152
-专横跋扈	zhuan heng Gpot hu	152
+专横跋扈	zhuan heng Gpat Gfu	152
+专横跋扈	zhuan heng Gpat hu	152
 专横跋扈	zhuan heng ba Gfu	152
 专横跋扈	zhuan heng ba hu	152
 专款	Gzon Gkuon	107
@@ -261799,9 +261802,9 @@ use_preset_vocabulary: false
 序论	Gxyu lun	11
 序论	xu Glen	11
 序论	xu lun	11
-序跋	Gxyu Gpot	23
+序跋	Gxyu Gpat	23
 序跋	Gxyu ba	23
-序跋	xu Gpot	23
+序跋	xu Gpat	23
 序跋	xu ba	23
 序齿	Gxyu Gcï	7
 序齿	Gxyu chi	7
@@ -303829,9 +303832,9 @@ use_preset_vocabulary: false
 拓荒者	tuo Gfong zhe	14
 拓荒者	tuo huang Gza	14
 拓荒者	tuo huang zhe	14
-拓跋	Gtot Gpot	401
+拓跋	Gtot Gpat	401
 拓跋	Gtot ba	401
-拓跋	tuo Gpot	401
+拓跋	tuo Gpat	401
 拓跋	tuo ba	401
 拔	Gpat	120000
 拔	ba	120000
@@ -575562,16 +575565,16 @@ use_preset_vocabulary: false
 跈	nian	5790
 跉	Glin	4884
 跉	ling	4884
-跋	Gpot	106363
+跋	Gpat	106363
 跋	ba	106363
-跋山涉水	Gpot Gsan Gsêt Gsui	31
-跋山涉水	Gpot Gsan Gsêt shui	31
-跋山涉水	Gpot Gsan she Gsui	31
-跋山涉水	Gpot Gsan she shui	31
-跋山涉水	Gpot shan Gsêt Gsui	31
-跋山涉水	Gpot shan Gsêt shui	31
-跋山涉水	Gpot shan she Gsui	31
-跋山涉水	Gpot shan she shui	31
+跋山涉水	Gpat Gsan Gsêt Gsui	31
+跋山涉水	Gpat Gsan Gsêt shui	31
+跋山涉水	Gpat Gsan she Gsui	31
+跋山涉水	Gpat Gsan she shui	31
+跋山涉水	Gpat shan Gsêt Gsui	31
+跋山涉水	Gpat shan Gsêt shui	31
+跋山涉水	Gpat shan she Gsui	31
+跋山涉水	Gpat shan she shui	31
 跋山涉水	ba Gsan Gsêt Gsui	31
 跋山涉水	ba Gsan Gsêt shui	31
 跋山涉水	ba Gsan she Gsui	31
@@ -575580,16 +575583,16 @@ use_preset_vocabulary: false
 跋山涉水	ba shan Gsêt shui	31
 跋山涉水	ba shan she Gsui	31
 跋山涉水	ba shan she shui	31
-跋扈	Gpot Gfu	137
-跋扈	Gpot hu	137
+跋扈	Gpat Gfu	137
+跋扈	Gpat hu	137
 跋扈	ba Gfu	137
 跋扈	ba hu	137
-跋涉	Gpot Gsêt	193
-跋涉	Gpot she	193
+跋涉	Gpat Gsêt	193
+跋涉	Gpat she	193
 跋涉	ba Gsêt	193
 跋涉	ba she	193
-跋语	Gpot Gnyu	8
-跋语	Gpot yu	8
+跋语	Gpat Gnyu	8
+跋语	Gpat yu	8
 跋语	ba Gnyu	8
 跋语	ba yu	8
 跌	Gdiêt	180000
@@ -609819,12 +609822,12 @@ use_preset_vocabulary: false
 长途电话	chang Gtu dian Gfa	113
 长途电话	chang Gtu dian hua	113
 长途电话	chang tu dian hua	113
-长途跋涉	Gcong Gtu Gpot Gsêt	80
-长途跋涉	Gcong Gtu Gpot she	80
+长途跋涉	Gcong Gtu Gpat Gsêt	80
+长途跋涉	Gcong Gtu Gpat she	80
 长途跋涉	Gcong Gtu ba Gsêt	80
 长途跋涉	Gcong Gtu ba she	80
-长途跋涉	chang Gtu Gpot Gsêt	80
-长途跋涉	chang Gtu Gpot she	80
+长途跋涉	chang Gtu Gpat Gsêt	80
+长途跋涉	chang Gtu Gpat she	80
 长途跋涉	chang Gtu ba Gsêt	80
 长途跋涉	chang Gtu ba she	80
 长途跋涉	chang tu ba she	80
@@ -633624,7 +633627,7 @@ use_preset_vocabulary: false
 题诗	Gti Gsï	77
 题诗	Gti shi	77
 题诗	ti shi	77
-题跋	Gti Gpot	50
+题跋	Gti Gpat	50
 题跋	Gti ba	50
 题跋	ti ba	50
 题辞	Gti Gcï	11
@@ -635739,20 +635742,20 @@ use_preset_vocabulary: false
 飞扬	Gfui yang	564
 飞扬	fei Gyong	564
 飞扬	fei yang	564
-飞扬跋扈	Gfui Gyong Gpot Gfu	38
-飞扬跋扈	Gfui Gyong Gpot hu	38
+飞扬跋扈	Gfui Gyong Gpat Gfu	38
+飞扬跋扈	Gfui Gyong Gpat hu	38
 飞扬跋扈	Gfui Gyong ba Gfu	38
 飞扬跋扈	Gfui Gyong ba hu	38
-飞扬跋扈	Gfui yang Gpot Gfu	38
-飞扬跋扈	Gfui yang Gpot hu	38
+飞扬跋扈	Gfui yang Gpat Gfu	38
+飞扬跋扈	Gfui yang Gpat hu	38
 飞扬跋扈	Gfui yang ba Gfu	38
 飞扬跋扈	Gfui yang ba hu	38
-飞扬跋扈	fei Gyong Gpot Gfu	38
-飞扬跋扈	fei Gyong Gpot hu	38
+飞扬跋扈	fei Gyong Gpat Gfu	38
+飞扬跋扈	fei Gyong Gpat hu	38
 飞扬跋扈	fei Gyong ba Gfu	38
 飞扬跋扈	fei Gyong ba hu	38
-飞扬跋扈	fei yang Gpot Gfu	38
-飞扬跋扈	fei yang Gpot hu	38
+飞扬跋扈	fei yang Gpat Gfu	38
+飞扬跋扈	fei yang Gpat hu	38
 飞扬跋扈	fei yang ba Gfu	38
 飞扬跋扈	fei yang ba hu	38
 飞抵	Gfui Gdi	71
